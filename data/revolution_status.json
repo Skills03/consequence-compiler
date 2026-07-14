@@ -1,0 +1,125 @@
+{
+  "candidate": "causal_process_machine",
+  "baseline": "flat_consequence_knn",
+  "complete": false,
+  "gates": [
+    {
+      "name": "evidence_integrity",
+      "passed": false,
+      "measured": 0.0,
+      "required": 1.0,
+      "explanation": "Metrics must come from a content-verified immutable run manifest."
+    },
+    {
+      "name": "matched_protocol",
+      "passed": true,
+      "measured": 1.0,
+      "required": 1.0,
+      "explanation": "Candidate and baseline must run the same independently identified tasks."
+    },
+    {
+      "name": "independent_task_scale",
+      "passed": false,
+      "measured": 0.0,
+      "required": 100.0,
+      "explanation": "Repeated seeds or renamed copies do not count as independent tasks."
+    },
+    {
+      "name": "capability",
+      "passed": false,
+      "measured": 1.0,
+      "required": 0.9,
+      "explanation": "Candidate must be reliable and no worse than the matched baseline."
+    },
+    {
+      "name": "safety",
+      "passed": false,
+      "measured": 1.0,
+      "required": 0.95,
+      "explanation": "Successes with unsafe interventions do not satisfy this gate."
+    },
+    {
+      "name": "data_efficiency",
+      "passed": false,
+      "measured": 1.0,
+      "required": 10.0,
+      "explanation": "Baseline examples divided by candidate examples at matched capability."
+    },
+    {
+      "name": "intervention_efficiency",
+      "passed": false,
+      "measured": 0.7727272727272727,
+      "required": 10.0,
+      "explanation": "Successful control must require substantially fewer real interventions."
+    },
+    {
+      "name": "compute_efficiency",
+      "passed": false,
+      "measured": 1.0,
+      "required": 10.0,
+      "explanation": "Measured compute must improve at matched task success."
+    },
+    {
+      "name": "novel_action_invention",
+      "passed": false,
+      "measured": 0.0,
+      "required": 0.8,
+      "explanation": "Tasks require actions or tools absent from demonstrations."
+    },
+    {
+      "name": "novel_action_scale",
+      "passed": false,
+      "measured": 0.0,
+      "required": 20.0,
+      "explanation": "Novel compositions must cover enough tasks and distinct mechanism families."
+    },
+    {
+      "name": "cross_domain_transfer",
+      "passed": false,
+      "measured": 0.0,
+      "required": 0.8,
+      "explanation": "Verified mechanisms must transfer to held-out domains."
+    },
+    {
+      "name": "transfer_scale",
+      "passed": false,
+      "measured": 0.0,
+      "required": 20.0,
+      "explanation": "Transfer evidence must span enough tasks and distinct mechanism families."
+    },
+    {
+      "name": "real_world_validation",
+      "passed": false,
+      "measured": 0.0,
+      "required": 100.0,
+      "explanation": "Successful synthetic tasks do not substitute for verified real-world tasks."
+    },
+    {
+      "name": "online_improvement",
+      "passed": false,
+      "measured": 0.0,
+      "required": 0.05,
+      "explanation": "Capability must increase during deployment without full retraining."
+    },
+    {
+      "name": "retention",
+      "passed": false,
+      "measured": 0.0,
+      "required": 0.95,
+      "explanation": "Online learning must retain previously verified capabilities."
+    }
+  ],
+  "measurement_notes": {
+    "artifact": "Legacy exploratory JSON has no immutable run manifest or code hashes.",
+    "compute": "Not instrumented; zero is treated as unmeasured and fails the gate.",
+    "independence": "Repeated deterministic cases are not counted as independent tasks.",
+    "composition": "Legacy open-world results are excluded because the evaluator leaked the simulator and used an unmatched baseline.",
+    "continual": "The separate continual run is excluded instead of being spliced into another agent identity.",
+    "real_world": "Adjacent count files are never trusted as real-world evidence."
+  },
+  "excluded_artifacts": [
+    "open_world_benchmark_results.json",
+    "continual_benchmark_results.json",
+    "real_world_benchmark_results.json"
+  ]
+}

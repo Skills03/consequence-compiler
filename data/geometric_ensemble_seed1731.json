@@ -1,0 +1,73 @@
+{
+  "model": "equal_mixture_of_geometric_hypotheses",
+  "seed": 1731,
+  "rank_per_hypothesis": 5,
+  "charts": [
+    "exponential",
+    "cayley"
+  ],
+  "parameters": 70,
+  "mixture_weights": [
+    0.5,
+    0.5
+  ],
+  "evaluation": {
+    "test_long": {
+      "mixture": {
+        "count": 256,
+        "correct": 205,
+        "accuracy": 0.80078125,
+        "sampled_negative_log_likelihood": 0.47786527781601934,
+        "oracle_cross_entropy": 0.48619647544382333,
+        "oracle_entropy": 0.43888067924196467,
+        "oracle_kl": 0.04731579620185866,
+        "oracle_brier": 0.03579039889828594,
+        "oracle_expected_accuracy": 0.8074604094090867
+      },
+      "individual_oracle_kl": [
+        0.04909753694858554,
+        0.05617316499344405
+      ],
+      "jensen_upper_bound": 0.052635350971014794,
+      "jensen_bound_verified": true,
+      "baseline_oracle_kl": {
+        "terminal_transformer": 0.26033042291986536,
+        "gru": 0.03619084229259739
+      },
+      "clears_baseline": {
+        "terminal_transformer": true,
+        "gru": false
+      }
+    },
+    "test_composition": {
+      "mixture": {
+        "count": 256,
+        "correct": 151,
+        "accuracy": 0.58984375,
+        "sampled_negative_log_likelihood": 0.6645366972165079,
+        "oracle_cross_entropy": 0.6489042008463994,
+        "oracle_entropy": 0.5255400137463525,
+        "oracle_kl": 0.12336418710004693,
+        "oracle_brier": 0.11032415108243568,
+        "oracle_expected_accuracy": 0.615296622091058
+      },
+      "individual_oracle_kl": [
+        0.13162644711593863,
+        0.15867487316198492
+      ],
+      "jensen_upper_bound": 0.14515066013896177,
+      "jensen_bound_verified": true,
+      "baseline_oracle_kl": {
+        "terminal_transformer": 0.20344744174277496,
+        "gru": 0.23491971596351935
+      },
+      "clears_baseline": {
+        "terminal_transformer": true,
+        "gru": true
+      }
+    }
+  },
+  "controlled_transformer_and_gru_gate_cleared": false,
+  "general_transformer_replacement_complete": false,
+  "status": "fresh_predeclared_confirmation"
+}

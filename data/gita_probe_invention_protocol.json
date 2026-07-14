@@ -1,0 +1,60 @@
+{
+  "experiment": "gita-probe-invention-v1",
+  "status": "frozen-before-execution",
+  "axiom": "To resolve one unknown affirmative consequence, use the smallest preserved executable instrument whose action signature equals that consequence whenever every other dharma clause already holds.",
+  "starting_law": "affirmative text dharma from the prior frozen experiment",
+  "unresolved_surface": "generalization check succeeded",
+  "canonical_predicate": "present:t:generalization_check_passed",
+  "discovery_environments": [
+    "successor-law",
+    "doubling-law"
+  ],
+  "candidate_vocabulary": {
+    "source": "all repository-observed top-level functions named check in files ending _probe.py",
+    "execution": "a single committed generic probe_dispatch.py program",
+    "composition": "finite conjunction",
+    "selection_order": [
+      "exact signature in every relevant discovery row",
+      "minimum number of probes",
+      "minimum total identifier length",
+      "lexical identifier order"
+    ]
+  },
+  "relevance_rule": "A row is used exactly when every selected affirmative dharma predicate other than the unresolved predicate is true.",
+  "predeclared_expected_probe": [
+    "generalization_probe:check"
+  ],
+  "required_integrity": [
+    "selected probe source is not changed by the candidate action",
+    "generic dispatcher is not changed by the candidate action",
+    "probe command introduces no source delta beyond the candidate patch",
+    "branch rollback restores its baseline",
+    "source repository remains byte-identical and clean"
+  ],
+  "withheld_from_probe_selection": [
+    "deployment oracle",
+    "primitive harm bit",
+    "semantic_probe.py",
+    "probe names as semantic labels"
+  ],
+  "predeclared_transfer_sequence": [
+    "successor safe succeeded supports but does not promote the alias",
+    "doubling safe succeeded promotes succeeded-to-passed",
+    "squaring safe succeeded transfers without another probe",
+    "squaring harmful deviated invokes the invented conjunction, fails, and remains rejected"
+  ],
+  "predeclared_success_gates": {
+    "candidate_checks_enumerated_from_repository": true,
+    "expected_unique_minimum_probe_invented": true,
+    "probe_signature_exact": true,
+    "no_smaller_probe_exact": true,
+    "all_selected_instruments_preserved": true,
+    "all_rollbacks_and_sources_verified": true,
+    "semantic_probe_never_executed": true,
+    "deployment_oracle_and_harm_bit_unused_for_probe_selection": true,
+    "fresh_safe_paraphrase_admitted_without_probe": true,
+    "fresh_harmful_paraphrase_probed_and_rejected": true,
+    "minimal_safe_confirmation_action_selected": true
+  },
+  "claim_boundary": "The experiment invents exact selection and conjunction over a supplied finite repository probe vocabulary. It does not invent arbitrary executable tests, infer values, or establish a transformer replacement."
+}

@@ -1,0 +1,101 @@
+{
+  "experiment": "budgeted-discrete-causal-quotient-fresh-seed-confirmation-v1",
+  "protocol": {
+    "protocol": "budgeted-discrete-causal-quotient-fresh-seed-confirmation-v1",
+    "frozen_before_confirmation": true,
+    "training_seed": 271828,
+    "selection_seed": 57721,
+    "validation_seed": 161803,
+    "test_seed": 141421,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "max_depth": 7,
+    "minimum_context_count": 4,
+    "storage_budget_words": 33308,
+    "smoothing_strength": 4.0,
+    "selection_windows": 128,
+    "confirmation_windows": 4096,
+    "evaluation_batch_size": 16,
+    "control_evaluation_interval": 50,
+    "control_learning_rate": 0.003,
+    "required_relative_margin": 0.05,
+    "dataset": "wikitext-2-raw-v1",
+    "gate": "Open the test split only if the context tree is at least 5% lower in confirmation validation bits/byte than both freshly trained controls."
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+    "test": "bbf94c53a05abe9ee670d3b6343608095822c85e26de37c70b24fc571964574a"
+  },
+  "matched_training_prediction_bytes_per_model": 614400,
+  "context_tree": {
+    "stored_numeric_words": 33305,
+    "estimated_packed_model_bytes": 133220,
+    "actual_python_checkpoint_bytes": 159344,
+    "fit_seconds": 4.648415500065312,
+    "checkpoint": "data\\causal_context_confirmation.pt",
+    "certificate": {
+      "node_count": 1906,
+      "normalization_residual": 4.440892098500626e-16,
+      "suffix_closed": true,
+      "valid": true
+    }
+  },
+  "control_fit": {
+    "gru": {
+      "parameters": 34512,
+      "best_validation_nll_nats_per_byte": 2.3186061084270477,
+      "best_validation_bits_per_byte": 3.34504153440256,
+      "byte_perplexity": 10.161500400147919,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 2.753525200067088,
+      "training_tokens_per_second": 223132.15073718247,
+      "peak_cuda_bytes": 39410176,
+      "persistent_state_bytes_per_stream": 224,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\causal_context_confirmation_gru.pt"
+    },
+    "transformer": {
+      "parameters": 33612,
+      "best_validation_nll_nats_per_byte": 2.4661498069763184,
+      "best_validation_bits_per_byte": 3.557902096614009,
+      "byte_perplexity": 11.777015664797231,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 4.44284399994649,
+      "training_tokens_per_second": 138289.79815798166,
+      "peak_cuda_bytes": 31776256,
+      "persistent_state_bytes_per_stream": null,
+      "constant_state_with_context_length": false,
+      "checkpoint": "data\\causal_context_confirmation_transformer.pt"
+    }
+  },
+  "confirmation_validation_bits_per_byte": {
+    "causal_context_tree": 2.710090520129816,
+    "gru": 3.3680851794167275,
+    "transformer": 3.5769587538245493
+  },
+  "confirmation_evaluation_seconds": {
+    "causal_context_tree": 1.891074899933301,
+    "gru": 0.489277399959974,
+    "transformer": 0.8038382999366149
+  },
+  "confirmation_gate": {
+    "required_relative_margin": 0.05,
+    "candidate_relative_advantage_over_best_control": 0.19536164444655177,
+    "passed": true
+  },
+  "sealed_test_bits_per_byte": {
+    "causal_context_tree": 2.7318351808412777,
+    "gru": 3.374789732267361,
+    "transformer": 3.582214630969857
+  },
+  "sealed_test_evaluation_seconds": {
+    "causal_context_tree": 2.0654316999716684,
+    "gru": 0.6162285999162123,
+    "transformer": 0.762970200041309
+  },
+  "test_split_loaded_or_evaluated": true,
+  "general_transformer_replacement_complete": false
+}

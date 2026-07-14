@@ -1,0 +1,23 @@
+{
+  "protocol": "budgeted-discrete-causal-quotient-fresh-seed-confirmation-v1",
+  "frozen_before_confirmation": true,
+  "training_seed": 271828,
+  "selection_seed": 57721,
+  "validation_seed": 161803,
+  "test_seed": 141421,
+  "training_steps": 300,
+  "training_batch_size": 32,
+  "sequence_length": 64,
+  "max_depth": 7,
+  "minimum_context_count": 4,
+  "storage_budget_words": 33308,
+  "smoothing_strength": 4.0,
+  "selection_windows": 128,
+  "confirmation_windows": 4096,
+  "evaluation_batch_size": 16,
+  "control_evaluation_interval": 50,
+  "control_learning_rate": 0.003,
+  "required_relative_margin": 0.05,
+  "dataset": "wikitext-2-raw-v1",
+  "gate": "Open the test split only if the context tree is at least 5% lower in confirmation validation bits/byte than both freshly trained controls."
+}

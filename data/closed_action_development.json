@@ -1,0 +1,75 @@
+{
+  "experiment": "closed-action-raw-text-development-v1",
+  "config": {
+    "seed": 31415,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "initial_rank": 5,
+    "state_rank": 21,
+    "symbol_rank": 74,
+    "symbol_nmf_iterations": 1000,
+    "local_refinement_steps": 500,
+    "closure_refinement_steps": 500,
+    "recurrent_steps": 300,
+    "factor_learning_rate": 0.03,
+    "recurrent_learning_rate": 0.003,
+    "gauge_interval": 100,
+    "validation_windows": 1024,
+    "evaluation_batch_size": 16,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fit": {
+    "method": "positive_action_initialization_then_closed_recurrent_refinement",
+    "symbol_nmf_iterations_completed": 20,
+    "local_refinement_steps": 500,
+    "closure_refinement_steps": 500,
+    "recurrent_steps": 300,
+    "final_local_nats_per_prediction": 2.2808187007904053,
+    "final_closure_nats_per_prediction": 2.327754020690918,
+    "final_recurrent_nats_per_prediction": 2.305643081665039,
+    "gradient_refinement_of_factors": true,
+    "finite_initialization": {
+      "method": "two_kl_nmf_then_conditional_kl_refinement",
+      "first_nmf_iterations_completed": 230,
+      "second_nmf_iterations_completed": 200,
+      "refinement_steps": 500,
+      "final_training_nats_per_prediction": 2.280064821243286,
+      "observed_contexts": 2171,
+      "observed_triples": 604800,
+      "gradient_refinement_of_factors": true
+    },
+    "seconds": 149.97414089995436
+  },
+  "model": {
+    "stored_scalars": 33475,
+    "persistent_state_bytes": 84,
+    "context_growth": "constant",
+    "checkpoint": "data\\closed_action_development.pt",
+    "certificate": {
+      "first_distribution_residual": 1.1920928955078125e-07,
+      "local_state_residual": 1.1920928955078125e-07,
+      "closure_state_residual": 2.384185791015625e-07,
+      "measurement_residual": 2.980232238769531e-07,
+      "minimum_factor": 2.2468663621278903e-14,
+      "valid": true
+    }
+  },
+  "validation_bits_per_byte": {
+    "closed_action": 3.3412315274955864,
+    "gru": 3.3582364840822976,
+    "transformer": 3.5599981942904355
+  },
+  "validation_gate": {
+    "beats_gru": true,
+    "beats_transformer": true,
+    "beats_both": true
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

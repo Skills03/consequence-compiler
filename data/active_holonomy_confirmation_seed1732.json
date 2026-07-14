@@ -1,0 +1,94 @@
+{
+  "protocol": "active-holonomy-confirmation-v1",
+  "protocol_sha256": "9bcefa907c15c0a64603347706c553e7bbf8533f1728c979407c7fc8e896e433",
+  "fresh_seed": 1732,
+  "integrity": {
+    "manifest_created_before_test": true,
+    "checkpoint_hashes_match_pretest_manifest": true,
+    "adaptation_was_sealed": true,
+    "adaptation_test_splits_evaluated": false,
+    "dataset_seed_matches": true,
+    "active_seed_matches": true,
+    "query_count_matches": true,
+    "oracle_probabilities_used_for_update": false,
+    "targets_used_for_selection": false
+  },
+  "integrity_passed": true,
+  "before": {
+    "test_long": {
+      "count": 256,
+      "correct": 222,
+      "accuracy": 0.8671875,
+      "sampled_negative_log_likelihood": 0.3894250115956436,
+      "oracle_cross_entropy": 0.43642029405200977,
+      "oracle_entropy": 0.4240888988881045,
+      "oracle_kl": 0.012331395163905245,
+      "oracle_brier": 0.006404736383563778,
+      "oracle_expected_accuracy": 0.8369418209136181
+    },
+    "test_composition": {
+      "count": 256,
+      "correct": 184,
+      "accuracy": 0.71875,
+      "sampled_negative_log_likelihood": 0.6033535620156598,
+      "oracle_cross_entropy": 0.6091823154817371,
+      "oracle_entropy": 0.5043495659208217,
+      "oracle_kl": 0.10483274956091537,
+      "oracle_brier": 0.0916269285697326,
+      "oracle_expected_accuracy": 0.6990300263248627
+    }
+  },
+  "after": {
+    "test_long": {
+      "count": 256,
+      "correct": 222,
+      "accuracy": 0.8671875,
+      "sampled_negative_log_likelihood": 0.3865511159601141,
+      "oracle_cross_entropy": 0.4366219649698087,
+      "oracle_entropy": 0.4240888988881045,
+      "oracle_kl": 0.01253306608170418,
+      "oracle_brier": 0.007202713096471897,
+      "oracle_expected_accuracy": 0.8369418209136181
+    },
+    "test_composition": {
+      "count": 256,
+      "correct": 184,
+      "accuracy": 0.71875,
+      "sampled_negative_log_likelihood": 0.583514085783315,
+      "oracle_cross_entropy": 0.5853867428355082,
+      "oracle_entropy": 0.5043495659208217,
+      "oracle_kl": 0.08103717691468648,
+      "oracle_brier": 0.06991642390704325,
+      "oracle_expected_accuracy": 0.7165570436357076
+    }
+  },
+  "primary_active_learning_gate": {
+    "before_mean_oracle_kl": 0.05858207236241031,
+    "after_mean_oracle_kl": 0.04678512149819533,
+    "relative_change": {
+      "test_long": 0.01635426609222923,
+      "test_composition": -0.22698605870679706
+    },
+    "mean_improved": true,
+    "split_regression_guard": {
+      "test_long": true,
+      "test_composition": true
+    },
+    "passed": true
+  },
+  "baseline_oracle_kl": {
+    "test_long": {
+      "terminal_transformer": 0.34247848325160746,
+      "gru": 0.04480531098639012
+    },
+    "test_composition": {
+      "terminal_transformer": 0.22336895954067348,
+      "gru": 0.13446563876927264
+    }
+  },
+  "controlled_transformer_gate_passed": true,
+  "strong_transformer_and_gru_gate_passed": true,
+  "fresh_confirmation_passed": true,
+  "general_transformer_replacement_complete": false,
+  "scope": "controlled synthetic text process only"
+}

@@ -1,0 +1,82 @@
+{
+  "experiment": "learned-causal-memory-v1",
+  "model": "gru",
+  "seed": 31415,
+  "steps": 5000,
+  "parameters": 395392,
+  "fit_seconds": 57.289519499987364,
+  "train_bindings": [
+    8,
+    32
+  ],
+  "tasks": [
+    "bind",
+    "overwrite",
+    "one-to-three-hop composition"
+  ],
+  "input": "raw token ids only",
+  "scores": {
+    "32": {
+      "model": 0.0625,
+      "by_hop": {
+        "1": 0.04941860465116279,
+        "2": 0.07941176470588235,
+        "3": 0.058823529411764705
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0859375,
+      "diagnostics": null,
+      "samples": 1024
+    },
+    "64": {
+      "model": 0.033203125,
+      "by_hop": {
+        "1": 0.03550295857988166,
+        "2": 0.024922118380062305,
+        "3": 0.038356164383561646
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0458984375,
+      "diagnostics": null,
+      "samples": 1024
+    },
+    "128": {
+      "model": 0.015625,
+      "by_hop": {
+        "1": 0.01764705882352941,
+        "2": 0.011834319526627219,
+        "3": 0.017341040462427744
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0146484375,
+      "diagnostics": null,
+      "samples": 1024
+    },
+    "256": {
+      "model": 0.00390625,
+      "by_hop": {
+        "1": 0.011904761904761904,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0078125,
+      "diagnostics": null,
+      "samples": 256
+    },
+    "512": {
+      "model": 0.0,
+      "by_hop": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "symbolic_root": 1.0,
+      "local": 0.015625,
+      "diagnostics": null,
+      "samples": 256
+    }
+  },
+  "passed": false,
+  "limitation": "Token identity is the memory address; semantic key discovery remains unresolved."
+}

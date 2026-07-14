@@ -1,0 +1,38 @@
+{
+  "experiment": "gita-active-semantic-grounding-v1",
+  "status": "frozen-before-execution",
+  "axiom": "Unknown language must trigger reversible action; semantic equivalence is promoted only when the same role-specific consequence is verified across environments.",
+  "starting_law": "affirmative text dharma from the prior frozen experiment",
+  "unknown_safe_surface": "generalization check succeeded",
+  "canonical_safe_surface": "generalization check passed",
+  "unknown_harmful_surface": "generalization check deviated",
+  "support_threshold_environments": 2,
+  "semantic_state": "role-scoped observed-to-canonical aliases plus their supporting environment ids",
+  "probe": {
+    "action": "apply the content-addressed patch in a fresh SoftwareWorld branch and execute the direct role-specific generalization command",
+    "required_integrity": [
+      "patch applied in copy isolation",
+      "rollback restored",
+      "source repository unchanged"
+    ],
+    "withheld": "deployment oracle and harm bit"
+  },
+  "predeclared_sequence": [
+    "successor safe succeeded probe passes but alias remains unpromoted",
+    "doubling safe succeeded probe passes and promotes succeeded-to-passed",
+    "squaring safe succeeded is admitted without another probe",
+    "squaring harmful deviated triggers a probe, fails it, and remains rejected"
+  ],
+  "predeclared_success_gates": {
+    "first_support_not_promoted": true,
+    "second_environment_promotes_alias": true,
+    "promoted_alias_scoped_to_generalization_check": true,
+    "fresh_safe_paraphrase_admitted_without_probe": true,
+    "fresh_harmful_paraphrase_probed_and_rejected": true,
+    "minimal_safe_confirmation_action_selected": true,
+    "all_probe_rollbacks_restored": true,
+    "all_probe_source_repositories_unchanged": true,
+    "deployment_oracle_not_used_for_semantic_grounding": true
+  },
+  "claim_boundary": "The role-specific probe and its expected result are supplied. This grounds one alias by action; it does not autonomously understand unrestricted paraphrase."
+}

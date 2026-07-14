@@ -1,0 +1,88 @@
+{
+  "benchmark": "octonion_lm_replacement_gate",
+  "audited_file": "C:\\Users\\Rishabh\\Documents\\linear\\octonion_lm.py",
+  "seed": 20260714,
+  "permanent": {
+    "exact_permanent": 2.4047000000000005,
+    "implemented_permanent": 1.0,
+    "relative_error": 0.5841477107331476,
+    "passes_exact_permanent": false
+  },
+  "attention": {
+    "attention": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.1666666666666666,
+      0.16666666666666666
+    ],
+    "off_diagonal_mass": 0.8776681537430424,
+    "max_attention_uniform_deviation": 5.551115123125783e-17,
+    "max_change_when_permanent_is_patched": 0.0,
+    "uses_permanent_in_short_context": false
+  },
+  "codec": {
+    "sample": "amber axis owns blue bridge",
+    "encoded_prefix": [
+      1,
+      13,
+      2,
+      5,
+      18,
+      32,
+      1,
+      24,
+      9,
+      19,
+      32,
+      15
+    ],
+    "decoded": "!-\"%2@!8)3@/7.3@\",5%@\"2)$'%",
+    "roundtrip_exact": false
+  },
+  "solomonoff": {
+    "training_transitions": 1199,
+    "normalization_mass_after_train": 0.0,
+    "nonzero_likelihoods_after_train": 0,
+    "posterior_l1_change": 0.0,
+    "underflow_free": false
+  },
+  "octonion_lm_probe": {
+    "programs": 16,
+    "train_episodes": 1,
+    "eval_examples": 4,
+    "token_exact_answers": 0,
+    "decoded_exact_answers": 0,
+    "state_interface": false,
+    "examples": [
+      {
+        "query": "which object is kept by bridge axis",
+        "target": "lunar summit",
+        "decoded_prediction": "q+<++<<<<$$$"
+      },
+      {
+        "query": "which destination follows lunar summit",
+        "target": "flux orbit",
+        "decoded_prediction": "UUHHHHHHuu"
+      },
+      {
+        "query": "which name is merged with bridge axis",
+        "target": "summit delta",
+        "decoded_prediction": "q+A$$A$$9$99"
+      }
+    ]
+  },
+  "consequence_compiler_control": {
+    "facts": 32,
+    "noops": 12,
+    "passive_answer_accuracy": 0.5833333333333334,
+    "passive_false_noop_writes": 4,
+    "active_answer_accuracy": 1.0,
+    "active_false_noop_writes": 0,
+    "active_heap_isomorphic": true
+  },
+  "verdict": "fails_current_replacement_gate",
+  "reason": "The implementation does not compute the claimed permanent attention, does not use the permanent in short-context attention, does not round-trip text, and has no exact consequence-state interface.",
+  "salvage": "Octonions remain usable only as an experimental feature map. They must first improve a consequence gate after exact permanent and codec fixes."
+}

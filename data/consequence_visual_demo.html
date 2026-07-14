@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Model That Compiles Itself Away</title>
+  <style>
+    :root {
+      --ink: #17211c;
+      --muted: #5e6863;
+      --paper: #f7f6f2;
+      --panel: #ffffff;
+      --line: #d8ddd6;
+      --blue: #22577a;
+      --green: #1d7c4d;
+      --red: #a33b2f;
+      --gold: #b67816;
+      --slate: #2f3742;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      letter-spacing: 0;
+    }
+    main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 42px; }
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+      gap: 20px;
+      align-items: stretch;
+      min-height: 280px;
+    }
+    .title-band, .live-panel, .section, .action-row, .state-block {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .title-band {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+    }
+    .title-band:after {
+      content: "";
+      position: absolute;
+      right: 28px;
+      bottom: 28px;
+      width: min(260px, 34%);
+      aspect-ratio: 1;
+      border: 1px solid #c7d1ca;
+      background:
+        linear-gradient(90deg, transparent 48%, #c7d1ca 48% 52%, transparent 52%),
+        linear-gradient(0deg, transparent 48%, #c7d1ca 48% 52%, transparent 52%),
+        repeating-linear-gradient(45deg, #eef2ee 0 8px, #ffffff 8px 16px);
+      opacity: .95;
+    }
+    h1 { font-size: clamp(2.4rem, 6vw, 5.2rem); line-height: .94; margin: 0 0 18px; max-width: 760px; }
+    h2 { font-size: 1.12rem; margin: 0 0 14px; }
+    h3 { font-size: .92rem; margin: 0 0 10px; color: var(--muted); text-transform: uppercase; }
+    p { margin: 0; line-height: 1.45; }
+    .claim { font-size: 1.18rem; max-width: 650px; color: #303a35; position: relative; z-index: 1; }
+    .tagline { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; position: relative; z-index: 1; }
+    .tagline span {
+      border: 1px solid var(--line);
+      background: #fbfbf8;
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: .86rem;
+      color: var(--muted);
+    }
+    .live-panel { padding: 22px; display: grid; gap: 12px; align-content: start; }
+    .metric { display: grid; gap: 4px; padding: 12px; border-left: 4px solid var(--slate); background: #f8faf8; border-radius: 6px; min-height: 74px; }
+    .metric span { color: var(--muted); font-size: .82rem; text-transform: uppercase; }
+    .metric strong { font-size: 1.18rem; overflow-wrap: anywhere; }
+    .metric.good { border-color: var(--green); }
+    .metric.bad { border-color: var(--red); }
+    .metric.gold { border-color: var(--gold); }
+    .flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+    .flow-node {
+      background: var(--slate);
+      color: white;
+      border-radius: 8px;
+      padding: 16px;
+      min-height: 108px;
+      display: grid;
+      align-content: space-between;
+      border: 1px solid #20262d;
+    }
+    .flow-node:nth-child(2) { background: var(--blue); }
+    .flow-node:nth-child(3) { background: var(--green); }
+    .flow-node span { opacity: .75; font-size: .78rem; text-transform: uppercase; }
+    .flow-node strong { font-size: 1.02rem; }
+    .section { padding: 22px; margin-top: 20px; }
+    .actions { display: grid; gap: 10px; }
+    .action-row {
+      display: grid;
+      grid-template-columns: 44px minmax(220px, 1.4fr) minmax(170px, .8fr) minmax(170px, .8fr);
+      gap: 12px;
+      padding: 12px;
+      align-items: stretch;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #edf1ed;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .statement, .effect {
+      min-width: 0;
+      display: grid;
+      gap: 6px;
+      align-content: start;
+      padding: 10px;
+      border-radius: 6px;
+      background: #f9faf8;
+      border: 1px solid #ebeee9;
+    }
+    .label { color: var(--muted); font-size: .72rem; text-transform: uppercase; }
+    code { white-space: normal; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .91rem; }
+    .syntax code { color: var(--red); }
+    .write code { color: var(--green); }
+    .noop code { color: var(--gold); }
+    .state-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .state-block { padding: 14px; min-height: 150px; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: center; }
+    li b, li span { overflow-wrap: anywhere; }
+    li span { color: var(--green); }
+    .answer-band {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: center;
+      border: 1px solid #c8d7cd;
+      background: #f1f7f2;
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .answer-band strong { font-size: 1.5rem; color: var(--green); }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 8px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 12px; text-align: left; }
+    th { width: 30%; }
+    tr.good td, tr.good th { background: #f2f8f3; }
+    tr.bad td, tr.bad th { background: #fff6f3; }
+    .boundary { color: var(--muted); font-size: .96rem; margin-top: 12px; }
+    @media (max-width: 860px) {
+      main { padding: 14px; }
+      header, .flow, .state-grid, .action-row, .answer-band { grid-template-columns: 1fr; }
+      .title-band:after { display: none; }
+      h1 { font-size: 2.8rem; }
+      th, td { display: block; width: 100%; }
+      td { padding-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <section class="title-band">
+      <div>
+        <h1>The Model That Compiles Itself Away</h1>
+        <p class="claim">OpenAI reads messy text once. Verified consequences become executable state. The transcript is erased; the answer still survives.</p>
+      </div>
+      <div class="tagline">
+        <span>live API step</span><span>exact state</span><span>0 false NOOPs</span><span>honest boundary</span>
+      </div>
+    </section>
+    <aside class="live-panel">
+      <div class="metric gold"><span>OpenAI model</span><strong>gpt-5.4-2026-03-05</strong></div>
+      <div class="metric gold"><span>API tokens</span><strong>254</strong></div>
+      <div class="metric good"><span>Exact gate</span><strong>924 / 924</strong></div>
+      <div class="metric good"><span>False NOOP writes</span><strong>0</strong></div>
+    </aside>
+  </header>
+
+  <section class="flow">
+    <div class="flow-node"><span>Step 1</span><strong>Model normalizes messy language</strong></div>
+    <div class="flow-node"><span>Step 2</span><strong>Compiler stores verified consequences</strong></div>
+    <div class="flow-node"><span>Step 3</span><strong>Transcript deleted, state answers</strong></div>
+  </section>
+
+  <section class="section">
+    <h2>Compiled Consequences</h2>
+    <div class="actions"><article class="action-row"><div class="step-num">1</div><div class="statement"><span class="label">Text</span><p>merge identity amber alias with amber axis</p></div><div class="effect syntax"><span class="label">Syntax</span><code>NOOP</code></div><div class="effect write"><span class="label">Compiled</span><code>ALIAS(amber alias -&gt; amber axis)</code></div></article>
+<article class="action-row"><div class="step-num">2</div><div class="statement"><span class="label">Text</span><p>put blue bridge under amber axis custody</p></div><div class="effect syntax"><span class="label">Syntax</span><code>NOOP</code></div><div class="effect write"><span class="label">Compiled</span><code>OWN(amber axis -&gt; blue bridge)</code></div></article>
+<article class="action-row"><div class="step-num">3</div><div class="statement"><span class="label">Text</span><p>send blue bridge toward cedar delta</p></div><div class="effect syntax"><span class="label">Syntax</span><code>NOOP</code></div><div class="effect write"><span class="label">Compiled</span><code>POINT(blue bridge -&gt; cedar delta)</code></div></article>
+<article class="action-row"><div class="step-num">4</div><div class="statement"><span class="label">Text</span><p>ignore claim amber axis owns blue bridge</p></div><div class="effect syntax"><span class="label">Syntax</span><code>OWN(ignore claim amber axis -&gt; blue bridge)</code></div><div class="effect noop"><span class="label">Compiled</span><code>NOOP</code></div></article></div>
+  </section>
+
+  <section class="section">
+    <h2>State After Erasure</h2>
+    <div class="state-grid"><section class="state-block"><h3>aliases</h3><ul><li><b>amber alias</b><span>amber axis</span></li><li><b>amber axis</b><span>amber alias</span></li></ul></section>
+<section class="state-block"><h3>owned</h3><ul><li><b>amber axis</b><span>blue bridge</span></li></ul></section>
+<section class="state-block"><h3>points</h3><ul><li><b>blue bridge</b><span>cedar delta</span></li></ul></section></div>
+    <div class="answer-band">
+      <p>which destination follows the object kept by amber alias</p>
+      <strong>cedar delta</strong>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Held-Out Paraphrase Gate</h2>
+    <table>
+      <thead>
+        <tr><th>System</th><th>Heap exact</th><th>False NOOPs</th><th>Positive answers</th><th>All answers</th></tr>
+      </thead>
+      <tbody><tr class="bad"><th>Passive syntax</th><td>false</td><td>56</td><td>0 / 371</td><td>553 / 924</td></tr>
+<tr class="good"><th>Consequence compiled</th><td>true</td><td>0</td><td>371 / 371</td><td>924 / 924</td></tr></tbody>
+    </table>
+    <p class="boundary">This replaces repeated model inference with exact consequence state for action-sufficient text. It is not an open-domain frontier LM proof.</p>
+    <p class="boundary">Passive syntax wrote 56 false NOOP effects. Consequence compilation wrote 0.</p>
+  </section>
+</main>
+</body>
+</html>

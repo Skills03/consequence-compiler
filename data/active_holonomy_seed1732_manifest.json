@@ -1,0 +1,13 @@
+{
+  "schema": "sealed-active-holonomy-manifest-v1",
+  "dataset_seed": 1732,
+  "created_before_fresh_test_evaluation": true,
+  "files": {
+    "fisher_geometry_exponential_seed1732.pt": "63807192aa62ed9b8ae09eccf778ed1b8f12600382522de283a851537f83ec3c",
+    "fisher_geometry_cayley_seed1732.pt": "08ccc78005c28c168315ed9db26b1e82cd00f46ae4ad14ab894dc0f48259bd57",
+    "active_exponential_seed1732.pt": "3989996f5daf0693310030208d1dea4fb7c73a5beedf770dbb8c57c4eb5f2267",
+    "active_cayley_seed1732.pt": "21a0ff8ea2150a61759c1ba97ed89886b94538689a7b76c30546ef9f1fe18f5e",
+    "active_holonomy_seed1732_sealed.json": "bbce187975ae8889da53c4fb5e14575c17a2056c79186beae3dcb7ea8544bc06",
+    "active_holonomy_protocol_seed1732.json": "9bcefa907c15c0a64603347706c553e7bbf8533f1728c979407c7fc8e896e433"
+  }
+}

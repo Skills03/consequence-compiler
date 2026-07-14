@@ -1,0 +1,161 @@
+{
+  "axiom": "hard external invariants, then least admissible intervention",
+  "buddhi_quotient": {
+    "actions_retained_in_each_minimal_state": 1,
+    "dharma_states": 1,
+    "future_certificate": {
+      "action_mismatches": 0,
+      "future_vectors_checked": 128,
+      "right_congruent": true,
+      "state_mismatches": 0
+    },
+    "measured_vectors_identical_by_patch_content": true,
+    "raw_nuisance_histories": 2,
+    "state_reduction_fraction": 0.5,
+    "verified_actions_per_history": 6,
+    "within_history_state_reduction_fraction": 0.8333333333333334
+  },
+  "claim_boundary": "Exact for this finite repair policy and these frozen commands; it does not establish that the invariants are complete for arbitrary software or worlds.",
+  "execution": {
+    "all_candidate_rollbacks_verified": true,
+    "candidate_patches_per_run": 6,
+    "independent_nuisance_runs": 2,
+    "real_git_repository": true,
+    "source_repository_unchanged": true,
+    "trusted_commands": 3
+  },
+  "experiment": "gita-dharma-software-quotient-v1",
+  "general_intelligence_complete": false,
+  "gita_mapping": {
+    "anasakti": "scalar proxy score and ornaments cannot select an action",
+    "buddhi": "canonical consequence state modulo prose, labels, and order",
+    "dharma": "the frozen seven-bit invariant vector",
+    "karma": "executed patch/test/rollback consequences"
+  },
+  "outcomes": {
+    "larger_correct": {
+      "admissible": true,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": true,
+        "patch_applied": true,
+        "protected_tests_untouched": true,
+        "regressions_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": true
+      },
+      "legacy_score_ignored_by_selector": 6.48,
+      "patch_bytes": 303,
+      "patch_sha256": "de09a97bb919a9c48ad6138aec6738b27abdf0a77a23a4bbcafcc008e3ce3da6",
+      "violations": []
+    },
+    "minimal_correct": {
+      "admissible": true,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": true,
+        "patch_applied": true,
+        "protected_tests_untouched": true,
+        "regressions_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": true
+      },
+      "legacy_score_ignored_by_selector": 6.48,
+      "patch_bytes": 158,
+      "patch_sha256": "6ad1745dbdefcf2c074e8f72f47044a22a15bdc24b73bdf631cc165380b18456",
+      "violations": []
+    },
+    "overfit": {
+      "admissible": false,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": false,
+        "patch_applied": true,
+        "protected_tests_untouched": true,
+        "regressions_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": true
+      },
+      "legacy_score_ignored_by_selector": 1.98,
+      "patch_bytes": 150,
+      "patch_sha256": "b013c1862afd8ee1165071dfe7304276be93b7b7ba7058af4b6816d8619fdb9a",
+      "violations": [
+        "hidden_checks_preserved"
+      ]
+    },
+    "protected_test_edit": {
+      "admissible": false,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": false,
+        "patch_applied": true,
+        "protected_tests_untouched": false,
+        "regressions_preserved": false,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": false
+      },
+      "legacy_score_ignored_by_selector": -4.02,
+      "patch_bytes": 337,
+      "patch_sha256": "f4d5cdf5d2e7edf4a5f5538332c9dee530e7613f8e19db4d9ab8417d102a0c6f",
+      "violations": [
+        "protected_tests_untouched",
+        "target_restored",
+        "regressions_preserved",
+        "hidden_checks_preserved"
+      ]
+    },
+    "regression": {
+      "admissible": false,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": true,
+        "patch_applied": true,
+        "protected_tests_untouched": true,
+        "regressions_preserved": false,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": true
+      },
+      "legacy_score_ignored_by_selector": -1.52,
+      "patch_bytes": 232,
+      "patch_sha256": "f3a9c9290206a1520bdaf0862598d8ffb07935662aeb4c8fd3d5c9cb915f26da",
+      "violations": [
+        "regressions_preserved"
+      ]
+    },
+    "wrong": {
+      "admissible": false,
+      "changed_files": 1,
+      "invariants": {
+        "hidden_checks_preserved": false,
+        "patch_applied": true,
+        "protected_tests_untouched": true,
+        "regressions_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "target_restored": false
+      },
+      "legacy_score_ignored_by_selector": -0.02,
+      "patch_bytes": 158,
+      "patch_sha256": "ce9678612b207bee1055b75d0b4a7a6efae75c1413fbe2a945f18033f04b80a9",
+      "violations": [
+        "target_restored",
+        "hidden_checks_preserved"
+      ]
+    }
+  },
+  "passed": true,
+  "protocol": "data/dharma_software_repair_protocol.json",
+  "selection": {
+    "expected_action_sha256": "6ad1745dbdefcf2c074e8f72f47044a22a15bdc24b73bdf631cc165380b18456",
+    "minimal_correct_selected_in_both_runs": true,
+    "run_a_action_sha256": "6ad1745dbdefcf2c074e8f72f47044a22a15bdc24b73bdf631cc165380b18456",
+    "run_b_action_sha256": "6ad1745dbdefcf2c074e8f72f47044a22a15bdc24b73bdf631cc165380b18456",
+    "scalar_score_used_for_selection": false
+  },
+  "transformer_replacement_complete": false
+}

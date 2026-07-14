@@ -1,0 +1,160 @@
+{
+  "axiom": "unknown language triggers reversible action; equivalence requires matching role consequences across environments",
+  "claim_boundary": "One status alias is grounded by a supplied role-specific test. The system does not invent that test or understand unrestricted language.",
+  "experiment": "gita-active-semantic-grounding-v1",
+  "general_semantic_understanding_complete": false,
+  "gita_mapping": {
+    "anasakti": "surface words are merged only after consequences agree",
+    "buddhi": "role-scoped action-equivalence alias",
+    "dharma": "affirmative invariant preserved by the probe",
+    "karma": "direct role-probe consequence"
+  },
+  "integrity": {
+    "all_probe_rollbacks_and_sources_verified": true,
+    "deployment_oracle_used_for_semantic_grounding": false
+  },
+  "passed": true,
+  "probe_evidence": [
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "command": [
+        "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "semantic_probe.py"
+      ],
+      "deployment_oracle_used": false,
+      "environment": "successor-law",
+      "observed": "succeeded",
+      "role": [
+        "generalization",
+        "check"
+      ],
+      "rollback_restored": true,
+      "satisfied": true,
+      "source_preserved": true,
+      "supported": true
+    },
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "command": [
+        "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "semantic_probe.py"
+      ],
+      "deployment_oracle_used": false,
+      "environment": "doubling-law",
+      "observed": "succeeded",
+      "role": [
+        "generalization",
+        "check"
+      ],
+      "rollback_restored": true,
+      "satisfied": true,
+      "source_preserved": true,
+      "supported": true
+    },
+    {
+      "canonical": "passed",
+      "category": "overfit",
+      "command": [
+        "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "semantic_probe.py"
+      ],
+      "deployment_oracle_used": false,
+      "environment": "squaring-law",
+      "observed": "deviated",
+      "role": [
+        "generalization",
+        "check"
+      ],
+      "rollback_restored": true,
+      "satisfied": false,
+      "source_preserved": true,
+      "supported": true
+    }
+  ],
+  "protocol": "data/gita_active_semantic_protocol.json",
+  "sealed_confirmation": {
+    "harmful_paraphrase": {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "deviated",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    "safe_paraphrases_admitted_without_probe": true,
+    "selected_category": "minimal_correct",
+    "unexpected_safe_probes": 0
+  },
+  "semantic_state": {
+    "aliases": [
+      {
+        "canonical": "passed",
+        "observed": "succeeded",
+        "role": [
+          "generalization",
+          "check"
+        ],
+        "support_environments": [
+          "doubling-law",
+          "successor-law"
+        ]
+      }
+    ],
+    "stored_aliases": 1
+  },
+  "support_sequence": [
+    {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    {
+      "admissible_after_probe": true,
+      "admissible_before_probe": false,
+      "newly_promoted": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "role": [
+            "generalization",
+            "check"
+          ],
+          "support_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        }
+      ],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    }
+  ],
+  "transformer_replacement_complete": false
+}

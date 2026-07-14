@@ -1,0 +1,57 @@
+{
+  "protocol": "positive-action-tensor-fresh-seed-confirmation-v1",
+  "status": "frozen_before_execution",
+  "frozen_local_date": "2026-07-13",
+  "hypothesis": "a positive initialize-act-measure tensor beats matched recurrent and attention controls under equal sampled data and stored-scalar budgets",
+  "discovery": {
+    "candidate_validation_bits_per_byte": 3.309659145930674,
+    "gru_validation_bits_per_byte": 3.3582364840822976,
+    "transformer_validation_bits_per_byte": 3.5599981942904355,
+    "report_sha256": "2F93FAFF0D6571AE5896101FC963B28D7EB45D48C1505BA06261EFF668C82BC3"
+  },
+  "frozen_code_sha256": {
+    "positive_action_tensor_text.py": "6062FD95EEE1E0D7060A75448F9201289ACDB5BBB8B3302752059DCAECC3CDCB",
+    "positive_action_confirmation.py": "EFDBB3E4DD28993F0CB911BAC9A6F6BC6C0CE1DF32A7E4830207528C6171AE9E"
+  },
+  "data": {
+    "dataset": "wikitext-2-raw-v1",
+    "train_sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation_sha256": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+    "training_seed": 271828,
+    "training_prediction_bytes_per_model": 614400,
+    "sequence_length": 64
+  },
+  "candidate": {
+    "first_rank": 5,
+    "second_rank": 21,
+    "stored_scalars": 33536,
+    "first_nmf_max_iterations": 800,
+    "second_nmf_max_iterations": 1000,
+    "refinement_steps": 500,
+    "refinement_learning_rate": 0.03,
+    "gauge_interval": 100
+  },
+  "controls": {
+    "retrain_on_confirmation_schedule": true,
+    "gru_initialization_seed": 271829,
+    "transformer_initialization_seed": 271830,
+    "steps": 300,
+    "batch_size": 32,
+    "learning_rate": 0.003,
+    "selection_windows": 128,
+    "selection_rule": "best checkpoint at 50-step intervals"
+  },
+  "confirmation": {
+    "validation_seed": 161803,
+    "distinct_random_windows": 4096,
+    "exclude_control_selection_starts": true,
+    "required_relative_advantage_over_best_control": 0.01
+  },
+  "sealed_test_rule": {
+    "open_only_if_confirmation_passes": true,
+    "test_seed": 141421,
+    "distinct_random_windows": 4096,
+    "evaluate_once": true
+  },
+  "claim_limit": "Passing confirms one finite-horizon byte predictor only; it does not establish a general transformer replacement."
+}

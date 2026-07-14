@@ -1,0 +1,14 @@
+{
+  "experiment": "frozen-action-program-scaling-audit",
+  "checkpoint": "checkpoints\\semantic_quotient_seed271828.pt",
+  "seed_offsets": {"familiar": 9000, "paraphrase": 10000},
+  "train_facts_max": 16,
+  "samples_per_setting": 256,
+  "results": {
+    "familiar_128": {"hard_accuracy": 1.0, "soft_accuracy": 0.99609375},
+    "paraphrase_128": {"hard_accuracy": 1.0, "soft_accuracy": 0.99609375},
+    "familiar_256": {"hard_accuracy": 1.0, "soft_accuracy": 0.984375},
+    "paraphrase_256": {"hard_accuracy": 1.0, "soft_accuracy": 0.96875}
+  },
+  "verdict": "Hard execution remained exact through 16x the maximum trained fact count. This is synthetic state-length scaling, not language-model scaling."
+}

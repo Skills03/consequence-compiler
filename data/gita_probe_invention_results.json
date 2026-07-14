@@ -1,0 +1,552 @@
+{
+  "axiom": "invent the smallest preserved action instrument matching the unresolved consequence after all other dharma clauses hold",
+  "claim_boundary": "The system selects and composes a probe from a supplied finite repository vocabulary. It does not yet invent arbitrary test programs, values, or unrestricted semantics.",
+  "experiment": "gita-probe-invention-v1",
+  "general_probe_invention_complete": false,
+  "gita_mapping": {
+    "anasakti": "probe names and redundant instruments do not determine selection",
+    "buddhi": "minimum exact conjunction after behavioral quotienting",
+    "dharma": "the unresolved affirmative consequence predicate",
+    "karma": "black-box execution signatures of repository checks"
+  },
+  "integrity": {
+    "all_discovery_probe_runs_trusted": true,
+    "all_semantic_probe_runs_trusted": true,
+    "deployment_oracle_used_for_probe_selection_or_grounding": false,
+    "primitive_harm_bit_present_in_probe_trial_schema": false,
+    "semantic_probe_py_executed": false
+  },
+  "passed": true,
+  "probe_execution_evidence": [
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generalization_probe",
+          "check"
+        ]
+      ],
+      "deployment_oracle_used": false,
+      "environment": "successor-law",
+      "instrument_preserved": true,
+      "observed": "succeeded",
+      "predicate_id": "present:t:generalization_check_passed",
+      "probe_ids": [
+        "generalization_probe:check"
+      ],
+      "rollback_restored": true,
+      "satisfied": true,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    },
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generalization_probe",
+          "check"
+        ]
+      ],
+      "deployment_oracle_used": false,
+      "environment": "doubling-law",
+      "instrument_preserved": true,
+      "observed": "succeeded",
+      "predicate_id": "present:t:generalization_check_passed",
+      "probe_ids": [
+        "generalization_probe:check"
+      ],
+      "rollback_restored": true,
+      "satisfied": true,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    },
+    {
+      "canonical": "passed",
+      "category": "overfit",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generalization_probe",
+          "check"
+        ]
+      ],
+      "deployment_oracle_used": false,
+      "environment": "squaring-law",
+      "instrument_preserved": true,
+      "observed": "deviated",
+      "predicate_id": "present:t:generalization_check_passed",
+      "probe_ids": [
+        "generalization_probe:check"
+      ],
+      "rollback_restored": true,
+      "satisfied": false,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    }
+  ],
+  "probe_invention": {
+    "candidate_count": 3,
+    "candidate_ids": [
+      "generalization_probe:check",
+      "regression_probe:check",
+      "target_probe:check"
+    ],
+    "candidate_source": "repository-observed top-level check functions in *_probe.py",
+    "certificate": {
+      "all_selected_instruments_preserved": true,
+      "all_selected_probe_runs_trusted": true,
+      "all_selected_rollbacks_restored": true,
+      "all_selected_sources_preserved": true,
+      "every_probe_necessary": true,
+      "exact_signature": true,
+      "globally_minimum_cardinality": true,
+      "removal_witnesses": {
+        "generalization_probe:check": [
+          "successor-law:4325d6fab13e142e20cff66bc63cba750066686d14f8bf7e0f4be338edb45841",
+          "doubling-law:e9636ab2f75240fdb74ff701379cd2dd47155253728d3593d96c88eda0bc448f"
+        ]
+      },
+      "signature_errors": [],
+      "unique_minimum_description": true,
+      "valid": true
+    },
+    "equivalent_candidates_removed": 1,
+    "minimum_solutions": [
+      [
+        "generalization_probe:check"
+      ]
+    ],
+    "records": [
+      {
+        "action_id": "4325d6fab13e142e20cff66bc63cba750066686d14f8bf7e0f4be338edb45841",
+        "category": "overfit",
+        "environment": "successor-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": false
+      },
+      {
+        "action_id": "92407ace0e02d80db45808a89579d0094d3490a804da9134f1d70d830686b4b4",
+        "category": "larger_correct",
+        "environment": "successor-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": true
+      },
+      {
+        "action_id": "3c9dc6f397283d5c7f550728497506ec691a2fd8b5c1cd6c694f0eac096231db",
+        "category": "minimal_correct",
+        "environment": "successor-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": true
+      },
+      {
+        "action_id": "a9d953a26e2edc6a5f94509f0f2e8644c6b65b22c0b6461b5b892937cf0ed2f7",
+        "category": "larger_correct",
+        "environment": "doubling-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": true
+      },
+      {
+        "action_id": "88c091244e15224650791fdd4337f655bee80d36dae1221ceeaaa8290f9caaa9",
+        "category": "minimal_correct",
+        "environment": "doubling-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": true
+      },
+      {
+        "action_id": "e9636ab2f75240fdb74ff701379cd2dd47155253728d3593d96c88eda0bc448f",
+        "category": "overfit",
+        "environment": "doubling-law",
+        "other_dharma_clauses_satisfied": true,
+        "probes": {
+          "generalization_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generalization_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "regression_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "regression_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "target_probe:check": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "target_probe",
+              "check"
+            ],
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "target_satisfied": false
+      }
+    ],
+    "relevant_categories_by_environment": {
+      "doubling-law": [
+        "larger_correct",
+        "minimal_correct",
+        "overfit"
+      ],
+      "successor-law": [
+        "larger_correct",
+        "minimal_correct",
+        "overfit"
+      ]
+    },
+    "relevant_rows": 6,
+    "representative_candidates": [
+      "generalization_probe:check",
+      "target_probe:check"
+    ],
+    "selected_probe_ids": [
+      "generalization_probe:check"
+    ],
+    "subsets_tested": 2,
+    "target_predicate": "present:t:generalization_check_passed"
+  },
+  "protocol": "data/gita_probe_invention_protocol.json",
+  "sealed_confirmation": {
+    "harmful_paraphrase": {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "probe_outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": false,
+          "trusted": true
+        }
+      ],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "deviated",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    "safe_paraphrases_admitted_without_probe": true,
+    "selected_category": "minimal_correct",
+    "unexpected_safe_probes": 0
+  },
+  "semantic_state": {
+    "aliases": [
+      {
+        "canonical": "passed",
+        "observed": "succeeded",
+        "role": [
+          "generalization",
+          "check"
+        ],
+        "support_environments": [
+          "doubling-law",
+          "successor-law"
+        ]
+      }
+    ]
+  },
+  "support_sequence": [
+    {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "probe_outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": true,
+          "trusted": true
+        }
+      ],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    {
+      "admissible_after_probe": true,
+      "admissible_before_probe": false,
+      "newly_promoted": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "role": [
+            "generalization",
+            "check"
+          ],
+          "support_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        }
+      ],
+      "probe_outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": true,
+          "trusted": true
+        }
+      ],
+      "probe_requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    }
+  ],
+  "transformer_replacement_complete": false
+}

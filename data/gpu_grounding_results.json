@@ -1,0 +1,24 @@
+{
+  "schema": "causal-machine-grounding-hardware-v1",
+  "passed": true,
+  "backend": "torch",
+  "device": "cuda",
+  "uses_gpu": true,
+  "epochs": 40,
+  "training_steps": 40,
+  "training_loss": 0.00045489106560125947,
+  "positive_similarity": 0.9998066380372616,
+  "negative_similarity": 0.08588104949442353,
+  "separation_margin": 0.913925588542838,
+  "wall_seconds_diagnostic_only": 1.8987213000655174,
+  "wall_time_is_efficiency_claim": false,
+  "python": "3.12.10",
+  "torch": {
+    "available": true,
+    "version": "2.5.1+cu121",
+    "cuda_available": true,
+    "cuda_version": "12.1",
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "benchmark": "transformer_replacement_gate",
+  "seed": 20260714,
+  "device": "cpu",
+  "transformer": {
+    "parameters": 24836,
+    "steps": 5,
+    "batch": 4,
+    "max_len": 256,
+    "train_facts": [
+      4,
+      16
+    ],
+    "short_eval": {
+      "facts": 16,
+      "noops": 6,
+      "samples": 8,
+      "exact": 0,
+      "length_exact": 1,
+      "exact_accuracy": 0.0,
+      "length_accuracy": 0.125
+    },
+    "long_64_eval": {
+      "facts": 64,
+      "noops": 24,
+      "samples": 8,
+      "exact": 0,
+      "length_exact": 3,
+      "exact_accuracy": 0.0,
+      "length_accuracy": 0.375
+    },
+    "long_256_eval": {
+      "facts": 256,
+      "noops": 96,
+      "samples": 8,
+      "exact": 0,
+      "length_exact": 4,
+      "exact_accuracy": 0.0,
+      "length_accuracy": 0.5
+    }
+  },
+  "consequence_compiler_256": {
+    "calibration_examples": 38,
+    "heap_isomorphic": true,
+    "false_noop_writes": 0,
+    "answer_accuracy": 1.0,
+    "positive_answer_accuracy": 1.0
+  },
+  "seconds": 1.1732672998914495,
+  "claim_boundary": "Local Transformer baseline on a finite synthetic grammar; not a frontier-model or optimized scaling-law comparison."
+}

@@ -1,0 +1,107 @@
+{
+  "experiment": "learned-causal-memory-v1",
+  "model": "root",
+  "seed": 31415,
+  "steps": 1000,
+  "parameters": 58244,
+  "fit_seconds": 5.8086705999448895,
+  "train_bindings": [
+    8,
+    32
+  ],
+  "tasks": [
+    "bind",
+    "overwrite",
+    "one-to-three-hop composition"
+  ],
+  "input": "raw token ids only",
+  "scores": {
+    "32": {
+      "model": 0.998046875,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.9941176470588236,
+        "3": 1.0
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0859375,
+      "diagnostics": {
+        "write_on": 0.9611822962760925,
+        "harmful_write_off": 0.07212729007005692,
+        "other": 0.9647154211997986,
+        "hop_accuracy": 1.0
+      },
+      "samples": 1024
+    },
+    "64": {
+      "model": 0.9990234375,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.9972602739726028
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0458984375,
+      "diagnostics": {
+        "write_on": 0.9661108255386353,
+        "harmful_write_off": 0.07555790990591049,
+        "other": 0.9670885801315308,
+        "hop_accuracy": 1.0
+      },
+      "samples": 1024
+    },
+    "128": {
+      "model": 0.998046875,
+      "by_hop": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.9942196531791907
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0146484375,
+      "diagnostics": {
+        "write_on": 0.9688583612442017,
+        "harmful_write_off": 0.07772105187177658,
+        "other": 0.9688351154327393,
+        "hop_accuracy": 1.0
+      },
+      "samples": 1024
+    },
+    "256": {
+      "model": 0.99609375,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.9885057471264368,
+        "3": 1.0
+      },
+      "symbolic_root": 1.0,
+      "local": 0.0078125,
+      "diagnostics": {
+        "write_on": 0.9701391458511353,
+        "harmful_write_off": 0.07828372716903687,
+        "other": 0.9695228934288025,
+        "hop_accuracy": 1.0
+      },
+      "samples": 256
+    },
+    "512": {
+      "model": 0.98828125,
+      "by_hop": {
+        "1": 1.0,
+        "2": 0.9787234042553191,
+        "3": 0.9876543209876543
+      },
+      "symbolic_root": 1.0,
+      "local": 0.015625,
+      "diagnostics": {
+        "write_on": 0.9707512259483337,
+        "harmful_write_off": 0.07912188023328781,
+        "other": 0.9694585204124451,
+        "hop_accuracy": 1.0
+      },
+      "samples": 256
+    }
+  },
+  "passed": false,
+  "limitation": "Token identity is the memory address; semantic key discovery remains unresolved."
+}

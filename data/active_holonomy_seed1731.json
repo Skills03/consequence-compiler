@@ -1,0 +1,76 @@
+{
+  "method": "maximal_predictive_disagreement_holonomy_queries",
+  "dataset_seed": 1731,
+  "active_seed": 9901,
+  "candidate_pool": 512,
+  "active_queries": 64,
+  "target_or_oracle_used_for_selection": false,
+  "selected_disagreement": {
+    "minimum": 0.05439483001828194,
+    "mean": 0.0829116627573967,
+    "maximum": 0.15554121136665344,
+    "pool_mean": 0.021060580387711525
+  },
+  "fine_tuning": {
+    "steps": 400,
+    "learning_rate": 0.003,
+    "seconds": [
+      20.77731080004014,
+      19.741625600028783
+    ]
+  },
+  "before": {
+    "test_long": {
+      "count": 256,
+      "correct": 205,
+      "accuracy": 0.80078125,
+      "sampled_negative_log_likelihood": 0.47786527781601934,
+      "oracle_cross_entropy": 0.48619647544382333,
+      "oracle_entropy": 0.43888067924196467,
+      "oracle_kl": 0.04731579620185866,
+      "oracle_brier": 0.03579039889828594,
+      "oracle_expected_accuracy": 0.8074604094090867
+    },
+    "test_composition": {
+      "count": 256,
+      "correct": 151,
+      "accuracy": 0.58984375,
+      "sampled_negative_log_likelihood": 0.6645366972165079,
+      "oracle_cross_entropy": 0.6489042008463994,
+      "oracle_entropy": 0.5255400137463525,
+      "oracle_kl": 0.12336418710004693,
+      "oracle_brier": 0.11032415108243568,
+      "oracle_expected_accuracy": 0.615296622091058
+    }
+  },
+  "after": {
+    "test_long": {
+      "count": 256,
+      "correct": 205,
+      "accuracy": 0.80078125,
+      "sampled_negative_log_likelihood": 0.47918978529893674,
+      "oracle_cross_entropy": 0.4878871965953312,
+      "oracle_entropy": 0.43888067924196467,
+      "oracle_kl": 0.04900651735336653,
+      "oracle_brier": 0.03843777472900332,
+      "oracle_expected_accuracy": 0.8051312495917637
+    },
+    "test_composition": {
+      "count": 256,
+      "correct": 177,
+      "accuracy": 0.69140625,
+      "sampled_negative_log_likelihood": 0.6249422876583445,
+      "oracle_cross_entropy": 0.6051071710073169,
+      "oracle_entropy": 0.5255400137463525,
+      "oracle_kl": 0.07956715726096442,
+      "oracle_brier": 0.06874751855952696,
+      "oracle_expected_accuracy": 0.6988898184515518
+    }
+  },
+  "oracle_probabilities_used_for_update": false,
+  "checkpoints": [
+    "data\\active_exponential_seed1731.pt",
+    "data\\active_cayley_seed1731.pt"
+  ],
+  "status": "development_protocol_not_fresh_confirmation"
+}

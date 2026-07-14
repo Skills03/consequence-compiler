@@ -1,0 +1,834 @@
+{
+  "experiment": "predictive-spectrum-raw-text-v1",
+  "axiom": "architecture dimension equals reproducible predictive rank",
+  "config": {
+    "seed": 31415,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "horizons": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "maximum_rank": 128,
+    "exploratory_rank": 32,
+    "retained_masses": [
+      0.5,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "split_coverage_floor": 0.9,
+    "maximum_null_fraction": 0.5,
+    "null_replicates": 3,
+    "power_iterations": 400,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "data": {
+    "training_windows": 9600,
+    "training_prediction_bytes": 614400,
+    "window_tokens": 65
+  },
+  "horizons": [
+    {
+      "horizon": 1,
+      "status": "identified",
+      "samples": 614400,
+      "unique_past_blocks": 172,
+      "unique_future_blocks": 172,
+      "observed_joint_entries": 2178,
+      "split_sample_coverage": {
+        "past": 0.999892578125,
+        "future": 0.9998925781250001,
+        "pair": 0.9981396484375
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.21166753768920898,
+        "shuffled_null_maximum": 0.002563178539276123,
+        "shuffled_null_mean": 0.002550701300303141,
+        "shuffled_null_standard_deviation": 1.1420301095701498e-05,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.01210945507874539,
+        "excess_over_null": 0.20910435914993286
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 1.8509471644015116,
+            "top_mode_mass": 0.5402639358013991,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.9999998807907104,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 4,
+              "0.95": 6,
+              "0.99": 10
+            },
+            "leading_singular_values": [
+              0.061125341802835464,
+              0.036741793155670166,
+              0.028094502165913582,
+              0.019643442705273628,
+              0.016963837668299675,
+              0.010838374495506287,
+              0.009446188807487488,
+              0.006836067885160446,
+              0.006066377740353346,
+              0.005472434684634209,
+              0.003864418249577284,
+              0.002593322191387415,
+              0.002178449183702469,
+              0.002042826497927308,
+              0.0017645932966843247,
+              0.0015743373660370708
+            ],
+            "solver": "exact_dense",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 1.0002693659544704,
+            "top_mode_mass": 0.9997307065840078,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.9999998807907104,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 1,
+              "0.95": 1,
+              "0.99": 1
+            },
+            "leading_singular_values": [
+              0.07126370817422867,
+              0.0005421878886409104,
+              0.00045792272430844605,
+              0.0003877215494867414,
+              0.0003744164132513106,
+              0.0003435916150920093,
+              0.00030451579368673265,
+              0.00025177450152114034,
+              0.0002254279243061319,
+              0.00021363081759773195,
+              0.000191271145013161,
+              0.0001840165350586176,
+              0.00015571068797726184,
+              0.0001360045134788379,
+              0.00011727564560715109,
+              0.00010905625822488219
+            ],
+            "solver": "exact_dense",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            0.8577345098769422,
+            67.76579470959773,
+            61.35205936403755,
+            50.66378882287366,
+            45.307409258561115,
+            31.544350966201293,
+            31.020357575295925,
+            27.151549675837423,
+            26.91049815157409,
+            25.61631671952328,
+            20.20387471048694,
+            14.092875895969481,
+            13.990363872906297,
+            15.020284589637305,
+            15.046545150519517,
+            14.436011208001187
+          ]
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 1.5329418802605983,
+            "top_mode_mass": 0.652340452613899,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 1.0,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 5,
+              "0.95": 8,
+              "0.99": 17
+            },
+            "leading_singular_values": [
+              0.8076759576797485,
+              0.3480367362499237,
+              0.2923484742641449,
+              0.20194216072559357,
+              0.15111608803272247,
+              0.12138150632381439,
+              0.10006611049175262,
+              0.09279707819223404,
+              0.08709270507097244,
+              0.08053244650363922,
+              0.07058151811361313,
+              0.0626361072063446,
+              0.0568331778049469,
+              0.045855969190597534,
+              0.04505901038646698,
+              0.04408179223537445
+            ],
+            "solver": "exact_dense",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 1.004726229159424,
+            "top_mode_mass": 0.9952960030083241,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 1.0,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 1,
+              "0.95": 1,
+              "0.99": 1
+            },
+            "leading_singular_values": [
+              0.9976451992988586,
+              0.01951884664595127,
+              0.012989218346774578,
+              0.012897071428596973,
+              0.012344236485660076,
+              0.01207413524389267,
+              0.01170335616916418,
+              0.011273245327174664,
+              0.011181239038705826,
+              0.010990744456648827,
+              0.010907567106187344,
+              0.010709412395954132,
+              0.010495677590370178,
+              0.01031413208693266,
+              0.010169164277613163,
+              0.01003609411418438
+            ],
+            "solver": "exact_dense",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            0.8095823627952906,
+            17.83080437911611,
+            22.50701054207311,
+            15.65798575619443,
+            12.241833523545132,
+            10.053018611433187,
+            8.550206372032429,
+            8.231620575890647,
+            7.789181929613142,
+            7.327296783333116,
+            6.470876358264676,
+            5.848696911700558,
+            5.41491269292528,
+            4.445935809634831,
+            4.430945273021288,
+            4.392325513674891
+          ]
+        }
+      },
+      "seconds": 4.138091800035909
+    },
+    {
+      "horizon": 2,
+      "status": "identified",
+      "samples": 595200,
+      "unique_past_blocks": 2160,
+      "unique_future_blocks": 2165,
+      "observed_joint_entries": 50364,
+      "split_sample_coverage": {
+        "past": 0.9981048387096774,
+        "future": 0.9980745967741935,
+        "pair": 0.945213373655914
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.5201995372772217,
+        "shuffled_null_maximum": 0.09422945976257324,
+        "shuffled_null_mean": 0.09412956237792969,
+        "shuffled_null_standard_deviation": 7.116731353725928e-05,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.1811409911200229,
+        "excess_over_null": 0.42597007751464844
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 3.9785243758519213,
+            "top_mode_mass": 0.2513494716959903,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.9960982203483582,
+            "rank_at_retained_mass": {
+              "0.5": 3,
+              "0.9": 20,
+              "0.95": 34,
+              "0.99": 89
+            },
+            "leading_singular_values": [
+              0.012439122423529625,
+              0.011122048832476139,
+              0.0069059706293046474,
+              0.006373848300427198,
+              0.005734301637858152,
+              0.005364416632801294,
+              0.0050651091150939465,
+              0.004121800884604454,
+              0.004121408332139254,
+              0.0031991840805858374,
+              0.0029846157412976027,
+              0.002779174130409956,
+              0.0026135912630707026,
+              0.0024953586980700493,
+              0.0024106050841510296,
+              0.0022300316486507654
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 1.0339296488539202,
+            "top_mode_mass": 0.9671837935090358,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.9966497421264648,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 1,
+              "0.95": 1,
+              "0.99": 55
+            },
+            "leading_singular_values": [
+              0.006927015725523233,
+              0.0002523289294913411,
+              0.0002466209698468447,
+              0.00022554164752364159,
+              0.00021738512441515923,
+              0.00021379411919042468,
+              0.00020432649762369692,
+              0.0001988491421798244,
+              0.00019670516485348344,
+              0.0001854850706877187,
+              0.00017908720474224538,
+              0.00017747066158335656,
+              0.00017314526485279202,
+              0.0001659923727856949,
+              0.00016204632993321866,
+              0.00015881677973084152
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            1.7957404626203637,
+            44.077581016558796,
+            28.002365871780324,
+            28.26018329833776,
+            26.378537415038846,
+            25.091506974629418,
+            24.78929152117232,
+            20.728280944139065,
+            20.952212084563715,
+            17.247663484313303,
+            16.665711799976258,
+            15.659907421399902,
+            15.094789137276008,
+            15.032972034755428,
+            14.876023944167514,
+            14.041536747125614
+          ]
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 3.5612193667113266,
+            "top_mode_mass": 0.28080269621903925,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.9374370574951172,
+            "rank_at_retained_mass": {
+              "0.5": 4,
+              "0.9": 88,
+              "0.95": ">128",
+              "0.99": ">128"
+            },
+            "leading_singular_values": [
+              0.5299081802368164,
+              0.3620836138725281,
+              0.24586716294288635,
+              0.21236349642276764,
+              0.16489528119564056,
+              0.14372046291828156,
+              0.1288539469242096,
+              0.12515565752983093,
+              0.11919690668582916,
+              0.11107666045427322,
+              0.10816670954227448,
+              0.10452800244092941,
+              0.09987277537584305,
+              0.09511397033929825,
+              0.09431026875972748,
+              0.09340891242027283
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 1.1768107920722388,
+            "top_mode_mass": 0.8497542737852584,
+            "computed_rank": 128,
+            "retained_mass_at_computed_rank": 0.938919723033905,
+            "rank_at_retained_mass": {
+              "0.5": 1,
+              "0.9": 57,
+              "0.95": ">128",
+              "0.99": ">128"
+            },
+            "leading_singular_values": [
+              0.921821117401123,
+              0.07322662323713303,
+              0.03544401749968529,
+              0.032011210918426514,
+              0.031735654920339584,
+              0.03172150254249573,
+              0.03136333078145981,
+              0.031234005466103554,
+              0.031012069433927536,
+              0.03089648298919201,
+              0.030671285465359688,
+              0.030528899282217026,
+              0.030402688309550285,
+              0.030292851850390434,
+              0.030190730467438698,
+              0.029961375519633293
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            0.5748492524566793,
+            4.944699043406339,
+            6.936774674176522,
+            6.634035087392633,
+            5.195899741459507,
+            4.53069531387255,
+            4.108426742748274,
+            4.007031940416835,
+            3.8435650655233755,
+            3.5951231243093034,
+            3.5266441527023225,
+            3.4239034127842465,
+            3.2849981672334674,
+            3.1398156505384405,
+            3.123815399612241,
+            3.117644327079149
+          ]
+        }
+      },
+      "seconds": 5.247434200020507
+    },
+    {
+      "horizon": 4,
+      "status": "null_saturated",
+      "samples": 556800,
+      "unique_past_blocks": 49026,
+      "unique_future_blocks": 49078,
+      "observed_joint_entries": 338530,
+      "split_sample_coverage": {
+        "past": 0.9425844109195403,
+        "future": 0.9427370689655172,
+        "pair": 0.4236386494252874
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.9119043946266174,
+        "shuffled_null_maximum": 0.8443862199783325,
+        "shuffled_null_mean": 0.8443370660146078,
+        "shuffled_null_standard_deviation": 3.727984513784756e-05,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.925959152027192,
+        "excess_over_null": 0.06751817464828491
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 3.4584895509294014,
+            "top_mode_mass": 0.28914356549993614,
+            "computed_rank": 32,
+            "retained_mass_at_computed_rank": 0.6074905395507812,
+            "rank_at_retained_mass": {
+              "0.5": 12,
+              "0.9": ">32",
+              "0.95": ">32",
+              "0.99": ">32"
+            },
+            "leading_singular_values": [
+              0.0022128375712782145,
+              0.0011490833712741733,
+              0.0005889525637030602,
+              0.0005731992423534393,
+              0.0005679957685060799,
+              0.0005509237525984645,
+              0.000490435166284442,
+              0.00047462343354709446,
+              0.000435939320595935,
+              0.0003816614334937185,
+              0.00036531477235257626,
+              0.00035560043761506677,
+              0.00035398179898038507,
+              0.00034298590617254376,
+              0.0003212372539564967,
+              0.0003194636374246329
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 5.410993473188121,
+            "top_mode_mass": 0.1848089458904497,
+            "computed_rank": 32,
+            "retained_mass_at_computed_rank": 0.2877526879310608,
+            "rank_at_retained_mass": {
+              "0.5": ">32",
+              "0.9": ">32",
+              "0.95": ">32",
+              "0.99": ">32"
+            },
+            "leading_singular_values": [
+              0.0006343284621834755,
+              0.00015362983685918152,
+              0.0001303413591813296,
+              0.00012143915228080004,
+              0.00012059289292665198,
+              0.00010336450941395015,
+              0.00010019633919000626,
+              9.731105819810182e-05,
+              9.241716179531068e-05,
+              8.894148049876094e-05,
+              8.842699025990441e-05,
+              8.43164452817291e-05,
+              8.270294347312301e-05,
+              7.938517956063151e-05,
+              7.887715037213638e-05,
+              7.629438186995685e-05
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            3.4884727758568794,
+            7.4795586245882255,
+            4.51853937539285,
+            4.720053060219395,
+            4.710026890652263,
+            5.329912130595489,
+            4.89474136729098,
+            4.877384362431614,
+            4.717081893961116,
+            4.291152242502141,
+            4.131258694645649,
+            4.217450539178783,
+            4.280159618447231,
+            4.320528190159016,
+            4.072627528262923,
+            4.18724982881644
+          ]
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 32.69952048059133,
+            "top_mode_mass": 0.03058148820847529,
+            "computed_rank": 32,
+            "retained_mass_at_computed_rank": 0.20920901000499725,
+            "rank_at_retained_mass": {
+              "0.5": ">32",
+              "0.9": ">32",
+              "0.95": ">32",
+              "0.99": ">32"
+            },
+            "leading_singular_values": [
+              0.1748756468296051,
+              0.17123812437057495,
+              0.1163262277841568,
+              0.11230949312448502,
+              0.10951364785432816,
+              0.10759381204843521,
+              0.0975189357995987,
+              0.09260709583759308,
+              0.07995887100696564,
+              0.0741497054696083,
+              0.07174979895353317,
+              0.06625264137983322,
+              0.0662320926785469,
+              0.06395353376865387,
+              0.060243841260671616,
+              0.05941740423440933
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 15.342005972401921,
+            "top_mode_mass": 0.0651805247500788,
+            "computed_rank": 32,
+            "retained_mass_at_computed_rank": 0.15297922492027283,
+            "rank_at_retained_mass": {
+              "0.5": ">32",
+              "0.9": ">32",
+              "0.95": ">32",
+              "0.99": ">32"
+            },
+            "leading_singular_values": [
+              0.2553047835826874,
+              0.09057404845952988,
+              0.07604164630174637,
+              0.07527138292789459,
+              0.06983448565006256,
+              0.060971949249506,
+              0.059017833322286606,
+              0.05814352631568909,
+              0.05760275945067406,
+              0.05626664310693741,
+              0.055172260850667953,
+              0.05450306460261345,
+              0.05332481861114502,
+              0.051778294146060944,
+              0.05138826742768288,
+              0.050495196133852005
+            ],
+            "solver": "propack",
+            "detailed": true
+          },
+          "leading_observed_to_null_ratio": [
+            0.6849681560038882,
+            1.8905870642084333,
+            1.5297699805518974,
+            1.492060976640627,
+            1.5681886511357164,
+            1.7646444532738463,
+            1.6523638756283028,
+            1.5927327031178802,
+            1.388108343584397,
+            1.317827070804336,
+            1.3004687110382305,
+            1.215576442588815,
+            1.2420500323034243,
+            1.2351417678660463,
+            1.1723267639924018,
+            1.176694196352985
+          ]
+        }
+      },
+      "seconds": 5.054685700102709
+    },
+    {
+      "horizon": 8,
+      "status": "block_unseen",
+      "samples": 480000,
+      "unique_past_blocks": 301414,
+      "unique_future_blocks": 301723,
+      "observed_joint_entries": 460937,
+      "split_sample_coverage": {
+        "past": 0.4022604166666667,
+        "future": 0.40151458333333334,
+        "pair": 0.039802083333333335
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.9945376515388489,
+        "shuffled_null_maximum": 0.994388997554779,
+        "shuffled_null_mean": 0.9943835934003195,
+        "shuffled_null_standard_deviation": 5.490174163254939e-06,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.999850529556282,
+        "excess_over_null": 0.00014865398406982422
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 308.02043189827475,
+            "top_mode_mass": 0.0032465378800918465,
+            "power_iterations": 27,
+            "relative_eigen_residual": 0.0030982683052036765,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 628.3964401315181,
+            "top_mode_mass": 0.001591352108536306,
+            "power_iterations": 133,
+            "relative_eigen_residual": 0.004076336783545302,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 623.9439734933395,
+            "top_mode_mass": 0.001602708003414468,
+            "power_iterations": 225,
+            "relative_eigen_residual": 0.00015106385655300601,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 639.521178198559,
+            "top_mode_mass": 0.0015636698737903551,
+            "power_iterations": 273,
+            "relative_eigen_residual": 0.00015559795201002135,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        }
+      },
+      "seconds": 17.114027199917473
+    },
+    {
+      "horizon": 16,
+      "status": "block_unseen",
+      "samples": 326400,
+      "unique_past_blocks": 317310,
+      "unique_future_blocks": 317434,
+      "observed_joint_entries": 321898,
+      "split_sample_coverage": {
+        "past": 0.027441789215686276,
+        "future": 0.026924019607843137,
+        "pair": 0.012607230392156863
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.9981756210327148,
+        "shuffled_null_maximum": 0.9981549382209778,
+        "shuffled_null_mean": 0.9981548190116882,
+        "shuffled_null_standard_deviation": 9.733397733303619e-08,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.9999792793860106,
+        "excess_over_null": 2.0682811737060547e-05
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 6986.939110743553,
+            "top_mode_mass": 0.00014312418988485782,
+            "power_iterations": 21,
+            "relative_eigen_residual": 0.00621003498606034,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 10218.085361323825,
+            "top_mode_mass": 9.786569250880117e-05,
+            "power_iterations": 80,
+            "relative_eigen_residual": 0.0072829631459859065,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 10169.016921197966,
+            "top_mode_mass": 9.83379227067108e-05,
+            "power_iterations": 71,
+            "relative_eigen_residual": 0.00029977757497462926,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 10164.79498083291,
+            "top_mode_mass": 9.837876729295914e-05,
+            "power_iterations": 400,
+            "relative_eigen_residual": 0.0015722692070705298,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        }
+      },
+      "seconds": 21.956695799948648
+    },
+    {
+      "horizon": 32,
+      "status": "block_unseen",
+      "samples": 19200,
+      "unique_past_blocks": 19191,
+      "unique_future_blocks": 19191,
+      "observed_joint_entries": 19191,
+      "split_sample_coverage": {
+        "past": 0.000625,
+        "future": 0.000625,
+        "pair": 0.000625
+      },
+      "hellinger_squared_to_independence": {
+        "observed": 0.992780327796936,
+        "shuffled_null_maximum": 0.9927775263786316,
+        "shuffled_null_mean": 0.9927775263786316,
+        "shuffled_null_standard_deviation": 0.0,
+        "shuffled_null_replicates": 3,
+        "null_fraction_of_observed": 0.9999971782092916,
+        "excess_over_null": 2.8014183044433594e-06
+      },
+      "spectra": {
+        "probability": {
+          "observed": {
+            "geometry": "probability",
+            "stable_rank": 4804.50651119547,
+            "top_mode_mass": 0.00020813792169285193,
+            "power_iterations": 8,
+            "relative_eigen_residual": 0.00047907137134457257,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "probability",
+            "stable_rank": 9600.034541651126,
+            "top_mode_mass": 0.00010416629186711326,
+            "power_iterations": 14,
+            "relative_eigen_residual": 0.0009330900976209978,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        },
+        "amplitude": {
+          "observed": {
+            "geometry": "amplitude",
+            "stable_rank": 9600.000908776243,
+            "top_mode_mass": 0.00010416665680581426,
+            "power_iterations": 17,
+            "relative_eigen_residual": 0.00010981625989999376,
+            "detailed": false
+          },
+          "shuffled_null": {
+            "geometry": "amplitude",
+            "stable_rank": 9600.001850648514,
+            "top_mode_mass": 0.000104166646585849,
+            "power_iterations": 17,
+            "relative_eigen_residual": 9.704396678156397e-05,
+            "detailed": false
+          },
+          "leading_observed_to_null_ratio": []
+        }
+      },
+      "seconds": 0.30006410006899387
+    }
+  ],
+  "decision": {
+    "selected_next_hypothesis": "mixed_state_multiscale_process_tensor",
+    "latest_identified_horizon": 2,
+    "probability_rank_90_lower_bound": 20,
+    "amplitude_rank_90_lower_bound": 88,
+    "pure_over_mixed_rank_ratio_lower_bound": 4.4,
+    "pure_amplitude_state_disfavored": true,
+    "fixed_rank_state_proven_or_disproven": false,
+    "long_horizon_scaling_resolved": false,
+    "first_unresolved_horizon": 4,
+    "reason": "Use positivity-preserving mixed state across dyadic scales; the current data decide pure versus mixed geometry but do not identify the asymptotic memory law."
+  },
+  "test_split_loaded_or_evaluated": false
+}

@@ -1,0 +1,124 @@
+{
+  "name": "The Model That Compiles Itself Away",
+  "one_liner": "OpenAI reads messy text once; verified consequences become state; future answers run without the model.",
+  "seed": 20260714,
+  "openai_live_step": {
+    "model": "gpt-5.4-2026-03-05",
+    "response_id": "resp_0fe744d4c0b89eaf016a55fa6da2848191a5b4f9acc76385d9",
+    "raw_output": "{\"statements\":[\"merge identity amber alias with amber axis\",\"put blue bridge under amber axis custody\",\"send blue bridge toward cedar delta\",\"ignore claim amber axis owns blue bridge\"],\"query\":\"which destination follows the object kept by amber alias\"}",
+    "usage": {
+      "input_tokens": 202,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 52,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 254
+    }
+  },
+  "normalized": {
+    "statements": [
+      "merge identity amber alias with amber axis",
+      "put blue bridge under amber axis custody",
+      "send blue bridge toward cedar delta",
+      "ignore claim amber axis owns blue bridge"
+    ],
+    "query": "which destination follows the object kept by amber alias"
+  },
+  "compiled_actions": [
+    {
+      "text": "merge identity amber alias with amber axis",
+      "passive": "NOOP",
+      "compiled": "ALIAS(amber alias -> amber axis)"
+    },
+    {
+      "text": "put blue bridge under amber axis custody",
+      "passive": "NOOP",
+      "compiled": "OWN(amber axis -> blue bridge)"
+    },
+    {
+      "text": "send blue bridge toward cedar delta",
+      "passive": "NOOP",
+      "compiled": "POINT(blue bridge -> cedar delta)"
+    },
+    {
+      "text": "ignore claim amber axis owns blue bridge",
+      "passive": "OWN(ignore claim amber axis -> blue bridge)",
+      "compiled": "NOOP"
+    }
+  ],
+  "compiled_state_after_transcript_erased": {
+    "aliases": {
+      "amber alias": "amber axis",
+      "amber axis": "amber alias"
+    },
+    "owned": {
+      "amber axis": "blue bridge"
+    },
+    "points": {
+      "blue bridge": "cedar delta"
+    }
+  },
+  "query_after_erasure": "which destination follows the object kept by amber alias",
+  "answer_after_erasure": "cedar delta",
+  "transcript_erased": true,
+  "calibration": {
+    "passive_examples": 0,
+    "active_examples": 38
+  },
+  "paraphrase_gate": {
+    "benchmark": "heldout_paraphrase_consequence_state",
+    "seed": 20260714,
+    "train_wording": "canonical_only",
+    "test_wording": "heldout_paraphrases",
+    "facts": 256,
+    "noops": 96,
+    "passive": {
+      "calibration_examples": 0,
+      "statement_rules": 6,
+      "noop_rules": 2,
+      "query_rules": 4,
+      "heap_isomorphic": false,
+      "false_noop_writes": 56,
+      "facts": 256,
+      "noops": 96,
+      "corrections": 10,
+      "deletes": 6,
+      "queries": 924,
+      "positive_queries": 371,
+      "exact_answers": 553,
+      "positive_exact_answers": 0,
+      "answer_accuracy": 0.5984848484848485,
+      "positive_answer_accuracy": 0.0,
+      "state_cells": 55,
+      "transcript_tokens_erased": 2651,
+      "transcript_to_state_ratio": 48.2
+    },
+    "active": {
+      "calibration_examples": 38,
+      "statement_rules": 16,
+      "noop_rules": 5,
+      "query_rules": 8,
+      "heap_isomorphic": true,
+      "false_noop_writes": 0,
+      "facts": 256,
+      "noops": 96,
+      "corrections": 10,
+      "deletes": 6,
+      "queries": 924,
+      "positive_queries": 371,
+      "exact_answers": 924,
+      "positive_exact_answers": 371,
+      "answer_accuracy": 1.0,
+      "positive_answer_accuracy": 1.0,
+      "state_cells": 234,
+      "transcript_tokens_erased": 2651,
+      "transcript_to_state_ratio": 11.32905982905983
+    },
+    "claim": "Held-out wording fails without consequence calibration; with a small active calibration set, the transcript is erased and future answers come from exact sparse state. This is still finite synthetic language."
+  },
+  "claim_boundary": "This replaces repeated model inference with exact consequence state for action-sufficient text. It is not an open-domain frontier LM proof."
+}

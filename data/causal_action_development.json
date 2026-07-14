@@ -1,0 +1,151 @@
+{
+  "experiment": "single-law-causal-action-development-v1",
+  "config": {
+    "seed": 31415,
+    "unique_training_steps": 300,
+    "optimization_steps": 1200,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "state_rank": 78,
+    "transition_rank": 32,
+    "learning_rate": 0.01,
+    "control_learning_rate": 0.003,
+    "checkpoint_interval": 100,
+    "selection_windows": 128,
+    "validation_windows": 1024,
+    "evaluation_batch_size": 16,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fixed_unique_training_prediction_bytes": 614400,
+  "repeated_optimization_prediction_exposures_per_model": 2457600,
+  "model": {
+    "law": "p(x|q)=q M_x 1; q'=q M_x/p(x|q)",
+    "factorization": "M_x=diag(stay*E_self[:,x])+U*diag(E_mode[:,x])*V",
+    "stored_scalars": 33308,
+    "persistent_state_bytes": 312,
+    "context_growth": "constant",
+    "checkpoint": "data\\causal_action_development.pt",
+    "certificate": {
+      "minimum_operator_entry": 5.527922954454145e-13,
+      "completeness_residual": 4.76837158203125e-07,
+      "probability_action_identity_residual": 7.450580596923828e-09,
+      "posterior_normalization_residual": 2.384185791015625e-07,
+      "valid": true
+    }
+  },
+  "candidate_fit": {
+    "best_step": 1200,
+    "best_selection_bits_per_byte": 3.7684957125087726,
+    "trace": [
+      {
+        "step": 100,
+        "training_nats_per_byte": 3.200355291366577,
+        "selection_bits_per_byte": 4.49048722198941
+      },
+      {
+        "step": 200,
+        "training_nats_per_byte": 3.0653152465820312,
+        "selection_bits_per_byte": 4.405019368751569
+      },
+      {
+        "step": 300,
+        "training_nats_per_byte": 2.8885581493377686,
+        "selection_bits_per_byte": 4.2025810841693945
+      },
+      {
+        "step": 400,
+        "training_nats_per_byte": 2.8943142890930176,
+        "selection_bits_per_byte": 4.06169934593199
+      },
+      {
+        "step": 500,
+        "training_nats_per_byte": 2.757282018661499,
+        "selection_bits_per_byte": 3.9376462820641605
+      },
+      {
+        "step": 600,
+        "training_nats_per_byte": 2.663374900817871,
+        "selection_bits_per_byte": 3.8814207679395114
+      },
+      {
+        "step": 700,
+        "training_nats_per_byte": 2.749687433242798,
+        "selection_bits_per_byte": 3.831831032415753
+      },
+      {
+        "step": 800,
+        "training_nats_per_byte": 2.6548428535461426,
+        "selection_bits_per_byte": 3.80451640384042
+      },
+      {
+        "step": 900,
+        "training_nats_per_byte": 2.6053874492645264,
+        "selection_bits_per_byte": 3.7887408652334016
+      },
+      {
+        "step": 1000,
+        "training_nats_per_byte": 2.710700035095215,
+        "selection_bits_per_byte": 3.7785402302454267
+      },
+      {
+        "step": 1100,
+        "training_nats_per_byte": 2.6318559646606445,
+        "selection_bits_per_byte": 3.7722614446320644
+      },
+      {
+        "step": 1200,
+        "training_nats_per_byte": 2.5928783416748047,
+        "selection_bits_per_byte": 3.7684957125087726
+      }
+    ],
+    "optimization_prediction_exposures": 2457600,
+    "training_seconds": 67.99274520005565,
+    "training_exposures_per_second": 36145.03272031423,
+    "peak_cuda_bytes": 21359104
+  },
+  "control_fit": {
+    "gru": {
+      "parameters": 33184,
+      "best_validation_nll_nats_per_byte": 2.0117799043655396,
+      "best_validation_bits_per_byte": 2.902384891388237,
+      "byte_perplexity": 7.476613167581196,
+      "training_prediction_tokens": 2457600,
+      "training_seconds": 2.4496922999387607,
+      "training_tokens_per_second": 1003228.0380933707,
+      "peak_cuda_bytes": 38945280,
+      "persistent_state_bytes_per_stream": 216,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\causal_action_gru_development.pt"
+    },
+    "transformer": {
+      "parameters": 33612,
+      "best_validation_nll_nats_per_byte": 2.3702560365200043,
+      "best_validation_bits_per_byte": 3.41955662952454,
+      "byte_perplexity": 10.700131557866692,
+      "training_prediction_tokens": 2457600,
+      "training_seconds": 4.379350799950771,
+      "training_tokens_per_second": 561179.0679174699,
+      "peak_cuda_bytes": 31110144,
+      "persistent_state_bytes_per_stream": null,
+      "constant_state_with_context_length": false,
+      "checkpoint": "data\\causal_action_transformer_development.pt"
+    }
+  },
+  "validation_bits_per_byte": {
+    "causal_action": 3.77914400221357,
+    "gru": 2.9321425039595583,
+    "transformer": 3.4449250056824683
+  },
+  "validation_gate": {
+    "beats_gru": false,
+    "beats_transformer": false,
+    "relative_advantage_over_best_control": -0.28886778084974474
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

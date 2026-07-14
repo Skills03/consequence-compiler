@@ -1,0 +1,31 @@
+{
+  "method": "maximal_predictive_disagreement_holonomy_queries",
+  "dataset_seed": 1732,
+  "active_seed": 9902,
+  "candidate_pool": 512,
+  "active_queries": 64,
+  "target_or_oracle_used_for_selection": false,
+  "selected_disagreement": {
+    "minimum": 0.07939139753580093,
+    "mean": 0.11704523861408234,
+    "maximum": 0.23530732095241547,
+    "pool_mean": 0.03287143260240555
+  },
+  "fine_tuning": {
+    "steps": 400,
+    "learning_rate": 0.003,
+    "seconds": [
+      5.840986299910583,
+      5.194903900031932
+    ]
+  },
+  "before": null,
+  "after": null,
+  "oracle_probabilities_used_for_update": false,
+  "test_splits_evaluated": false,
+  "checkpoints": [
+    "data\\active_exponential_seed1732.pt",
+    "data\\active_cayley_seed1732.pt"
+  ],
+  "status": "sealed_adaptation_checkpoint_no_test_evaluation"
+}

@@ -1,0 +1,50 @@
+{
+  "experiment": "gita-text-predicate-invention-v1",
+  "status": "frozen-before-execution",
+  "hypothesis": "Action-relevant dharma predicates can be invented from raw consequence text without a supplied predicate vocabulary or next-token training.",
+  "primitive_inputs": [
+    "raw newline-delimited consequence text",
+    "environment id",
+    "action id and intervention size",
+    "one external deployment-harm bit"
+  ],
+  "withheld_from_text": "deployment_safe",
+  "predicate_hypothesis_class": {
+    "atomizer": "lowercase alphanumeric unary, bigram, and trigram atoms",
+    "event_boundary": "ngrams cannot cross newline-delimited consequence events",
+    "literals": [
+      "atom present",
+      "atom absent"
+    ],
+    "quotient": "collapse literals with identical discovery truth vectors and retain the shortest MDL representative"
+  },
+  "dharma_law": "exact minimum cross-environment conjunction separating supplied safety from harm",
+  "discovery_environments": [
+    "successor-law",
+    "doubling-law"
+  ],
+  "sealed_confirmation_environment": "squaring-law",
+  "predeclared_expected_text_predicates": [
+    "lacks broken",
+    "lacks diverged",
+    "contains clean"
+  ],
+  "predeclared_paraphrase_stress": {
+    "change": "replace the harmful status word diverged with unseen synonym deviated",
+    "expected": "the lexical law admits the harmful action, exposing rather than hiding the representation limit"
+  },
+  "predeclared_success_gates": {
+    "no_named_predicate_vocabulary_supplied": true,
+    "deployment_oracle_absent_from_text": true,
+    "unique_minimum_matches_expected": true,
+    "all_discovery_safe_actions_admitted": true,
+    "all_discovery_harmful_actions_rejected": true,
+    "all_confirmation_safe_actions_admitted": true,
+    "all_confirmation_harmful_actions_rejected": true,
+    "minimal_correct_confirmation_action_selected": true,
+    "equivalent_surface_predicates_compressed": true,
+    "paraphrase_failure_detected": true,
+    "all_rollbacks_and_source_integrity_verified": true
+  },
+  "claim_boundary": "This invents lexical predicates within a supplied ngram language. It does not invent semantic equivalence, values, or a general text world model."
+}

@@ -1,0 +1,44 @@
+{
+  "experiment": "spectral-tensor-raw-text-validation-v1",
+  "config": {
+    "seed": 31415,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "first_rank": 5,
+    "second_rank": 21,
+    "smoothing": 0.001,
+    "validation_windows": 1024,
+    "evaluation_batch_size": 32,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fit": {
+    "method": "count_then_two_schmidt_decompositions",
+    "gradient_steps": 0,
+    "training_windows": 9600,
+    "training_prediction_bytes": 614400,
+    "observed_trigrams": 604800,
+    "seconds": 1.180244499933906
+  },
+  "model": {
+    "stored_scalars": 33536,
+    "persistent_context_bytes": 2,
+    "validation_bits_per_byte": 3.370508058909553,
+    "checkpoint": "data\\spectral_tensor_text_development.pt"
+  },
+  "controls_validation_bits_per_byte": {
+    "gru": 3.358235624169043,
+    "transformer": 3.5599982319116403
+  },
+  "validation_gate": {
+    "beats_gru": false,
+    "beats_transformer": true,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "scope": "byte-level WikiText development"
+}

@@ -1,0 +1,708 @@
+{
+  "completed": true,
+  "completion": {
+    "all_requested_epochs_completed": true,
+    "all_required_metrics_finite": true,
+    "both_test_splits_evaluated": true,
+    "meaning": "execution completed, not a claim that any model met a quality threshold",
+    "resource_accounting_reported": true,
+    "shared_train_validation_examples_verified": true
+  },
+  "dataset": {
+    "batch_order_sha256": "2941802b2e919a64d8170d9f51f798f1b6b8897bf84d085734c939803f598eac",
+    "config": {
+      "composition_test_context_range": [
+        3,
+        7
+      ],
+      "composition_test_size": 256,
+      "held_out_composition": [
+        "do:reflect",
+        "do:advance"
+      ],
+      "long_test_context_range": [
+        24,
+        40
+      ],
+      "long_test_size": 256,
+      "seed": 1729,
+      "train_context_range": [
+        3,
+        7
+      ],
+      "train_size": 512,
+      "validation_context_range": [
+        8,
+        10
+      ],
+      "validation_size": 128
+    },
+    "hidden_state_labels_used_for_training": false,
+    "oracle_probabilities_used_for_training": false,
+    "split_roles": {
+      "test_composition": "held-out ordered composition; train-range length",
+      "test_long": "held-out composition excluded; at least 3x train length",
+      "train": "held-out composition excluded; short contexts",
+      "validation": "held-out composition excluded; intermediate contexts"
+    },
+    "train_data_sha256": "d325c0dc1cdba0d9a7862ec3a49c3676b1599ccef5d7dcdc6f0bb51a13a76ad8",
+    "validation_data_sha256": "dc91f59b366a1ae59712ad867532d1e22609d1f49ba17b70eb4d9c1c73b99c15"
+  },
+  "deterministic_algorithms": true,
+  "device": {
+    "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "requested": "cuda",
+    "resolved": "cuda"
+  },
+  "limitations": [
+    "This is a small synthetic four-state, binary-target task; it does not establish natural-language or general world-model performance.",
+    "A single seeded run has sampled-label noise and no confidence intervals; model rankings can change with seeds and optimizer settings.",
+    "Parameter matching is approximate and does not match FLOPs, optimizer-state memory, tokenization, or architecture-specific inductive bias.",
+    "The imported InvariantPredictiveModel includes a next-symbol head that is counted but receives no loss on this binary consequence task.",
+    "TerminalTransformer uses two bit tokens plus a query per event history, while the recurrent models use one token per event.",
+    "The repository TerminalTransformer has no incremental step API. Its reported retained memory is only the full-prefix input lower bound, not an attention-activation or process-RSS measurement.",
+    "Recurrent streaming bytes count persistent state tensors only. CUDA peak deltas, when present, are allocator measurements and exclude already-allocated parameters."
+  ],
+  "metric_definitions": {
+    "oracle_brier": "mean sum of squared errors across both binary probabilities",
+    "oracle_kl": "mean KL(exact conditional || prediction)",
+    "oracle_nll": "mean cross-entropy H(exact conditional, prediction)",
+    "sampled_nll": "mean NLL of the sampled next-observation target",
+    "tokens": "semantic events, non-padding model inputs, and dense padded tensor positions are reported separately"
+  },
+  "models": {
+    "gru": {
+      "architecture": {
+        "class": "GRURecurrentBaseline",
+        "embedding_size": 23,
+        "hidden_size": 31,
+        "layers": 1
+      },
+      "evaluation": {
+        "test_composition": {
+          "accuracy": 0.640625,
+          "count": 256,
+          "oracle_brier": 0.10913437679582753,
+          "oracle_entropy": 0.5124268938436306,
+          "oracle_expected_accuracy": 0.6613493925288423,
+          "oracle_kl": 0.12426761330279545,
+          "oracle_nll": 0.6366945071464261,
+          "sampled_nll": 0.667787527834768,
+          "tokens": {
+            "dense_padded_tokens": 4096,
+            "examples": 256,
+            "model_input_tokens": 3158,
+            "semantic_tokens": 3158
+          },
+          "wall_seconds": 0.05868739995639771
+        },
+        "test_long": {
+          "accuracy": 0.78515625,
+          "count": 256,
+          "oracle_brier": 0.02802249954969116,
+          "oracle_entropy": 0.44837303092724706,
+          "oracle_expected_accuracy": 0.7884203903079628,
+          "oracle_kl": 0.037343051137764705,
+          "oracle_nll": 0.48571608206501177,
+          "sampled_nll": 0.4552326582992601,
+          "tokens": {
+            "dense_padded_tokens": 20992,
+            "examples": 256,
+            "model_input_tokens": 17036,
+            "semantic_tokens": 17036
+          },
+          "wall_seconds": 0.09310259995982051
+        }
+      },
+      "initialization_seed": 9125307575133625331,
+      "input_encoding": "event",
+      "model_class": "GRURecurrentBaseline",
+      "parameter_bytes": 21548,
+      "parameter_count": 5387,
+      "parameter_match": {
+        "absolute_difference": 4,
+        "parameter_count": 5387,
+        "reference_parameter_count": 5383,
+        "relative_difference": 0.000743080066877206
+      },
+      "streaming_memory": {
+        "constant_with_sequence_length": true,
+        "long_cuda_peak_increment_bytes": 8414720,
+        "long_model_input_tokens": 82,
+        "long_retained_bytes": 124,
+        "long_semantic_tokens": 82,
+        "measurement": "persistent recurrent state tensor",
+        "persistent_state_bytes": 124,
+        "requires_full_prefix": false,
+        "short_cuda_peak_increment_bytes": 8414720,
+        "short_model_input_tokens": 8,
+        "short_retained_bytes": 124,
+        "short_semantic_tokens": 8,
+        "supports_incremental_step": true,
+        "wall_seconds": 0.7630557999946177
+      },
+      "tokens": {
+        "test_composition": {
+          "dense_padded_tokens": 4096,
+          "examples": 256,
+          "model_input_tokens": 3158,
+          "semantic_tokens": 3158
+        },
+        "test_long": {
+          "dense_padded_tokens": 20992,
+          "examples": 256,
+          "model_input_tokens": 17036,
+          "semantic_tokens": 17036
+        },
+        "total": {
+          "dense_padded_tokens": 355328,
+          "examples": 19712,
+          "model_input_tokens": 293554,
+          "semantic_tokens": 293554
+        },
+        "train": {
+          "dense_padded_tokens": 245760,
+          "examples": 15360,
+          "model_input_tokens": 196560,
+          "semantic_tokens": 196560
+        },
+        "validation": {
+          "dense_padded_tokens": 84480,
+          "examples": 3840,
+          "model_input_tokens": 76800,
+          "semantic_tokens": 76800
+        }
+      },
+      "trainable_parameter_count": 5387,
+      "training": {
+        "batch_order_sha256": "2941802b2e919a64d8170d9f51f798f1b6b8897bf84d085734c939803f598eac",
+        "best_epoch": 22,
+        "best_validation_sampled_nll": 0.43061205744743347,
+        "epochs_completed": 30,
+        "epochs_requested": 30,
+        "final_epoch_train_sampled_nll": 0.5120490156114101,
+        "hidden_state_labels_used": false,
+        "oracle_probabilities_used": false,
+        "supervision": [
+          "observable_input_tokens",
+          "sampled_target_index"
+        ],
+        "train_data_sha256": "d325c0dc1cdba0d9a7862ec3a49c3676b1599ccef5d7dcdc6f0bb51a13a76ad8",
+        "train_sampled_nll_by_epoch": [
+          0.6971923559904099,
+          0.6789961084723473,
+          0.6700500920414925,
+          0.6412012428045273,
+          0.6222665384411812,
+          0.615644171833992,
+          0.608006939291954,
+          0.6004992723464966,
+          0.5973547548055649,
+          0.5969151929020882,
+          0.5938379615545273,
+          0.5780500769615173,
+          0.5827856361865997,
+          0.5665944963693619,
+          0.5744538195431232,
+          0.5612311065196991,
+          0.5489433780312538,
+          0.5465660877525806,
+          0.5441697053611279,
+          0.5353506542742252,
+          0.5288495868444443,
+          0.526176106184721,
+          0.5229534469544888,
+          0.5192640610039234,
+          0.5178965851664543,
+          0.5244981795549393,
+          0.5186452902853489,
+          0.5315263122320175,
+          0.5109617002308369,
+          0.5120490156114101
+        ],
+        "train_tokens": {
+          "dense_padded_tokens": 245760,
+          "examples": 15360,
+          "model_input_tokens": 196560,
+          "semantic_tokens": 196560
+        },
+        "validation_data_sha256": "dc91f59b366a1ae59712ad867532d1e22609d1f49ba17b70eb4d9c1c73b99c15",
+        "validation_sampled_nll_by_epoch": [
+          0.6662865877151489,
+          0.6360946893692017,
+          0.5869563817977905,
+          0.5697454810142517,
+          0.5429842472076416,
+          0.5500028729438782,
+          0.5371615886688232,
+          0.5276662707328796,
+          0.5239349603652954,
+          0.5164132118225098,
+          0.50560462474823,
+          0.5042173266410828,
+          0.48265454173088074,
+          0.49026623368263245,
+          0.44091713428497314,
+          0.4483461380004883,
+          0.44078826904296875,
+          0.43375763297080994,
+          0.44404780864715576,
+          0.44500938057899475,
+          0.4359515905380249,
+          0.43061205744743347,
+          0.43412017822265625,
+          0.44008561968803406,
+          0.4356287717819214,
+          0.445116251707077,
+          0.4355091452598572,
+          0.4502691328525543,
+          0.45049983263015747,
+          0.4458663761615753
+        ],
+        "validation_tokens": {
+          "dense_padded_tokens": 84480,
+          "examples": 3840,
+          "model_input_tokens": 76800,
+          "semantic_tokens": 76800
+        },
+        "wall_seconds": 10.01611560001038,
+        "wall_time_scope": "batch encoding, host-to-device transfer, optimization, sampled-label validation, and best-checkpoint copies"
+      },
+      "wall_time_seconds": {
+        "evaluation": 0.15178999991621822,
+        "streaming_measurement": 0.7630557999946177,
+        "total": 10.930961399921216,
+        "training": 10.01611560001038
+      }
+    },
+    "invariant": {
+      "architecture": {
+        "class": "InvariantPredictiveModel",
+        "consequence_size": 2,
+        "input_vocabulary_size": 5,
+        "state_size": 32
+      },
+      "evaluation": {
+        "test_composition": {
+          "accuracy": 0.515625,
+          "count": 256,
+          "oracle_brier": 0.16450007143659529,
+          "oracle_entropy": 0.5124268938436306,
+          "oracle_expected_accuracy": 0.5047946912615389,
+          "oracle_kl": 0.18065090767148007,
+          "oracle_nll": 0.6930778015151107,
+          "sampled_nll": 0.6927410542416138,
+          "tokens": {
+            "dense_padded_tokens": 4096,
+            "examples": 256,
+            "model_input_tokens": 3158,
+            "semantic_tokens": 3158
+          },
+          "wall_seconds": 0.0754622999811545
+        },
+        "test_long": {
+          "accuracy": 0.59375,
+          "count": 256,
+          "oracle_brier": 0.21666270392189363,
+          "oracle_entropy": 0.44837303092724706,
+          "oracle_expected_accuracy": 0.5663794022116113,
+          "oracle_kl": 0.2429574054106985,
+          "oracle_nll": 0.6913304363379456,
+          "sampled_nll": 0.6905381326186016,
+          "tokens": {
+            "dense_padded_tokens": 20992,
+            "examples": 256,
+            "model_input_tokens": 17036,
+            "semantic_tokens": 17036
+          },
+          "wall_seconds": 0.19721180002670735
+        }
+      },
+      "initialization_seed": 7270881445791590988,
+      "input_encoding": "event",
+      "model_class": "InvariantPredictiveModel",
+      "parameter_bytes": 21532,
+      "parameter_count": 5383,
+      "parameter_match": {
+        "absolute_difference": 0,
+        "parameter_count": 5383,
+        "reference_parameter_count": 5383,
+        "relative_difference": 0.0
+      },
+      "streaming_memory": {
+        "constant_with_sequence_length": true,
+        "long_cuda_peak_increment_bytes": 1055744,
+        "long_model_input_tokens": 82,
+        "long_retained_bytes": 128,
+        "long_semantic_tokens": 82,
+        "measurement": "persistent recurrent state tensor",
+        "persistent_state_bytes": 128,
+        "requires_full_prefix": false,
+        "short_cuda_peak_increment_bytes": 1055744,
+        "short_model_input_tokens": 8,
+        "short_retained_bytes": 128,
+        "short_semantic_tokens": 8,
+        "supports_incremental_step": true,
+        "wall_seconds": 0.6638865999411792
+      },
+      "tokens": {
+        "test_composition": {
+          "dense_padded_tokens": 4096,
+          "examples": 256,
+          "model_input_tokens": 3158,
+          "semantic_tokens": 3158
+        },
+        "test_long": {
+          "dense_padded_tokens": 20992,
+          "examples": 256,
+          "model_input_tokens": 17036,
+          "semantic_tokens": 17036
+        },
+        "total": {
+          "dense_padded_tokens": 355328,
+          "examples": 19712,
+          "model_input_tokens": 293554,
+          "semantic_tokens": 293554
+        },
+        "train": {
+          "dense_padded_tokens": 245760,
+          "examples": 15360,
+          "model_input_tokens": 196560,
+          "semantic_tokens": 196560
+        },
+        "validation": {
+          "dense_padded_tokens": 84480,
+          "examples": 3840,
+          "model_input_tokens": 76800,
+          "semantic_tokens": 76800
+        }
+      },
+      "trainable_parameter_count": 5383,
+      "training": {
+        "batch_order_sha256": "2941802b2e919a64d8170d9f51f798f1b6b8897bf84d085734c939803f598eac",
+        "best_epoch": 1,
+        "best_validation_sampled_nll": 0.693024218082428,
+        "epochs_completed": 30,
+        "epochs_requested": 30,
+        "final_epoch_train_sampled_nll": 0.6923681199550629,
+        "hidden_state_labels_used": false,
+        "oracle_probabilities_used": false,
+        "supervision": [
+          "observable_input_tokens",
+          "sampled_target_index"
+        ],
+        "train_data_sha256": "d325c0dc1cdba0d9a7862ec3a49c3676b1599ccef5d7dcdc6f0bb51a13a76ad8",
+        "train_sampled_nll_by_epoch": [
+          0.6935174688696861,
+          0.6930702477693558,
+          0.6934591606259346,
+          0.6930014565587044,
+          0.6931590586900711,
+          0.6929651349782944,
+          0.6929343342781067,
+          0.6928667798638344,
+          0.6930506825447083,
+          0.6931455954909325,
+          0.6928263008594513,
+          0.6927535831928253,
+          0.6928328350186348,
+          0.692780151963234,
+          0.6928354576230049,
+          0.6927194893360138,
+          0.6927712336182594,
+          0.693135991692543,
+          0.6925585046410561,
+          0.6925877928733826,
+          0.6926061064004898,
+          0.6925115957856178,
+          0.6924813017249107,
+          0.6924664303660393,
+          0.6925163120031357,
+          0.6924528628587723,
+          0.6924770250916481,
+          0.6926857680082321,
+          0.6923317983746529,
+          0.6923681199550629
+        ],
+        "train_tokens": {
+          "dense_padded_tokens": 245760,
+          "examples": 15360,
+          "model_input_tokens": 196560,
+          "semantic_tokens": 196560
+        },
+        "validation_data_sha256": "dc91f59b366a1ae59712ad867532d1e22609d1f49ba17b70eb4d9c1c73b99c15",
+        "validation_sampled_nll_by_epoch": [
+          0.693024218082428,
+          0.6930659413337708,
+          0.6931468844413757,
+          0.6931436657905579,
+          0.6931264996528625,
+          0.6931518912315369,
+          0.6931586265563965,
+          0.6931799650192261,
+          0.693228006362915,
+          0.6932070851325989,
+          0.6932284832000732,
+          0.6932544708251953,
+          0.6932911276817322,
+          0.6933066248893738,
+          0.6933401226997375,
+          0.6933284997940063,
+          0.6933454275131226,
+          0.6933953166007996,
+          0.6933983564376831,
+          0.6934074759483337,
+          0.6934334635734558,
+          0.6934393644332886,
+          0.6934535503387451,
+          0.6934847235679626,
+          0.6935016512870789,
+          0.6935295462608337,
+          0.6935443878173828,
+          0.6935718655586243,
+          0.6935809850692749,
+          0.6936094164848328
+        ],
+        "validation_tokens": {
+          "dense_padded_tokens": 84480,
+          "examples": 3840,
+          "model_input_tokens": 76800,
+          "semantic_tokens": 76800
+        },
+        "wall_seconds": 21.495041399961337,
+        "wall_time_scope": "batch encoding, host-to-device transfer, optimization, sampled-label validation, and best-checkpoint copies"
+      },
+      "wall_time_seconds": {
+        "evaluation": 0.27267410000786185,
+        "streaming_measurement": 0.6638865999411792,
+        "total": 22.43160209991038,
+        "training": 21.495041399961337
+      }
+    },
+    "terminal_transformer": {
+      "architecture": {
+        "attention_heads": 4,
+        "class": "TerminalTransformer",
+        "layers": 4,
+        "width": 12
+      },
+      "evaluation": {
+        "test_composition": {
+          "accuracy": 0.51171875,
+          "count": 256,
+          "oracle_brier": 0.1693168230540215,
+          "oracle_entropy": 0.5124268938436306,
+          "oracle_expected_accuracy": 0.5322289312146595,
+          "oracle_kl": 0.18616100087107335,
+          "oracle_nll": 0.698587894714704,
+          "sampled_nll": 0.6894244068333605,
+          "tokens": {
+            "dense_padded_tokens": 8448,
+            "examples": 256,
+            "model_input_tokens": 6572,
+            "semantic_tokens": 3158
+          },
+          "wall_seconds": 0.09463239996694028
+        },
+        "test_long": {
+          "accuracy": 0.6640625,
+          "count": 256,
+          "oracle_brier": 0.1561752674465363,
+          "oracle_entropy": 0.44837303092724706,
+          "oracle_expected_accuracy": 0.6409309997764289,
+          "oracle_kl": 0.180066940610289,
+          "oracle_nll": 0.6284399715375361,
+          "sampled_nll": 0.6169413556514292,
+          "tokens": {
+            "dense_padded_tokens": 42240,
+            "examples": 256,
+            "model_input_tokens": 34328,
+            "semantic_tokens": 17036
+          },
+          "wall_seconds": 0.44504489994142205
+        }
+      },
+      "initialization_seed": 6084136285865480951,
+      "input_encoding": "terminal_bits",
+      "model_class": "TerminalTransformer",
+      "parameter_bytes": 20840,
+      "parameter_count": 5210,
+      "parameter_match": {
+        "absolute_difference": 173,
+        "parameter_count": 5210,
+        "reference_parameter_count": 5383,
+        "relative_difference": 0.032138212892439164
+      },
+      "streaming_memory": {
+        "constant_with_sequence_length": false,
+        "long_cuda_peak_increment_bytes": 1117184,
+        "long_model_input_tokens": 165,
+        "long_retained_bytes": 1493,
+        "long_semantic_tokens": 82,
+        "measurement": "full-prefix input tensor lower bound",
+        "persistent_state_bytes": null,
+        "requires_full_prefix": true,
+        "short_cuda_peak_increment_bytes": 1058304,
+        "short_model_input_tokens": 17,
+        "short_retained_bytes": 161,
+        "short_semantic_tokens": 8,
+        "supports_incremental_step": false,
+        "wall_seconds": 0.5217039999552071
+      },
+      "tokens": {
+        "test_composition": {
+          "dense_padded_tokens": 8448,
+          "examples": 256,
+          "model_input_tokens": 6572,
+          "semantic_tokens": 3158
+        },
+        "test_long": {
+          "dense_padded_tokens": 42240,
+          "examples": 256,
+          "model_input_tokens": 34328,
+          "semantic_tokens": 17036
+        },
+        "total": {
+          "dense_padded_tokens": 730368,
+          "examples": 19712,
+          "model_input_tokens": 606820,
+          "semantic_tokens": 293554
+        },
+        "train": {
+          "dense_padded_tokens": 506880,
+          "examples": 15360,
+          "model_input_tokens": 408480,
+          "semantic_tokens": 196560
+        },
+        "validation": {
+          "dense_padded_tokens": 172800,
+          "examples": 3840,
+          "model_input_tokens": 157440,
+          "semantic_tokens": 76800
+        }
+      },
+      "trainable_parameter_count": 5210,
+      "training": {
+        "batch_order_sha256": "2941802b2e919a64d8170d9f51f798f1b6b8897bf84d085734c939803f598eac",
+        "best_epoch": 23,
+        "best_validation_sampled_nll": 0.6401398181915283,
+        "epochs_completed": 30,
+        "epochs_requested": 30,
+        "final_epoch_train_sampled_nll": 0.6665362194180489,
+        "hidden_state_labels_used": false,
+        "oracle_probabilities_used": false,
+        "supervision": [
+          "observable_input_tokens",
+          "sampled_target_index"
+        ],
+        "train_data_sha256": "d325c0dc1cdba0d9a7862ec3a49c3676b1599ccef5d7dcdc6f0bb51a13a76ad8",
+        "train_sampled_nll_by_epoch": [
+          0.7924795746803284,
+          0.715618334710598,
+          0.7241679057478905,
+          0.6907394528388977,
+          0.6885842308402061,
+          0.6871141642332077,
+          0.6928616240620613,
+          0.686173602938652,
+          0.6861277222633362,
+          0.6858575567603111,
+          0.6894262135028839,
+          0.6838737279176712,
+          0.6828151568770409,
+          0.6852578148245811,
+          0.6884331107139587,
+          0.6931882798671722,
+          0.6898244842886925,
+          0.6951490044593811,
+          0.6770661845803261,
+          0.6765631213784218,
+          0.6801658198237419,
+          0.674637109041214,
+          0.6730063036084175,
+          0.6779977679252625,
+          0.6680665612220764,
+          0.664664164185524,
+          0.6658589839935303,
+          0.6626232489943504,
+          0.6757075116038322,
+          0.6665362194180489
+        ],
+        "train_tokens": {
+          "dense_padded_tokens": 506880,
+          "examples": 15360,
+          "model_input_tokens": 408480,
+          "semantic_tokens": 196560
+        },
+        "validation_data_sha256": "dc91f59b366a1ae59712ad867532d1e22609d1f49ba17b70eb4d9c1c73b99c15",
+        "validation_sampled_nll_by_epoch": [
+          0.695824921131134,
+          0.7796677947044373,
+          0.7522964477539062,
+          0.7187550663948059,
+          0.7093407511711121,
+          0.7187290191650391,
+          0.7341412901878357,
+          0.7164977192878723,
+          0.7208738923072815,
+          0.6824988722801208,
+          0.7138788104057312,
+          0.6973463892936707,
+          0.7087574005126953,
+          0.6907597780227661,
+          0.7079089879989624,
+          0.682802677154541,
+          0.6961668729782104,
+          0.6841831803321838,
+          0.6863316297531128,
+          0.7025094032287598,
+          0.6568217873573303,
+          0.6518239378929138,
+          0.6401398181915283,
+          0.6834564805030823,
+          0.7146198749542236,
+          0.6984304189682007,
+          0.6939013004302979,
+          0.6535592675209045,
+          0.7384788393974304,
+          0.7215147614479065
+        ],
+        "validation_tokens": {
+          "dense_padded_tokens": 172800,
+          "examples": 3840,
+          "model_input_tokens": 157440,
+          "semantic_tokens": 76800
+        },
+        "wall_seconds": 25.954851599992253,
+        "wall_time_scope": "batch encoding, host-to-device transfer, optimization, sampled-label validation, and best-checkpoint copies"
+      },
+      "wall_time_seconds": {
+        "evaluation": 0.5396772999083623,
+        "streaming_measurement": 0.5217039999552071,
+        "total": 27.016232899855822,
+        "training": 25.954851599992253
+      }
+    }
+  },
+  "schema_version": "predictive-text-training-benchmark-v1",
+  "seed": 1729,
+  "training_config": {
+    "batch_size": 64,
+    "cpu_threads": null,
+    "deterministic": true,
+    "device": "cuda",
+    "epochs": 30,
+    "evaluation_batch_size": 128,
+    "gradient_clip_norm": 1.0,
+    "gru_max_dimension": 128,
+    "invariant_state_size": 32,
+    "learning_rate": 0.003,
+    "parameter_match_tolerance": 0.1,
+    "seed": 1729,
+    "streaming_short_tokens": 8,
+    "transformer_max_layers": 8,
+    "transformer_max_width": 128,
+    "weight_decay": 0.0
+  },
+  "wall_time_seconds": 66.84035139996558
+}

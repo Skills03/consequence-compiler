@@ -1,0 +1,176 @@
+{
+  "experiment": "writable-root-associative-recall-v1",
+  "seed": 16180,
+  "device": "cuda",
+  "train_writes": [
+    8,
+    32
+  ],
+  "test_writes": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "steps": 4000,
+  "batch": 128,
+  "parameters": {
+    "root": 0,
+    "transformer": 236256,
+    "wide_transformer": 619392,
+    "gru": 234976
+  },
+  "fit_seconds": {
+    "transformer": 28.338453499949537,
+    "wide_transformer": 44.4112177999923,
+    "gru": 50.96479670004919
+  },
+  "scores": {
+    "transformer": {
+      "32": {
+        "model": 0.999969482421875,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015625
+      },
+      "64": {
+        "model": 0.99951171875,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015167236328125
+      },
+      "128": {
+        "model": 0.998077392578125,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.01531982421875
+      },
+      "256": {
+        "model": 0.987213134765625,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.0157470703125
+      },
+      "512": {
+        "model": 0.935821533203125,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.014862060546875
+      }
+    },
+    "wide_transformer": {
+      "32": {
+        "model": 0.99993896484375,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015625
+      },
+      "64": {
+        "model": 0.999725341796875,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015167236328125
+      },
+      "128": {
+        "model": 0.999053955078125,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.01531982421875
+      },
+      "256": {
+        "model": 0.994842529296875,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.0157470703125
+      },
+      "512": {
+        "model": 0.9766845703125,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.014862060546875
+      }
+    },
+    "gru": {
+      "32": {
+        "model": 0.08831787109375,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015625
+      },
+      "64": {
+        "model": 0.051788330078125,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015167236328125
+      },
+      "128": {
+        "model": 0.033355712890625,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.01531982421875
+      },
+      "256": {
+        "model": 0.0230712890625,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.0157470703125
+      },
+      "512": {
+        "model": 0.01898193359375,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.014862060546875
+      }
+    },
+    "root": {
+      "32": {
+        "model": null,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015625
+      },
+      "64": {
+        "model": null,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.015167236328125
+      },
+      "128": {
+        "model": null,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.01531982421875
+      },
+      "256": {
+        "model": null,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.0157470703125
+      },
+      "512": {
+        "model": null,
+        "root": 1.0,
+        "attention_oracle": 1.0,
+        "local": 0.014862060546875
+      }
+    }
+  },
+  "root_state": "direct key->value consequence map",
+  "state_memory": {
+    "root_implementation_bytes_per_episode": 4096,
+    "root_minimum_dense_bits": 3584,
+    "root_sparse_bits_at_n": "n*(9+6)",
+    "transformer_KV_bytes_at_512": 798720,
+    "wide_transformer_KV_bytes_at_512": 1597440
+  },
+  "complexity": {
+    "root_write": "O(1)",
+    "root_read": "O(1)",
+    "attention_read": "O(sequence length)",
+    "full_attention": "O(sequence length^2)"
+  },
+  "gate": "Both learned Transformers >=98% ID; root and exact attention tie at 100%; root strictly wins at 512",
+  "passed": true,
+  "limitation": "Structured write/query events expose the task algebra; this tests writable memory, not language understanding."
+}

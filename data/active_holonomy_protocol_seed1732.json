@@ -1,0 +1,36 @@
+{
+  "protocol": "active-holonomy-confirmation-v1",
+  "frozen_before_seed_1732_training": true,
+  "dataset_seed": 1732,
+  "active_seed": 9902,
+  "rank_per_hypothesis": 5,
+  "charts": [
+    "exponential",
+    "cayley"
+  ],
+  "base_training": {
+    "steps": 1200,
+    "restarts": 4,
+    "learning_rate": 0.03,
+    "selection_metric": "validation_sequence_surprise"
+  },
+  "active_update": {
+    "candidate_histories": 512,
+    "queries": 64,
+    "selection": "largest_equal_mixture_Jensen-Shannon_disagreement",
+    "selection_inputs": "visible_histories_only",
+    "steps": 400,
+    "learning_rate": 0.003,
+    "training_examples": "original_train_plus_selected_sampled_consequences"
+  },
+  "primary_gate": {
+    "metric": "equal_mean_oracle_KL_over_long_and_composition",
+    "require_after_less_than_before": true,
+    "maximum_relative_regression_per_split": 0.1
+  },
+  "controlled_transformer_gate": "adapted_oracle_KL_less_than_matched_transformer_on_both_splits",
+  "strong_sequence_gate": "adapted_oracle_KL_less_than_matched_transformer_and_GRU_on_both_splits",
+  "fresh_test_attempts": 1,
+  "development_seed": 1731,
+  "development_result_was_used_only_to_freeze_this_protocol": true
+}

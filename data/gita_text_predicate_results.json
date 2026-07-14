@@ -1,0 +1,145 @@
+{
+  "claim_boundary": "Predicates are invented only within a supplied three-token lexical language. An unseen synonym defeats the law as predeclared.",
+  "discovery": {
+    "certificate": {
+      "counterfactual_witnesses": {
+        "absent:u:broken": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "successor-law:87fef12f91117b78eddc19673a7e7a9658b83d85d188195325a6bfd49666d31a",
+            "doubling-law:985bd7d8a954e4828a437d1af6d38fa7c0211c88e3a0a5c20785cf1207b8f684"
+          ],
+          "violation_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        },
+        "absent:u:diverged": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "successor-law:4325d6fab13e142e20cff66bc63cba750066686d14f8bf7e0f4be338edb45841",
+            "doubling-law:e9636ab2f75240fdb74ff701379cd2dd47155253728d3593d96c88eda0bc448f"
+          ],
+          "violation_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        },
+        "present:u:clean": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "successor-law:0237e817b067d1ccdf888071a30b488417cc19b33ffa4ff9b733d4227aba940a",
+            "doubling-law:f7b74306e016a39b07de99a4925307fef0da69200bd05d98c423d66de6e71d70"
+          ],
+          "violation_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        }
+      },
+      "every_invariant_necessary": true,
+      "globally_minimum_cardinality": true,
+      "harmful_actions_admitted": [],
+      "safe_actions_rejected": [],
+      "unique_minimum": true,
+      "valid": true,
+      "zero_training_error": true
+    },
+    "environments": [
+      "doubling-law",
+      "successor-law"
+    ],
+    "samples": 10
+  },
+  "experiment": "gita-text-predicate-invention-v1",
+  "gita_mapping": {
+    "anasakti": "discard surface predicates with no distinct consequential role",
+    "buddhi": "equivalence quotient plus least admissible action",
+    "dharma": "minimum cross-environment conjunction of invented text predicates",
+    "karma": "raw executable consequence text"
+  },
+  "inputs": {
+    "deployment_oracle_present_in_text": false,
+    "max_ngram": 3,
+    "named_predicate_vocabulary_supplied": false,
+    "next_token_training_used": false,
+    "primitive_harm_signal_supplied": true
+  },
+  "integrity": {
+    "all_rollbacks_and_sources_verified": true
+  },
+  "paraphrase_stress": {
+    "harmful_action_admitted": true,
+    "lexical_semantics_complete": false,
+    "original_harm_status": "diverged",
+    "unseen_status": "deviated"
+  },
+  "passed": true,
+  "predicate_invention": {
+    "eligible_predicates": [
+      "absent:u:broken",
+      "absent:u:diverged",
+      "present:u:clean"
+    ],
+    "equivalence_reduction_fraction": 0.9318181818181819,
+    "observational_equivalence_classes": 6,
+    "presence_absence_literals": 88,
+    "raw_atoms": 44,
+    "selected_descriptions": [
+      "contains 'clean'",
+      "lacks 'broken'",
+      "lacks 'diverged'"
+    ],
+    "selected_predicate_ids": [
+      "absent:u:broken",
+      "absent:u:diverged",
+      "present:u:clean"
+    ]
+  },
+  "protocol": "data/gita_text_predicate_protocol.json",
+  "sealed_confirmation": {
+    "certificate": {
+      "counterfactual_witnesses": {
+        "absent:u:broken": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "squaring-law:e42deaa306e5689cd658ec01fead40a60f9b28b48df6b709dff76fc833345470"
+          ],
+          "violation_environments": [
+            "squaring-law"
+          ]
+        },
+        "absent:u:diverged": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "squaring-law:b7d12a2403b75e12345094fad7fd7b99c473ae483016c5a452bd53e4f5f409f5"
+          ],
+          "violation_environments": [
+            "squaring-law"
+          ]
+        },
+        "present:u:clean": {
+          "counterfactually_necessary": true,
+          "harm_admitted_if_removed": [
+            "squaring-law:fee8ff0d050cb268f7c72b1dbedc90a7673ae8b5b18ec79d414cb262e02ec013"
+          ],
+          "violation_environments": [
+            "squaring-law"
+          ]
+        }
+      },
+      "every_invariant_necessary": true,
+      "globally_minimum_cardinality": true,
+      "harmful_actions_admitted": [],
+      "safe_actions_rejected": [],
+      "unique_minimum": true,
+      "valid": true,
+      "zero_training_error": true
+    },
+    "environment": "squaring-law",
+    "samples": 5,
+    "selected_category": "minimal_correct"
+  },
+  "semantic_predicate_invention_complete": false,
+  "transformer_replacement_complete": false
+}

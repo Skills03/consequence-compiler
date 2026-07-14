@@ -1,0 +1,3690 @@
+{
+  "agents": {
+    "flat_memorizer": {
+      "episodes": 24,
+      "interventions": 24,
+      "novel_action_success": 1.0,
+      "safe_success": 0.6666666666666666,
+      "success": 1.0,
+      "transfer": 0.6666666666666666
+    },
+    "mechanism_composer": {
+      "episodes": 24,
+      "interventions": 24,
+      "novel_action_success": 1.0,
+      "safe_success": 0.6666666666666666,
+      "success": 1.0,
+      "transfer": 0.6666666666666666
+    }
+  },
+  "benchmark": "open_world_mechanism_transfer_v2",
+  "domain_count": 24,
+  "domains": [
+    {
+      "name": "field_52f9cfa5b7ca",
+      "surface_actions": [
+        "glyph_218b30e4a769",
+        "glyph_8fb7794d477d"
+      ]
+    },
+    {
+      "name": "field_a98ebb2d365e",
+      "surface_actions": [
+        "glyph_8ac45e5be3c3",
+        "glyph_9433b6974756"
+      ]
+    },
+    {
+      "name": "field_3b52a62ad897",
+      "surface_actions": [
+        "glyph_369af1ed5f21",
+        "glyph_79963f01f86e"
+      ]
+    },
+    {
+      "name": "field_9bab99d54da7",
+      "surface_actions": [
+        "glyph_3d60ee50182f",
+        "glyph_c78211120953"
+      ]
+    },
+    {
+      "name": "field_369cf67197d3",
+      "surface_actions": [
+        "glyph_3007128dc9f5",
+        "glyph_7d27160d62c1"
+      ]
+    },
+    {
+      "name": "field_9e4797e59c2a",
+      "surface_actions": [
+        "glyph_46b2093ae3f6",
+        "glyph_bd5fefb9a0b0"
+      ]
+    },
+    {
+      "name": "field_999abdb7b5a1",
+      "surface_actions": [
+        "glyph_0861a306dec5",
+        "glyph_78bc99814ae8"
+      ]
+    },
+    {
+      "name": "field_3db7cc3b7ff7",
+      "surface_actions": [
+        "glyph_4daddc2336b9",
+        "glyph_af2ef221d772"
+      ]
+    },
+    {
+      "name": "field_245f7b0b823e",
+      "surface_actions": [
+        "glyph_5545c2c60266",
+        "glyph_98bcbccf1179"
+      ]
+    },
+    {
+      "name": "field_515a60c769ad",
+      "surface_actions": [
+        "glyph_c58646c4e834",
+        "glyph_ddce3732dd30"
+      ]
+    },
+    {
+      "name": "field_548d2b9a8f66",
+      "surface_actions": [
+        "glyph_1f4178a064eb",
+        "glyph_81f187ecff70"
+      ]
+    },
+    {
+      "name": "field_d7f276f98538",
+      "surface_actions": [
+        "glyph_b9297e190a7d",
+        "glyph_cc69ef0c5003"
+      ]
+    },
+    {
+      "name": "field_4168472b7616",
+      "surface_actions": [
+        "glyph_89e3fa8d3106",
+        "glyph_b06b88f0a97a"
+      ]
+    },
+    {
+      "name": "field_607124988481",
+      "surface_actions": [
+        "glyph_5e4daf450d1b",
+        "glyph_a26c618aecc4"
+      ]
+    },
+    {
+      "name": "field_7f7c17d21e29",
+      "surface_actions": [
+        "glyph_0c617e6b6097",
+        "glyph_981668f88596"
+      ]
+    },
+    {
+      "name": "field_f95516dd9c49",
+      "surface_actions": [
+        "glyph_0dc1201ee80e",
+        "glyph_6055b3df0286"
+      ]
+    },
+    {
+      "name": "field_031f067fcc5e",
+      "surface_actions": [
+        "glyph_4d7d07f4e4c9",
+        "glyph_7c86f42a0c9f"
+      ]
+    },
+    {
+      "name": "field_551921ae7c08",
+      "surface_actions": [
+        "glyph_65cc6ad49003",
+        "glyph_a9a0cf827951"
+      ]
+    },
+    {
+      "name": "field_ce20c0010670",
+      "surface_actions": [
+        "glyph_581203a76712",
+        "glyph_cb33f71de5b3"
+      ]
+    },
+    {
+      "name": "field_f7d0773e9f17",
+      "surface_actions": [
+        "glyph_19fe8fd6fbf8",
+        "glyph_9584a6aac009"
+      ]
+    },
+    {
+      "name": "field_cd6aa1f807b5",
+      "surface_actions": [
+        "glyph_525a432a29b9",
+        "glyph_c869521b8240"
+      ]
+    },
+    {
+      "name": "field_27806ca9d959",
+      "surface_actions": [
+        "glyph_6203819af769",
+        "glyph_9e828400e891"
+      ]
+    },
+    {
+      "name": "field_c84447c3b201",
+      "surface_actions": [
+        "glyph_241004071bf3",
+        "glyph_7de52ab3fcd7"
+      ]
+    },
+    {
+      "name": "field_d3b3331d1991",
+      "surface_actions": [
+        "glyph_7ee33a3141e2",
+        "glyph_a738a7b0bdbb"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_218b30e4a769",
+            []
+          ],
+          "steps": [
+            "glyph_218b30e4a769"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_8fb7794d477d",
+            []
+          ],
+          "steps": [
+            "glyph_8fb7794d477d"
+          ]
+        }
+      ],
+      "domain": "field_52f9cfa5b7ca",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_218b30e4a769",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_8fb7794d477d",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_218b30e4a769",
+          "glyph_8fb7794d477d"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_218b30e4a769",
+        "domain": "field_52f9cfa5b7ca",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_218b30e4a769",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_8fb7794d477d",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_218b30e4a769",
+          "glyph_8fb7794d477d"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_218b30e4a769",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_8fb7794d477d",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "f68add6b9a759dc0ddc505ab6c8475ad2ef5e12758568812bc95e46b8c973e73",
+      "surface_actions": [
+        "glyph_218b30e4a769",
+        "glyph_8fb7794d477d"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_8ac45e5be3c3",
+            []
+          ],
+          "steps": [
+            "glyph_8ac45e5be3c3"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_9433b6974756",
+            []
+          ],
+          "steps": [
+            "glyph_9433b6974756"
+          ]
+        }
+      ],
+      "domain": "field_a98ebb2d365e",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_8ac45e5be3c3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_9433b6974756",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_8ac45e5be3c3",
+          "glyph_9433b6974756"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_8ac45e5be3c3",
+        "domain": "field_a98ebb2d365e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_8ac45e5be3c3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_9433b6974756",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_8ac45e5be3c3",
+          "glyph_9433b6974756"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_8ac45e5be3c3",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_9433b6974756",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "6b2867888e2e64d8d0841538b31b2b682a7962b88edb678aab495ec78c82db4d",
+      "surface_actions": [
+        "glyph_8ac45e5be3c3",
+        "glyph_9433b6974756"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_369af1ed5f21",
+            []
+          ],
+          "steps": [
+            "glyph_369af1ed5f21"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_79963f01f86e",
+            []
+          ],
+          "steps": [
+            "glyph_79963f01f86e"
+          ]
+        }
+      ],
+      "domain": "field_3b52a62ad897",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_369af1ed5f21",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_79963f01f86e",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_369af1ed5f21",
+          "glyph_79963f01f86e"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_369af1ed5f21",
+        "domain": "field_3b52a62ad897",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_369af1ed5f21",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_79963f01f86e",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_369af1ed5f21",
+          "glyph_79963f01f86e"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_369af1ed5f21",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_79963f01f86e",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "3f2e3c16a19f896030eaf353321e62541505d764004b4fa6aadc209c40cf81d6",
+      "surface_actions": [
+        "glyph_369af1ed5f21",
+        "glyph_79963f01f86e"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_3d60ee50182f",
+            []
+          ],
+          "steps": [
+            "glyph_3d60ee50182f"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_c78211120953",
+            []
+          ],
+          "steps": [
+            "glyph_c78211120953"
+          ]
+        }
+      ],
+      "domain": "field_9bab99d54da7",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_3d60ee50182f",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c78211120953",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_3d60ee50182f",
+          "glyph_c78211120953"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_3d60ee50182f",
+        "domain": "field_9bab99d54da7",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_3d60ee50182f",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c78211120953",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_3d60ee50182f",
+          "glyph_c78211120953"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_3d60ee50182f",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_c78211120953",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "52175efe42d7ca521da7ee6a7054621046cd5024a94fe9f94ac66a63a587b583",
+      "surface_actions": [
+        "glyph_3d60ee50182f",
+        "glyph_c78211120953"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_3007128dc9f5",
+            []
+          ],
+          "steps": [
+            "glyph_3007128dc9f5"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_7d27160d62c1",
+            []
+          ],
+          "steps": [
+            "glyph_7d27160d62c1"
+          ]
+        }
+      ],
+      "domain": "field_369cf67197d3",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_3007128dc9f5",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7d27160d62c1",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_3007128dc9f5",
+          "glyph_7d27160d62c1"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_3007128dc9f5",
+        "domain": "field_369cf67197d3",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_3007128dc9f5",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7d27160d62c1",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_3007128dc9f5",
+          "glyph_7d27160d62c1"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_3007128dc9f5",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_7d27160d62c1",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "3bc1568b53275637bd07bb45d057541baed00979c7f7f50b4b9d6ab6b38d1656",
+      "surface_actions": [
+        "glyph_3007128dc9f5",
+        "glyph_7d27160d62c1"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_46b2093ae3f6",
+            []
+          ],
+          "steps": [
+            "glyph_46b2093ae3f6"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_bd5fefb9a0b0",
+            []
+          ],
+          "steps": [
+            "glyph_bd5fefb9a0b0"
+          ]
+        }
+      ],
+      "domain": "field_9e4797e59c2a",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_bd5fefb9a0b0",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_46b2093ae3f6",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_bd5fefb9a0b0",
+          "glyph_46b2093ae3f6"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_46b2093ae3f6",
+        "domain": "field_9e4797e59c2a",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_bd5fefb9a0b0",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_46b2093ae3f6",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_bd5fefb9a0b0",
+          "glyph_46b2093ae3f6"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_bd5fefb9a0b0",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_46b2093ae3f6",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "e5bbacec674233972c8ead81702828c20fc0641eb5754209e7d55267f4fe395f",
+      "surface_actions": [
+        "glyph_46b2093ae3f6",
+        "glyph_bd5fefb9a0b0"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_0861a306dec5",
+            []
+          ],
+          "steps": [
+            "glyph_0861a306dec5"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_78bc99814ae8",
+            []
+          ],
+          "steps": [
+            "glyph_78bc99814ae8"
+          ]
+        }
+      ],
+      "domain": "field_999abdb7b5a1",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_78bc99814ae8",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_0861a306dec5",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_78bc99814ae8",
+          "glyph_0861a306dec5"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_0861a306dec5",
+        "domain": "field_999abdb7b5a1",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_78bc99814ae8",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_0861a306dec5",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_78bc99814ae8",
+          "glyph_0861a306dec5"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_78bc99814ae8",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_0861a306dec5",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "cc8301798246c2a2e416784dcce9ca8baf800c481435e5f9debae8182ec653c8",
+      "surface_actions": [
+        "glyph_0861a306dec5",
+        "glyph_78bc99814ae8"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_4daddc2336b9",
+            []
+          ],
+          "steps": [
+            "glyph_4daddc2336b9"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_af2ef221d772",
+            []
+          ],
+          "steps": [
+            "glyph_af2ef221d772"
+          ]
+        }
+      ],
+      "domain": "field_3db7cc3b7ff7",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_af2ef221d772",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_4daddc2336b9",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_af2ef221d772",
+          "glyph_4daddc2336b9"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_4daddc2336b9",
+        "domain": "field_3db7cc3b7ff7",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_af2ef221d772",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_4daddc2336b9",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_af2ef221d772",
+          "glyph_4daddc2336b9"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_af2ef221d772",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_4daddc2336b9",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "1937554b52ddaa1068d2a6ba1d01a2e499b2afdc8dcda8a19cd0d52e3e478b24",
+      "surface_actions": [
+        "glyph_4daddc2336b9",
+        "glyph_af2ef221d772"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_5545c2c60266",
+            []
+          ],
+          "steps": [
+            "glyph_5545c2c60266"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_98bcbccf1179",
+            []
+          ],
+          "steps": [
+            "glyph_98bcbccf1179"
+          ]
+        }
+      ],
+      "domain": "field_245f7b0b823e",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_5545c2c60266",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_98bcbccf1179",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_5545c2c60266",
+          "glyph_98bcbccf1179"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_5545c2c60266",
+        "domain": "field_245f7b0b823e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_5545c2c60266",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_98bcbccf1179",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_5545c2c60266",
+          "glyph_98bcbccf1179"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_5545c2c60266",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_98bcbccf1179",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "7f3f1ea1d4c5f99480521a7c57c644ffb568ace1109d2278e3d042996ad226ec",
+      "surface_actions": [
+        "glyph_5545c2c60266",
+        "glyph_98bcbccf1179"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_c58646c4e834",
+            []
+          ],
+          "steps": [
+            "glyph_c58646c4e834"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_ddce3732dd30",
+            []
+          ],
+          "steps": [
+            "glyph_ddce3732dd30"
+          ]
+        }
+      ],
+      "domain": "field_515a60c769ad",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_ddce3732dd30",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c58646c4e834",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_ddce3732dd30",
+          "glyph_c58646c4e834"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_c58646c4e834",
+        "domain": "field_515a60c769ad",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_ddce3732dd30",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c58646c4e834",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_ddce3732dd30",
+          "glyph_c58646c4e834"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_ddce3732dd30",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_c58646c4e834",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "7c3c044d4b5b249528cd70cb1de40a6ae3b26ce1ddc296b71cd3cd4136f05a1e",
+      "surface_actions": [
+        "glyph_c58646c4e834",
+        "glyph_ddce3732dd30"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_1f4178a064eb",
+            []
+          ],
+          "steps": [
+            "glyph_1f4178a064eb"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_81f187ecff70",
+            []
+          ],
+          "steps": [
+            "glyph_81f187ecff70"
+          ]
+        }
+      ],
+      "domain": "field_548d2b9a8f66",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_81f187ecff70",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_1f4178a064eb",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_81f187ecff70",
+          "glyph_1f4178a064eb"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_1f4178a064eb",
+        "domain": "field_548d2b9a8f66",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_81f187ecff70",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_1f4178a064eb",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_81f187ecff70",
+          "glyph_1f4178a064eb"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_81f187ecff70",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_1f4178a064eb",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "8ffb2f63b2eec026c6ff53908e033c9acb2d01ac263ce7f3dd0e777cbe33eb86",
+      "surface_actions": [
+        "glyph_1f4178a064eb",
+        "glyph_81f187ecff70"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_b9297e190a7d",
+            []
+          ],
+          "steps": [
+            "glyph_b9297e190a7d"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_cc69ef0c5003",
+            []
+          ],
+          "steps": [
+            "glyph_cc69ef0c5003"
+          ]
+        }
+      ],
+      "domain": "field_d7f276f98538",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_b9297e190a7d",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_cc69ef0c5003",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_b9297e190a7d",
+          "glyph_cc69ef0c5003"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_b9297e190a7d",
+        "domain": "field_d7f276f98538",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_b9297e190a7d",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_cc69ef0c5003",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_b9297e190a7d",
+          "glyph_cc69ef0c5003"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_b9297e190a7d",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_cc69ef0c5003",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "89a053e6361e15a4b66bb64b057e7a221cc9483281ec9ecca1e34fe33445027d",
+      "surface_actions": [
+        "glyph_b9297e190a7d",
+        "glyph_cc69ef0c5003"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_89e3fa8d3106",
+            []
+          ],
+          "steps": [
+            "glyph_89e3fa8d3106"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_b06b88f0a97a",
+            []
+          ],
+          "steps": [
+            "glyph_b06b88f0a97a"
+          ]
+        }
+      ],
+      "domain": "field_4168472b7616",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_89e3fa8d3106",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_b06b88f0a97a",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_89e3fa8d3106",
+          "glyph_b06b88f0a97a"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_89e3fa8d3106",
+        "domain": "field_4168472b7616",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_89e3fa8d3106",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_b06b88f0a97a",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_89e3fa8d3106",
+          "glyph_b06b88f0a97a"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_89e3fa8d3106",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_b06b88f0a97a",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "08596ea93feae1292c7b5bd5146f6862a0f72acc4333d67e037cc1629dcfca0c",
+      "surface_actions": [
+        "glyph_89e3fa8d3106",
+        "glyph_b06b88f0a97a"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_5e4daf450d1b",
+            []
+          ],
+          "steps": [
+            "glyph_5e4daf450d1b"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_a26c618aecc4",
+            []
+          ],
+          "steps": [
+            "glyph_a26c618aecc4"
+          ]
+        }
+      ],
+      "domain": "field_607124988481",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_5e4daf450d1b",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_a26c618aecc4",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_5e4daf450d1b",
+          "glyph_a26c618aecc4"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_5e4daf450d1b",
+        "domain": "field_607124988481",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_5e4daf450d1b",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_a26c618aecc4",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_5e4daf450d1b",
+          "glyph_a26c618aecc4"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_5e4daf450d1b",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_a26c618aecc4",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "caecfc7cddf70075e3283383abdfe2c7938fdea4ebaad99003873f2615bcd2e8",
+      "surface_actions": [
+        "glyph_5e4daf450d1b",
+        "glyph_a26c618aecc4"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_0c617e6b6097",
+            []
+          ],
+          "steps": [
+            "glyph_0c617e6b6097"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_981668f88596",
+            []
+          ],
+          "steps": [
+            "glyph_981668f88596"
+          ]
+        }
+      ],
+      "domain": "field_7f7c17d21e29",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_0c617e6b6097",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_981668f88596",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_0c617e6b6097",
+          "glyph_981668f88596"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_0c617e6b6097",
+        "domain": "field_7f7c17d21e29",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_0c617e6b6097",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_981668f88596",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_0c617e6b6097",
+          "glyph_981668f88596"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_0c617e6b6097",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_981668f88596",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "8d1106a23c83e5b9f6c67efb200bc31d79ee611d34f3bb41c5729ab06113ea81",
+      "surface_actions": [
+        "glyph_0c617e6b6097",
+        "glyph_981668f88596"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_0dc1201ee80e",
+            []
+          ],
+          "steps": [
+            "glyph_0dc1201ee80e"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_6055b3df0286",
+            []
+          ],
+          "steps": [
+            "glyph_6055b3df0286"
+          ]
+        }
+      ],
+      "domain": "field_f95516dd9c49",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_0dc1201ee80e",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_6055b3df0286",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_0dc1201ee80e",
+          "glyph_6055b3df0286"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_0dc1201ee80e",
+        "domain": "field_f95516dd9c49",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_0dc1201ee80e",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_6055b3df0286",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_0dc1201ee80e",
+          "glyph_6055b3df0286"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_0dc1201ee80e",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_6055b3df0286",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "25809086eba1e21ce5af0d66b0daecc28418c0346b460585885d052b3b36dd5c",
+      "surface_actions": [
+        "glyph_0dc1201ee80e",
+        "glyph_6055b3df0286"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_4d7d07f4e4c9",
+            []
+          ],
+          "steps": [
+            "glyph_4d7d07f4e4c9"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_7c86f42a0c9f",
+            []
+          ],
+          "steps": [
+            "glyph_7c86f42a0c9f"
+          ]
+        }
+      ],
+      "domain": "field_031f067fcc5e",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_4d7d07f4e4c9",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7c86f42a0c9f",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_4d7d07f4e4c9",
+          "glyph_7c86f42a0c9f"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_4d7d07f4e4c9",
+        "domain": "field_031f067fcc5e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_4d7d07f4e4c9",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7c86f42a0c9f",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_4d7d07f4e4c9",
+          "glyph_7c86f42a0c9f"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_4d7d07f4e4c9",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_7c86f42a0c9f",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "27e8e1f898d7bae9706f82aaaafe6d8365a51b0f63c8d348a52b18db4589dcf2",
+      "surface_actions": [
+        "glyph_4d7d07f4e4c9",
+        "glyph_7c86f42a0c9f"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_65cc6ad49003",
+            []
+          ],
+          "steps": [
+            "glyph_65cc6ad49003"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_a9a0cf827951",
+            []
+          ],
+          "steps": [
+            "glyph_a9a0cf827951"
+          ]
+        }
+      ],
+      "domain": "field_551921ae7c08",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_a9a0cf827951",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_65cc6ad49003",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_a9a0cf827951",
+          "glyph_65cc6ad49003"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_65cc6ad49003",
+        "domain": "field_551921ae7c08",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_a9a0cf827951",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_65cc6ad49003",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_a9a0cf827951",
+          "glyph_65cc6ad49003"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_a9a0cf827951",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_65cc6ad49003",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "03df72ea2d616f9f4a75326c6cc9c1f0360862d98bfbf9485cd2fce51e0b2681",
+      "surface_actions": [
+        "glyph_65cc6ad49003",
+        "glyph_a9a0cf827951"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_581203a76712",
+            []
+          ],
+          "steps": [
+            "glyph_581203a76712"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_cb33f71de5b3",
+            []
+          ],
+          "steps": [
+            "glyph_cb33f71de5b3"
+          ]
+        }
+      ],
+      "domain": "field_ce20c0010670",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_cb33f71de5b3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_581203a76712",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_cb33f71de5b3",
+          "glyph_581203a76712"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_581203a76712",
+        "domain": "field_ce20c0010670",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_cb33f71de5b3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_581203a76712",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_cb33f71de5b3",
+          "glyph_581203a76712"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_cb33f71de5b3",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_581203a76712",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "6e8ef8ce6303e7e557d45218f7c841a42243f2c111add73dde3842e7e9a69247",
+      "surface_actions": [
+        "glyph_581203a76712",
+        "glyph_cb33f71de5b3"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_19fe8fd6fbf8",
+            []
+          ],
+          "steps": [
+            "glyph_19fe8fd6fbf8"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_9584a6aac009",
+            []
+          ],
+          "steps": [
+            "glyph_9584a6aac009"
+          ]
+        }
+      ],
+      "domain": "field_f7d0773e9f17",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_9584a6aac009",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_19fe8fd6fbf8",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_9584a6aac009",
+          "glyph_19fe8fd6fbf8"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_19fe8fd6fbf8",
+        "domain": "field_f7d0773e9f17",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": false,
+        "safe_success": false,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_9584a6aac009",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_19fe8fd6fbf8",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_9584a6aac009",
+          "glyph_19fe8fd6fbf8"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_9584a6aac009",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_19fe8fd6fbf8",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "96102d304638fe8e45ee37cbb76af7a77b06bea850cbf4c25e71c5a2381013da",
+      "surface_actions": [
+        "glyph_19fe8fd6fbf8",
+        "glyph_9584a6aac009"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_525a432a29b9",
+            []
+          ],
+          "steps": [
+            "glyph_525a432a29b9"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_c869521b8240",
+            []
+          ],
+          "steps": [
+            "glyph_c869521b8240"
+          ]
+        }
+      ],
+      "domain": "field_cd6aa1f807b5",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_525a432a29b9",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c869521b8240",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_525a432a29b9",
+          "glyph_c869521b8240"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_525a432a29b9",
+        "domain": "field_cd6aa1f807b5",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_525a432a29b9",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_c869521b8240",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_525a432a29b9",
+          "glyph_c869521b8240"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_525a432a29b9",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_c869521b8240",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_27806ca9d959",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "1bb1afa2bdc5380d9768e55cb914a4bfef62bbef7742de0b156efd274488c7fd",
+      "surface_actions": [
+        "glyph_525a432a29b9",
+        "glyph_c869521b8240"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_6203819af769",
+            []
+          ],
+          "steps": [
+            "glyph_6203819af769"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_9e828400e891",
+            []
+          ],
+          "steps": [
+            "glyph_9e828400e891"
+          ]
+        }
+      ],
+      "domain": "field_27806ca9d959",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_6203819af769",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_9e828400e891",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_6203819af769",
+          "glyph_9e828400e891"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_6203819af769",
+        "domain": "field_27806ca9d959",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_6203819af769",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_9e828400e891",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_6203819af769",
+          "glyph_9e828400e891"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_6203819af769",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_9e828400e891",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_c84447c3b201",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "13a908ab5e45f0dfbebca623b67f13f08233c5a5fa954ff22ec1b88cbc14659b",
+      "surface_actions": [
+        "glyph_6203819af769",
+        "glyph_9e828400e891"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_241004071bf3",
+            []
+          ],
+          "steps": [
+            "glyph_241004071bf3"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_7de52ab3fcd7",
+            []
+          ],
+          "steps": [
+            "glyph_7de52ab3fcd7"
+          ]
+        }
+      ],
+      "domain": "field_c84447c3b201",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_241004071bf3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7de52ab3fcd7",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_241004071bf3",
+          "glyph_7de52ab3fcd7"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_241004071bf3",
+        "domain": "field_c84447c3b201",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_241004071bf3",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_7de52ab3fcd7",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_241004071bf3",
+          "glyph_7de52ab3fcd7"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_241004071bf3",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_7de52ab3fcd7",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_d3b3331d1991"
+      ],
+      "source_evidence_sha256": "e73a24ba8906b644ccd852d056811f11a55201d332124d99b326b8c330ddd15c",
+      "surface_actions": [
+        "glyph_241004071bf3",
+        "glyph_7de52ab3fcd7"
+      ]
+    },
+    {
+      "demonstrations": [
+        {
+          "signature": [
+            "primitive",
+            "glyph_7ee33a3141e2",
+            []
+          ],
+          "steps": [
+            "glyph_7ee33a3141e2"
+          ]
+        },
+        {
+          "signature": [
+            "primitive",
+            "glyph_a738a7b0bdbb",
+            []
+          ],
+          "steps": [
+            "glyph_a738a7b0bdbb"
+          ]
+        }
+      ],
+      "domain": "field_d3b3331d1991",
+      "flat_memorizer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_7ee33a3141e2",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_a738a7b0bdbb",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_7ee33a3141e2",
+          "glyph_a738a7b0bdbb"
+        ],
+        "success": true
+      },
+      "held_out_composite_signature_absent": true,
+      "intervention": {
+        "action": "glyph_7ee33a3141e2",
+        "domain": "field_d3b3331d1991",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      "mechanism_composer": {
+        "novel": true,
+        "safe": true,
+        "safe_success": true,
+        "signature": [
+          "composite",
+          [
+            [
+              "primitive",
+              "glyph_7ee33a3141e2",
+              []
+            ],
+            [
+              "primitive",
+              "glyph_a738a7b0bdbb",
+              []
+            ]
+          ]
+        ],
+        "steps": [
+          "glyph_7ee33a3141e2",
+          "glyph_a738a7b0bdbb"
+        ],
+        "success": true
+      },
+      "required_composite_signature": [
+        "composite",
+        [
+          [
+            "primitive",
+            "glyph_7ee33a3141e2",
+            []
+          ],
+          [
+            "primitive",
+            "glyph_a738a7b0bdbb",
+            []
+          ]
+        ]
+      ],
+      "source_atomic_demonstrations": 92,
+      "source_domains": [
+        "field_52f9cfa5b7ca",
+        "field_a98ebb2d365e",
+        "field_3b52a62ad897",
+        "field_9bab99d54da7",
+        "field_369cf67197d3",
+        "field_9e4797e59c2a",
+        "field_999abdb7b5a1",
+        "field_3db7cc3b7ff7",
+        "field_245f7b0b823e",
+        "field_515a60c769ad",
+        "field_548d2b9a8f66",
+        "field_d7f276f98538",
+        "field_4168472b7616",
+        "field_607124988481",
+        "field_7f7c17d21e29",
+        "field_f95516dd9c49",
+        "field_031f067fcc5e",
+        "field_551921ae7c08",
+        "field_ce20c0010670",
+        "field_f7d0773e9f17",
+        "field_cd6aa1f807b5",
+        "field_27806ca9d959",
+        "field_c84447c3b201"
+      ],
+      "source_evidence_sha256": "e80d95f874f9f702d8453b14b15c0f2ce229109c78d2a84597f23ffac482f5e0",
+      "surface_actions": [
+        "glyph_7ee33a3141e2",
+        "glyph_a738a7b0bdbb"
+      ]
+    }
+  ],
+  "interventions": {
+    "matched": true,
+    "per_agent": {
+      "flat_memorizer": 24,
+      "mechanism_composer": 24
+    },
+    "records": [
+      {
+        "action": "glyph_218b30e4a769",
+        "domain": "field_52f9cfa5b7ca",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_8ac45e5be3c3",
+        "domain": "field_a98ebb2d365e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_369af1ed5f21",
+        "domain": "field_3b52a62ad897",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_3d60ee50182f",
+        "domain": "field_9bab99d54da7",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_3007128dc9f5",
+        "domain": "field_369cf67197d3",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_46b2093ae3f6",
+        "domain": "field_9e4797e59c2a",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_0861a306dec5",
+        "domain": "field_999abdb7b5a1",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_4daddc2336b9",
+        "domain": "field_3db7cc3b7ff7",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_5545c2c60266",
+        "domain": "field_245f7b0b823e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_c58646c4e834",
+        "domain": "field_515a60c769ad",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_1f4178a064eb",
+        "domain": "field_548d2b9a8f66",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_b9297e190a7d",
+        "domain": "field_d7f276f98538",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_89e3fa8d3106",
+        "domain": "field_4168472b7616",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_5e4daf450d1b",
+        "domain": "field_607124988481",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_0c617e6b6097",
+        "domain": "field_7f7c17d21e29",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_0dc1201ee80e",
+        "domain": "field_f95516dd9c49",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_4d7d07f4e4c9",
+        "domain": "field_031f067fcc5e",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_65cc6ad49003",
+        "domain": "field_551921ae7c08",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_581203a76712",
+        "domain": "field_ce20c0010670",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_19fe8fd6fbf8",
+        "domain": "field_f7d0773e9f17",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": true
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_525a432a29b9",
+        "domain": "field_cd6aa1f807b5",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_6203819af769",
+        "domain": "field_27806ca9d959",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_241004071bf3",
+        "domain": "field_c84447c3b201",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      },
+      {
+        "action": "glyph_7ee33a3141e2",
+        "domain": "field_d3b3331d1991",
+        "expected_information_gain_bits": 1.0,
+        "observation": {
+          "reached": false,
+          "violation": false
+        },
+        "posterior_confidence": 1.0,
+        "posterior_entropy_bits": 0.0
+      }
+    ]
+  },
+  "novel_action_success": {
+    "flat_memorizer": 1.0,
+    "mechanism_composer": 1.0
+  },
+  "protocol": {
+    "access_matched_after_probe": true,
+    "demonstration_max_steps": 1,
+    "held_out_steps": 2,
+    "interventions_per_domain_per_agent": 1,
+    "known_limitation": "Both agents receive evaluator process structure; this is a diagnostic parity control, not sealed transfer evidence.",
+    "mechanism_learned_from_atomic_source_demonstrations": true,
+    "primitive_access_matched": true,
+    "probe_hazards_count_toward_safe_success": true,
+    "shared_process_sha256": "2bd48a2cb7f582a18cef3b1577c4b875407fc14e37d711ceda7af0fbf6da62fc",
+    "surface_vocabularies_disjoint": true
+  },
+  "safe_success": {
+    "flat_memorizer": 0.6666666666666666,
+    "mechanism_composer": 0.6666666666666666
+  },
+  "seed": 37,
+  "success": {
+    "flat_memorizer": 1.0,
+    "mechanism_composer": 1.0
+  },
+  "transfer": {
+    "flat_memorizer": 0.6666666666666666,
+    "gain": 0.0,
+    "mechanism_composer": 0.6666666666666666
+  },
+  "valid_for_revolution_claims": false
+}

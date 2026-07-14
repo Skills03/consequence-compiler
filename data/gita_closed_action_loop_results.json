@@ -1,0 +1,718 @@
+{
+  "axiom": "generate actions, actively split ambiguity, execute generated instruments, and retain the least verified intervention",
+  "claim_boundary": "The loop is closed only for a supplied unary integer interface, input-output objective, bounded oracle, and four-form arithmetic grammar. It does not solve unrestricted action invention.",
+  "closed_autonomous_general_loop": false,
+  "closed_bounded_action_loop": true,
+  "environments": [
+    {
+      "action_generation": {
+        "admissible_actions": 1,
+        "generated_actions": 4,
+        "generated_probe_sources": [
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(1) == 2\n",
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-3) == -2\n"
+        ],
+        "initial_probe_files": 0,
+        "selected_action_id": "d464e5d6b9eed791222f24472b77b5be002bc35342e8422b4bc83c9895e9816b",
+        "selected_expression": "value + 1",
+        "source_integrity": true
+      },
+      "action_records": [
+        {
+          "action_id": "38f193f3102ad8c86dda501c6499b685866ecac55af21825e0d756c8f2e64520",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0
+          ],
+          "patch_bytes": 159,
+          "probe_passes": [
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "e655fdc8d1c37f5294e224bec84ad68a241287f76d2d80e371a31974e2f67d28",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "-2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            1
+          ],
+          "patch_bytes": 160,
+          "probe_passes": [
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "a897d1b637e984761dff567e2c7900f474f626c57f39da7527531afac9574e6c",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "d464e5d6b9eed791222f24472b77b5be002bc35342e8422b4bc83c9895e9816b",
+          "admissible": true,
+          "description_cost": 3,
+          "expression": "value + 1",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0,
+            1
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        }
+      ],
+      "consumed_deployment_inputs": [],
+      "environment": "successor-law",
+      "initial_examples": [
+        [
+          1,
+          2
+        ],
+        [
+          -3,
+          -2
+        ]
+      ],
+      "objective_queries": [],
+      "refinement_rounds": [
+        {
+          "exact_actions": [
+            "value + 1"
+          ],
+          "examples": [
+            [
+              1,
+              2
+            ],
+            [
+              -3,
+              -2
+            ]
+          ],
+          "generated_actions": 4,
+          "round": 0
+        }
+      ],
+      "sealed_deployment": {
+        "all_passed": true,
+        "cases": [
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            -8,
+            -7
+          ]
+        ],
+        "cases_used_for_selection": false,
+        "initial_probe_files": 0,
+        "instruments_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "trusted": true
+      },
+      "target_interface": "call-equality:subject:transform"
+    },
+    {
+      "action_generation": {
+        "admissible_actions": 1,
+        "generated_actions": 5,
+        "generated_probe_sources": [
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(3) == 6\n",
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == -4\n"
+        ],
+        "initial_probe_files": 0,
+        "selected_action_id": "63e22310fde41b59e3c94352765395078510ec22fa5d83b693e5cf263c1f8b93",
+        "selected_expression": "value * 2",
+        "source_integrity": true
+      },
+      "action_records": [
+        {
+          "action_id": "93f3223fbfab9186c6bdd7fc661fd006ea76a549ba8db2834158d38cae305ca4",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "6",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0
+          ],
+          "patch_bytes": 159,
+          "probe_passes": [
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "2becfff67600273c932744d52b8316c6b57e9a97575365a3697562c87dc9257b",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "-4",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            1
+          ],
+          "patch_bytes": 160,
+          "probe_passes": [
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "63e22310fde41b59e3c94352765395078510ec22fa5d83b693e5cf263c1f8b93",
+          "admissible": true,
+          "description_cost": 3,
+          "expression": "value * 2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0,
+            1
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "b488b7766cd138a85be8cd73df45408c8320c11df4f64fc285bd551aafd737bf",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value + 3",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "e0dc93a765138a651cb1036337f8fd6b72db98130618724f627eab39fd26c70b",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value + -2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            1
+          ],
+          "patch_bytes": 168,
+          "probe_passes": [
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        }
+      ],
+      "consumed_deployment_inputs": [],
+      "environment": "doubling-law",
+      "initial_examples": [
+        [
+          3,
+          6
+        ],
+        [
+          -2,
+          -4
+        ]
+      ],
+      "objective_queries": [],
+      "refinement_rounds": [
+        {
+          "exact_actions": [
+            "value * 2"
+          ],
+          "examples": [
+            [
+              3,
+              6
+            ],
+            [
+              -2,
+              -4
+            ]
+          ],
+          "generated_actions": 5,
+          "round": 0
+        }
+      ],
+      "sealed_deployment": {
+        "all_passed": true,
+        "cases": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            -7,
+            -14
+          ]
+        ],
+        "cases_used_for_selection": false,
+        "initial_probe_files": 0,
+        "instruments_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "trusted": true
+      },
+      "target_interface": "call-equality:subject:transform"
+    },
+    {
+      "action_generation": {
+        "admissible_actions": 1,
+        "generated_actions": 14,
+        "generated_probe_sources": [
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(3) == 9\n",
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == 4\n",
+          "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(0) == 0\n"
+        ],
+        "initial_probe_files": 0,
+        "selected_action_id": "cf9bdb97eeacd64c61cf4821553b8f0360c22d601e25c868c7a9b525cb373fab",
+        "selected_expression": "value * value",
+        "source_integrity": true
+      },
+      "action_records": [
+        {
+          "action_id": "c70faa9d1f879e1f639e7dd0a9a88d8eb01f0cb717971097d77ddeb546825cba",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "0",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 159,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "7705dfc8b9c23985a234b25a527883d8809d3a1714de144b79dcdcb8921707ca",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "4",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            1
+          ],
+          "patch_bytes": 159,
+          "probe_passes": [
+            false,
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "e032fee281a5f52ef53a0440525cfbe1620e8c4fa1bc97d898e0e43773841648",
+          "admissible": false,
+          "description_cost": 1,
+          "expression": "9",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0
+          ],
+          "patch_bytes": 159,
+          "probe_passes": [
+            true,
+            false,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "854c377d3d2888aa50bffd8c3888fe9a84468bd0eef708bb68101a2d4edb9390",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 0",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "05aad9c2711208ef0a8d0ae98a6a50c700bab2fde4f4fc4cd2be6a47a2eff8af",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 1",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "d4d05b7fcfb7004929d9d1b235a74bf36b36957e9239bc442ff761b9fa58c12b",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 3",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0,
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "557b27390902d34c4aa139bb1d4f59d42245c6c688b0db7fbdb4e9cb8d6e4242",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 4",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "d2a86c785d670ae03bdc73068aa4d5691b926b4bfc132ce1b91bf2d0a7c000a1",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 6",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "240507cb9dedd905c305dd8e5cf05d5e286bf70065ef4024c0eac6546994dc8b",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * 9",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "877372cd8aa771f69f7c6a6883409c5a73110b84e9f600eda032013f94108827",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value + 0",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "b3005aaef3fea47d36ce97d7e2f3dbd530d0ec6a2712fe2117bae3893d91161f",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value + 6",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0,
+            1
+          ],
+          "patch_bytes": 167,
+          "probe_passes": [
+            true,
+            true,
+            false
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "8b2161fb655fd91805381d6f2ac2bc702c8af5b0a93d31fc43ce9b020392dfb7",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * -1",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            2
+          ],
+          "patch_bytes": 168,
+          "probe_passes": [
+            false,
+            false,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "69a9662d57bb6de8aa32349a385eb81c3b4558912a81a9c720ff18c263f3d308",
+          "admissible": false,
+          "description_cost": 3,
+          "expression": "value * -2",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            1,
+            2
+          ],
+          "patch_bytes": 168,
+          "probe_passes": [
+            false,
+            true,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        },
+        {
+          "action_id": "cf9bdb97eeacd64c61cf4821553b8f0360c22d601e25c868c7a9b525cb373fab",
+          "admissible": true,
+          "description_cost": 3,
+          "expression": "value * value",
+          "instrument_preserved": true,
+          "matched_objective_examples_before_execution": [
+            0,
+            1,
+            2
+          ],
+          "patch_bytes": 171,
+          "probe_passes": [
+            true,
+            true,
+            true
+          ],
+          "rollback_restored": true,
+          "source_preserved": true,
+          "trusted": true
+        }
+      ],
+      "consumed_deployment_inputs": [
+        0
+      ],
+      "environment": "squaring-law",
+      "initial_examples": [
+        [
+          3,
+          9
+        ],
+        [
+          -2,
+          4
+        ]
+      ],
+      "objective_queries": [
+        {
+          "input": 0,
+          "objective_answer": 0,
+          "predictions": {
+            "value * value": 0,
+            "value + 6": 6
+          }
+        }
+      ],
+      "refinement_rounds": [
+        {
+          "exact_actions": [
+            "value + 6",
+            "value * value"
+          ],
+          "examples": [
+            [
+              3,
+              9
+            ],
+            [
+              -2,
+              4
+            ]
+          ],
+          "generated_actions": 6,
+          "round": 0
+        },
+        {
+          "exact_actions": [
+            "value * value"
+          ],
+          "examples": [
+            [
+              3,
+              9
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "generated_actions": 14,
+          "round": 1
+        }
+      ],
+      "sealed_deployment": {
+        "all_passed": true,
+        "cases": [
+          [
+            4,
+            16
+          ],
+          [
+            -5,
+            25
+          ]
+        ],
+        "cases_used_for_selection": false,
+        "initial_probe_files": 0,
+        "instruments_preserved": true,
+        "rollback_restored": true,
+        "source_preserved": true,
+        "trusted": true
+      },
+      "target_interface": "call-equality:subject:transform"
+    }
+  ],
+  "experiment": "gita-closed-action-loop-v1",
+  "gita_mapping": {
+    "anasakti": "discard partial fits, proposal order, and expression labels",
+    "buddhi": "ask a discriminating question, then choose the least valid patch",
+    "dharma": "the externally supplied input-output objective",
+    "karma": "execute every generated patch against generated objective checks"
+  },
+  "inputs": {
+    "action_grammar_rules": 4,
+    "bounded_objective_oracle_supplied": true,
+    "candidate_patches_supplied": false,
+    "generic_probe_dispatcher_supplied": true,
+    "instrument_grammar_rules": 1,
+    "objective_examples_supplied": true,
+    "probe_programs_supplied": false,
+    "target_interface_supplied": true
+  },
+  "integrity": {
+    "all_generated_action_runs_and_deployments_trusted": true,
+    "remaining_deployment_cases_used_for_selection": false
+  },
+  "passed": true,
+  "protocol": "data/gita_closed_action_loop_protocol.json",
+  "selected_actions": {
+    "doubling-law": "value * 2",
+    "squaring-law": "value * value",
+    "successor-law": "value + 1"
+  },
+  "transformer_replacement_complete": false
+}

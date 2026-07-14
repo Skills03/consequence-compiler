@@ -1,0 +1,55 @@
+{
+  "experiment": "semantic-controlled-quotient-phase-1",
+  "seed": 271828,
+  "device": "cuda",
+  "vocabulary": 74,
+  "entity_parts": 32,
+  "input": "raw tokenized prose; punctuation only; no operation, span, address, hop, or query labels in the loss",
+  "oracle": "alias -> latest ownership -> latest pointing relation, with deletion tombstones",
+  "results": [
+    {
+      "model": "transformer",
+      "parameters": 811330,
+      "steps": 3000,
+      "fit_seconds": 139.96260880003683,
+      "train_facts": [
+        3,
+        16
+      ],
+      "scores": {
+        "familiar_16": {
+          "accuracy": 0.21875,
+          "present_accuracy": 0.05238095238095238,
+          "absent_accuracy": 0.9782608695652174,
+          "samples": 256
+        },
+        "paraphrase_16": {
+          "accuracy": 0.02734375,
+          "present_accuracy": 0.004784688995215311,
+          "absent_accuracy": 0.1276595744680851,
+          "samples": 256
+        },
+        "familiar_64": {
+          "accuracy": 0.03515625,
+          "present_accuracy": 0.004761904761904762,
+          "absent_accuracy": 0.17391304347826086,
+          "samples": 256
+        },
+        "paraphrase_64": {
+          "accuracy": 0.04296875,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 0.22916666666666666,
+          "samples": 256
+        },
+        "renaming": {
+          "equivariance": 0.81640625,
+          "role_accuracy": 0.05859375,
+          "samples": 256
+        }
+      },
+      "passed": false,
+      "checkpoint": "checkpoints\\semantic_transformer_seed271828.pt"
+    }
+  ],
+  "claim": "Phase 1 only; hard relation traversal is an architectural prior, not a general language model."
+}

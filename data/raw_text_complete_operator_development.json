@@ -1,0 +1,73 @@
+{
+  "experiment": "raw-byte-complete-operator-development-v3",
+  "config": {
+    "seed": 31415,
+    "steps": 300,
+    "batch_size": 32,
+    "sequence_length": 64,
+    "validation_windows": 128,
+    "evaluation_batch_size": 16,
+    "evaluation_interval": 50,
+    "learning_rate": 0.003,
+    "rank": 11,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "models": {
+    "complete_operator": {
+      "parameters": 30987,
+      "best_validation_nll_nats_per_byte": 4.6249571442604065,
+      "best_validation_bits_per_byte": 6.672402736348471,
+      "byte_perplexity": 101.99840177208718,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 58.2125393000897,
+      "training_tokens_per_second": 10554.427059653335,
+      "peak_cuda_bytes": 19112960,
+      "certificate": {
+        "operator_completeness_residual": 2.384185791015625e-07,
+        "valid": true
+      },
+      "operator_geometry": "complete_stiefel_instrument",
+      "persistent_state_bytes_per_stream": 44,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\raw_text_complete_operator_development.pt"
+    },
+    "gru": {
+      "parameters": 34512,
+      "best_validation_nll_nats_per_byte": 2.318862646818161,
+      "best_validation_bits_per_byte": 3.345411641067217,
+      "byte_perplexity": 10.164107549514522,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 0.7214879000093788,
+      "training_tokens_per_second": 851573.5329615553,
+      "peak_cuda_bytes": 39410176,
+      "persistent_state_bytes_per_stream": 224,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\raw_text_gru_development.pt"
+    },
+    "transformer": {
+      "parameters": 33612,
+      "best_validation_nll_nats_per_byte": 2.4605154991149902,
+      "best_validation_bits_per_byte": 3.549773508603629,
+      "byte_perplexity": 11.710846915452546,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 1.2682027999544516,
+      "training_tokens_per_second": 484465.1029173462,
+      "peak_cuda_bytes": 30843904,
+      "persistent_state_bytes_per_stream": null,
+      "constant_state_with_context_length": false,
+      "checkpoint": "data\\raw_text_transformer_development.pt"
+    }
+  },
+  "validation_gate": {
+    "geometric_beats_gru": false,
+    "geometric_beats_transformer": false,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

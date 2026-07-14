@@ -1,0 +1,109 @@
+{
+  "experiment": "learned-action-program-quotient-phase-1",
+  "seed": 271828,
+  "device": "cuda",
+  "vocabulary": 75,
+  "entity_parts": 32,
+  "input": "raw tokenized prose; punctuation only; no operation, span, address, hop, or query labels in the loss",
+  "oracle": "one-to-three learned read actions over latest-write relation state with tombstones",
+  "results": [
+    {
+      "model": "quotient",
+      "parameters": 51282,
+      "steps": 2000,
+      "fit_seconds": 176.45000050007366,
+      "train_facts": [
+        3,
+        16
+      ],
+      "scores": {
+        "familiar_16": {
+          "accuracy": 1.0,
+          "present_accuracy": 1.0,
+          "absent_accuracy": 1.0,
+          "samples": 512,
+          "soft_accuracy": 1.0,
+          "compiler": {
+            "operation": 0.8448486328125,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0,
+            "program_action": 1.0,
+            "program_exact": 1.0
+          }
+        },
+        "paraphrase_16": {
+          "accuracy": 1.0,
+          "present_accuracy": 1.0,
+          "absent_accuracy": 1.0,
+          "samples": 512,
+          "soft_accuracy": 0.998046875,
+          "compiler": {
+            "operation": 0.8463134765625,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0,
+            "program_action": 1.0,
+            "program_exact": 1.0
+          }
+        },
+        "familiar_64": {
+          "accuracy": 1.0,
+          "present_accuracy": 1.0,
+          "absent_accuracy": 1.0,
+          "samples": 512,
+          "soft_accuracy": 0.990234375,
+          "compiler": {
+            "operation": 0.811370849609375,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0,
+            "program_action": 1.0,
+            "program_exact": 1.0
+          }
+        },
+        "paraphrase_64": {
+          "accuracy": 1.0,
+          "present_accuracy": 1.0,
+          "absent_accuracy": 1.0,
+          "samples": 512,
+          "soft_accuracy": 0.994140625,
+          "compiler": {
+            "operation": 0.813079833984375,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0,
+            "program_action": 1.0,
+            "program_exact": 1.0
+          }
+        },
+        "renaming": {
+          "equivariance": 1.0,
+          "role_accuracy": 1.0,
+          "samples": 256
+        },
+        "memory_reset_64": {
+          "accuracy": 0.119140625,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 512
+        },
+        "address_shuffle_64": {
+          "accuracy": 0.109375,
+          "present_accuracy": 0.024390243902439025,
+          "absent_accuracy": 0.7377049180327869,
+          "samples": 512
+        }
+      },
+      "passed": true,
+      "checkpoint": "checkpoints\\semantic_quotient_seed271828.pt"
+    }
+  ],
+  "effect_audit": {
+    "records": 65536,
+    "label_order": ["alias", "own", "point", "delete_own", "delete_point", "noop"],
+    "confusion_rows": [[9189, 0, 0, 0, 0, 0], [0, 17672, 0, 0, 0, 0], [0, 0, 17741, 0, 0, 0], [0, 0, 0, 4258, 0, 0], [0, 0, 0, 0, 4274, 0], [0, 4145, 8257, 0, 0, 0]],
+    "verdict": "All five state-changing effects are exact. NOOP is only consequence-equivalent under this test family and is not semantically identified."
+  },
+  "claim": "Behavioral Phase 1 passed only. Read actions are learned by hard consequence search; entity syntax, relation vocabulary, and depth three remain supplied. This is not a general language model or Transformer replacement."
+}

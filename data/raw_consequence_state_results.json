@@ -1,0 +1,20 @@
+{
+  "benchmark": "raw_text_consequence_state",
+  "seed": 20260714,
+  "train_statement_examples": 85,
+  "train_query_examples": 5,
+  "statement_rules": 16,
+  "noop_rules": 4,
+  "query_rules": 4,
+  "eval_state_changing_facts": 256,
+  "eval_noops": 96,
+  "heap_isomorphic": true,
+  "false_noop_writes": 0,
+  "queries": 427,
+  "exact_answers": 427,
+  "answer_accuracy": 1.0,
+  "state_cells": 256,
+  "transcript_tokens_erased": 2743,
+  "transcript_to_state_ratio": 10.71484375,
+  "claim": "Raw text spans are induced from consequences and later execution uses only exact sparse state. This is not open-domain Transformer replacement."
+}

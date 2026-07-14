@@ -1,0 +1,58 @@
+{
+  "experiment": "multiscale-process-raw-text-development-v1",
+  "hypothesis": "positive dyadic composition preserves predictive action across scale",
+  "config": {
+    "seed": 31415,
+    "steps": 300,
+    "batch_size": 32,
+    "sequence_length": 64,
+    "checkpoint_validation_windows": 128,
+    "formal_validation_windows": 1024,
+    "evaluation_batch_size": 16,
+    "evaluation_interval": 50,
+    "learning_rate": 0.003,
+    "states": 27,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fit": {
+    "parameters": 33507,
+    "best_validation_nll_nats_per_byte": 4.098693609237671,
+    "best_validation_bits_per_byte": 5.913164944170475,
+    "byte_perplexity": 60.26151107071555,
+    "training_prediction_tokens": 614400,
+    "training_seconds": 61.65058759995736,
+    "training_tokens_per_second": 9965.841752989632,
+    "peak_cuda_bytes": 56125440,
+    "persistent_state_bytes_per_stream": null,
+    "constant_state_with_context_length": false,
+    "checkpoint": "data\\raw_text_multiscale_process_development.pt",
+    "certificate": {
+      "leaf_normalization_residual": 1.1920928955078125e-07,
+      "merge_normalization_residual": 3.5762786865234375e-07,
+      "measurement_completeness_residual": 1.1920928955078125e-07,
+      "minimum_probability": 0.001527834334410727,
+      "valid": true
+    },
+    "state_geometry": "probability_simplex",
+    "action_geometry": "shared_stochastic_dyadic_composition",
+    "persistent_state_bytes_per_stream_at_training_length": 756,
+    "state_growth_with_context": "logarithmic"
+  },
+  "formal_validation_bits_per_byte": {
+    "multiscale_process": 5.923467478879086,
+    "gru": 3.3582364840822976,
+    "transformer": 3.5599981942904355
+  },
+  "validation_gate": {
+    "beats_gru": false,
+    "beats_transformer": false,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

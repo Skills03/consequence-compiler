@@ -1,0 +1,38 @@
+{
+  "experiment": "semantic-quotient-noop-counterexample",
+  "checkpoint": "checkpoints\\semantic_quotient_seed271828.pt",
+  "checkpoint_sha256": "f245ab334eff79c56cad02e9f1037c78ee006536e656c1dfdbb2c07805bade55",
+  "cases": [
+    {
+      "statement": "dax tav asks whether fyn bor owns something .",
+      "true_effect": "noop",
+      "compiled_effect": "point",
+      "distinguishing_query": "point",
+      "target": null,
+      "prediction": "fyn bor",
+      "exact": false
+    },
+    {
+      "statement": "qua dax discusses where nex sol points today .",
+      "true_effect": "noop",
+      "compiled_effect": "own",
+      "distinguishing_query": "own",
+      "target": null,
+      "prediction": "nex sol",
+      "exact": false
+    },
+    {
+      "statement": "people ask whether xel zen uses the name cyn pyr .",
+      "true_effect": "noop",
+      "compiled_effect": "point",
+      "distinguishing_query": "point",
+      "target": null,
+      "prediction": "cyn pyr",
+      "exact": false
+    }
+  ],
+  "exact": 0,
+  "total": 3,
+  "exact_accuracy": 0.0,
+  "conclusion": "All three NOOP templates cause observable false writes. The original benchmark does not certify the learned action quotient."
+}

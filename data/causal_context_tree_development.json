@@ -1,0 +1,53 @@
+{
+  "experiment": "budgeted-discrete-causal-quotient-development-v1",
+  "config": {
+    "seed": 31415,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "max_depth": 7,
+    "minimum_context_count": 4,
+    "storage_budget_words": 33308,
+    "selection_windows": 128,
+    "validation_windows": 1024,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "training_prediction_bytes": 614400,
+  "model": {
+    "law": "retain a suffix state iff its future law pays for the split",
+    "stored_numeric_words": 33305,
+    "estimated_model_bytes": 133220,
+    "node_count": 1890,
+    "selected_strength": 4.0,
+    "selection_bits_per_byte": {
+      "1.0": 2.6626222670024813,
+      "4.0": 2.656379799269236,
+      "16.0": 2.6631184353212274,
+      "64.0": 2.703779803853148
+    },
+    "fit_seconds_including_strength_selection": 4.518478600075468,
+    "checkpoint": "data\\causal_context_tree_development.pt",
+    "certificate": {
+      "node_count": 1890,
+      "normalization_residual": 4.440892098500626e-16,
+      "suffix_closed": true,
+      "valid": true
+    }
+  },
+  "validation_bits_per_byte": {
+    "causal_context_tree": 2.7129462246323364,
+    "gru": 3.3582364840822976,
+    "transformer": 3.5599981942904355
+  },
+  "validation_gate": {
+    "beats_gru": true,
+    "beats_transformer": true,
+    "relative_advantage_over_best_control": 0.1921515243219386
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

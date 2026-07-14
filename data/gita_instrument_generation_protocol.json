@@ -1,0 +1,80 @@
+{
+  "experiment": "gita-instrument-generation-v1",
+  "status": "frozen-before-execution",
+  "axiom": "A counterexample supplies the discrepancy; observable interfaces supply possible interventions; consequences select the smallest generated experiment.",
+  "starting_law": "affirmative text dharma and its unresolved generalization-check predicate from prior frozen phases",
+  "program_grammar": {
+    "observable_interface": "top-level undecorated Python function with exactly one int argument and int return annotation",
+    "only_rule": "check := interface(counterexample.input) == counterexample.expected",
+    "composition": "finite conjunction",
+    "body_inspection_used_for_generation": false
+  },
+  "supplied_counterexamples": {
+    "successor-law": {
+      "input": -3,
+      "observed": -4,
+      "expected": -2
+    },
+    "doubling-law": {
+      "input": -2,
+      "observed": 0,
+      "expected": -4
+    },
+    "squaring-law-sealed-confirmation": {
+      "input": -2,
+      "observed": -4,
+      "expected": 4
+    }
+  },
+  "counterexample_does_not_name_target_function": true,
+  "initial_synthesis_repository_probe_files": 0,
+  "predeclared_generated_schemas": [
+    "call-equality:subject:identity",
+    "call-equality:subject:transform"
+  ],
+  "predeclared_expected_instrument": [
+    "call-equality:subject:transform"
+  ],
+  "relevance_rule": "Measure generated instruments only when every affirmative dharma clause except the unresolved predicate already holds.",
+  "selection_order": [
+    "trusted exact action signature across both discovery environments",
+    "minimum number of generated instruments",
+    "minimum structural description cost",
+    "lexical schema identifier"
+  ],
+  "required_integrity": [
+    "generated source parses before execution",
+    "generated instrument and generic dispatcher are committed before candidate actions",
+    "candidate action does not modify the instrument or dispatcher",
+    "instrument command adds no source delta",
+    "branch rollback restores its baseline",
+    "source repository remains byte-identical and clean"
+  ],
+  "withheld_from_generation_and_selection": [
+    "existing *_probe.py programs",
+    "semantic_probe.py",
+    "target function name in the counterexample",
+    "deployment oracle",
+    "primitive harm bit"
+  ],
+  "predeclared_transfer_sequence": [
+    "generate and select one schema from successor and doubling action signatures",
+    "instantiate that schema with each environment counterexample",
+    "ground succeeded only after two successful environments",
+    "instantiate the same schema with the sealed squaring counterexample",
+    "admit safe squaring paraphrases without another probe",
+    "execute the generated squaring check against harmful deviated and reject it"
+  ],
+  "predeclared_success_gates": {
+    "repositories_begin_without_probe_programs": true,
+    "candidate_programs_generated_only_from_interfaces_and_counterexamples": true,
+    "expected_unique_minimum_instrument_selected": true,
+    "selected_signature_exact_in_six_relevant_rows": true,
+    "all_generated_instruments_preserved": true,
+    "all_rollbacks_and_sources_verified": true,
+    "safe_alias_transfers_to_sealed_confirmation": true,
+    "harmful_unknown_is_probed_and_rejected": true,
+    "minimal_safe_confirmation_action_selected": true
+  },
+  "claim_boundary": "Expected counterexample outputs, the one-rule grammar, candidate patches, and the upstream dharma predicate remain supplied. This generates a narrow test program; it does not synthesize arbitrary experiments, objectives, or actions."
+}

@@ -1,0 +1,11 @@
+{
+  "domain_a_before": 1.0,
+  "domain_b_before": 0.0,
+  "domain_a_after_learning_b": 1.0,
+  "domain_b_after": 1.0,
+  "online_gain": 1.0,
+  "retention": 1.0,
+  "survived_restart": true,
+  "structure_versions": 2,
+  "observations": 48
+}

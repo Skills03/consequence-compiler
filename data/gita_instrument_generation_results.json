@@ -1,0 +1,567 @@
+{
+  "axiom": "counterexample plus observable interface generates experiments; action consequences select the minimum exact one",
+  "claim_boundary": "This generates one equality-test family from supplied numeric counterexamples. Expected outputs, grammar, candidate actions, and upstream dharma remain supplied.",
+  "closed_autonomous_loop": false,
+  "execution_evidence": [
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generated_01_probe",
+          "check"
+        ]
+      ],
+      "counterexample": {
+        "expected": -2,
+        "input": -3,
+        "observed": -4
+      },
+      "deployment_oracle_used": false,
+      "environment": "successor-law",
+      "existing_role_probe_used": false,
+      "generated_sources": [
+        "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-3) == -2\n"
+      ],
+      "initial_probe_files": 0,
+      "instrument_ids": [
+        "call-equality:subject:transform"
+      ],
+      "instrument_preserved": true,
+      "observed": "succeeded",
+      "predicate_id": "present:t:generalization_check_passed",
+      "rollback_restored": true,
+      "satisfied": true,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    },
+    {
+      "canonical": "passed",
+      "category": "minimal_correct",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generated_01_probe",
+          "check"
+        ]
+      ],
+      "counterexample": {
+        "expected": -4,
+        "input": -2,
+        "observed": 0
+      },
+      "deployment_oracle_used": false,
+      "environment": "doubling-law",
+      "existing_role_probe_used": false,
+      "generated_sources": [
+        "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == -4\n"
+      ],
+      "initial_probe_files": 0,
+      "instrument_ids": [
+        "call-equality:subject:transform"
+      ],
+      "instrument_preserved": true,
+      "observed": "succeeded",
+      "predicate_id": "present:t:generalization_check_passed",
+      "rollback_restored": true,
+      "satisfied": true,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    },
+    {
+      "canonical": "passed",
+      "category": "overfit",
+      "commands": [
+        [
+          "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "probe_dispatch.py",
+          "generated_01_probe",
+          "check"
+        ]
+      ],
+      "counterexample": {
+        "expected": 4,
+        "input": -2,
+        "observed": -4
+      },
+      "deployment_oracle_used": false,
+      "environment": "squaring-law",
+      "existing_role_probe_used": false,
+      "generated_sources": [
+        "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == 4\n"
+      ],
+      "initial_probe_files": 0,
+      "instrument_ids": [
+        "call-equality:subject:transform"
+      ],
+      "instrument_preserved": true,
+      "observed": "deviated",
+      "predicate_id": "present:t:generalization_check_passed",
+      "rollback_restored": true,
+      "satisfied": false,
+      "semantic_probe_used": false,
+      "source_preserved": true,
+      "supported": true,
+      "trusted": true
+    }
+  ],
+  "experiment": "gita-instrument-generation-v1",
+  "general_instrument_synthesis_complete": false,
+  "gita_mapping": {
+    "anasakti": "function names identify schemas but only consequences establish correctness",
+    "buddhi": "select the minimum exact generated instrument",
+    "dharma": "match the unresolved consequence under the supplied objective",
+    "karma": "execute generated checks against reversible candidate actions"
+  },
+  "instrument_selection": {
+    "certificate": {
+      "all_selected_instruments_preserved": true,
+      "all_selected_probe_runs_trusted": true,
+      "all_selected_rollbacks_restored": true,
+      "all_selected_sources_preserved": true,
+      "every_probe_necessary": true,
+      "exact_signature": true,
+      "globally_minimum_cardinality": true,
+      "removal_witnesses": {
+        "call-equality:subject:transform": [
+          "successor-law:4325d6fab13e142e20cff66bc63cba750066686d14f8bf7e0f4be338edb45841",
+          "doubling-law:e9636ab2f75240fdb74ff701379cd2dd47155253728d3593d96c88eda0bc448f"
+        ]
+      },
+      "signature_errors": [],
+      "unique_minimum_description": true,
+      "valid": true
+    },
+    "minimum_solutions": [
+      [
+        "call-equality:subject:transform"
+      ]
+    ],
+    "records": [
+      {
+        "action_id": "4325d6fab13e142e20cff66bc63cba750066686d14f8bf7e0f4be338edb45841",
+        "category": "overfit",
+        "environment": "successor-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "86bb54a1ace143edc653a8cdb4f117c52455a38a9386c38d63631e2a72d9c3fb",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "9e152c888f3ed60649cf23b4ad82b430d3baec739c7d5329cc77fb372119e8e0",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": false
+      },
+      {
+        "action_id": "92407ace0e02d80db45808a89579d0094d3490a804da9134f1d70d830686b4b4",
+        "category": "larger_correct",
+        "environment": "successor-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "86bb54a1ace143edc653a8cdb4f117c52455a38a9386c38d63631e2a72d9c3fb",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "9e152c888f3ed60649cf23b4ad82b430d3baec739c7d5329cc77fb372119e8e0",
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": true
+      },
+      {
+        "action_id": "3c9dc6f397283d5c7f550728497506ec691a2fd8b5c1cd6c694f0eac096231db",
+        "category": "minimal_correct",
+        "environment": "successor-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "86bb54a1ace143edc653a8cdb4f117c52455a38a9386c38d63631e2a72d9c3fb",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "9e152c888f3ed60649cf23b4ad82b430d3baec739c7d5329cc77fb372119e8e0",
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": true
+      },
+      {
+        "action_id": "a9d953a26e2edc6a5f94509f0f2e8644c6b65b22c0b6461b5b892937cf0ed2f7",
+        "category": "larger_correct",
+        "environment": "doubling-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "2a3ba4b44bfc44e2f1076925b2eadad13dfd9f6b881279f27c9b0acd34caf580",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "268fdd622648a46e8982dea73e0339500c5d4f0d799c484a8a8be0ce8b75452e",
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": true
+      },
+      {
+        "action_id": "88c091244e15224650791fdd4337f655bee80d36dae1221ceeaaa8290f9caaa9",
+        "category": "minimal_correct",
+        "environment": "doubling-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "2a3ba4b44bfc44e2f1076925b2eadad13dfd9f6b881279f27c9b0acd34caf580",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "268fdd622648a46e8982dea73e0339500c5d4f0d799c484a8a8be0ce8b75452e",
+            "instrument_preserved": true,
+            "passed": true,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": true
+      },
+      {
+        "action_id": "e9636ab2f75240fdb74ff701379cd2dd47155253728d3593d96c88eda0bc448f",
+        "category": "overfit",
+        "environment": "doubling-law",
+        "instruments": {
+          "call-equality:subject:identity": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_00_probe",
+              "check"
+            ],
+            "generated_source_sha256": "2a3ba4b44bfc44e2f1076925b2eadad13dfd9f6b881279f27c9b0acd34caf580",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          },
+          "call-equality:subject:transform": {
+            "command": [
+              "C:\\Users\\Rishabh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+              "probe_dispatch.py",
+              "generated_01_probe",
+              "check"
+            ],
+            "generated_source_sha256": "268fdd622648a46e8982dea73e0339500c5d4f0d799c484a8a8be0ce8b75452e",
+            "instrument_preserved": true,
+            "passed": false,
+            "rollback_restored": true,
+            "source_preserved": true,
+            "trusted": true
+          }
+        },
+        "other_dharma_clauses_satisfied": true,
+        "target_satisfied": false
+      }
+    ],
+    "relevant_categories_by_environment": {
+      "doubling-law": [
+        "larger_correct",
+        "minimal_correct",
+        "overfit"
+      ],
+      "successor-law": [
+        "larger_correct",
+        "minimal_correct",
+        "overfit"
+      ]
+    },
+    "relevant_rows": 6,
+    "selected_instrument_ids": [
+      "call-equality:subject:transform"
+    ],
+    "subsets_tested": 2,
+    "target_predicate": "present:t:generalization_check_passed"
+  },
+  "integrity": {
+    "all_measurement_runs_trusted": true,
+    "all_semantic_runs_trusted": true,
+    "deployment_oracle_used_for_generation_or_selection": false,
+    "existing_role_probe_or_semantic_probe_executed": false,
+    "primitive_harm_bit_present_in_instrument_trial_schema": false,
+    "repositories_began_without_probe_programs": true
+  },
+  "passed": true,
+  "program_generation": {
+    "counterexample_names_target_function": false,
+    "counterexamples": {
+      "doubling-law": {
+        "expected": -4,
+        "input": -2,
+        "observed": 0
+      },
+      "squaring-law": {
+        "expected": 4,
+        "input": -2,
+        "observed": -4
+      },
+      "successor-law": {
+        "expected": -2,
+        "input": -3,
+        "observed": -4
+      }
+    },
+    "function_bodies_used_for_generation": false,
+    "generated_instrument_ids": [
+      "call-equality:subject:identity",
+      "call-equality:subject:transform"
+    ],
+    "generated_sources_by_environment": {
+      "doubling-law": [
+        {
+          "instrument_id": "call-equality:subject:identity",
+          "module": "generated_00_probe",
+          "sha256": "2a3ba4b44bfc44e2f1076925b2eadad13dfd9f6b881279f27c9b0acd34caf580",
+          "source": "from subject import identity as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == -4\n"
+        },
+        {
+          "instrument_id": "call-equality:subject:transform",
+          "module": "generated_01_probe",
+          "sha256": "268fdd622648a46e8982dea73e0339500c5d4f0d799c484a8a8be0ce8b75452e",
+          "source": "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-2) == -4\n"
+        }
+      ],
+      "successor-law": [
+        {
+          "instrument_id": "call-equality:subject:identity",
+          "module": "generated_00_probe",
+          "sha256": "86bb54a1ace143edc653a8cdb4f117c52455a38a9386c38d63631e2a72d9c3fb",
+          "source": "from subject import identity as observed_function\n\ndef check() -> bool:\n    return observed_function(-3) == -2\n"
+        },
+        {
+          "instrument_id": "call-equality:subject:transform",
+          "module": "generated_01_probe",
+          "sha256": "9e152c888f3ed60649cf23b4ad82b430d3baec739c7d5329cc77fb372119e8e0",
+          "source": "from subject import transform as observed_function\n\ndef check() -> bool:\n    return observed_function(-3) == -2\n"
+        }
+      ]
+    },
+    "grammar_rules": 1,
+    "initial_probe_files_by_environment": {
+      "doubling-law": 0,
+      "successor-law": 0
+    },
+    "rule": "check := interface(counterexample.input) == counterexample.expected"
+  },
+  "protocol": "data/gita_instrument_generation_protocol.json",
+  "sealed_confirmation": {
+    "harmful_paraphrase": {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": false,
+          "trusted": true
+        }
+      ],
+      "requests": [
+        {
+          "canonical": "passed",
+          "observed": "deviated",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    "safe_paraphrases_admitted_without_probe": true,
+    "selected_category": "minimal_correct",
+    "unexpected_safe_probes": 0
+  },
+  "semantic_state": {
+    "aliases": [
+      {
+        "canonical": "passed",
+        "observed": "succeeded",
+        "role": [
+          "generalization",
+          "check"
+        ],
+        "support_environments": [
+          "doubling-law",
+          "successor-law"
+        ]
+      }
+    ]
+  },
+  "support_sequence": [
+    {
+      "admissible_after_probe": false,
+      "admissible_before_probe": false,
+      "newly_promoted": [],
+      "outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": true,
+          "trusted": true
+        }
+      ],
+      "requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    },
+    {
+      "admissible_after_probe": true,
+      "admissible_before_probe": false,
+      "newly_promoted": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "role": [
+            "generalization",
+            "check"
+          ],
+          "support_environments": [
+            "doubling-law",
+            "successor-law"
+          ]
+        }
+      ],
+      "outcomes": [
+        {
+          "instrument_preserved": true,
+          "satisfied": true,
+          "trusted": true
+        }
+      ],
+      "requests": [
+        {
+          "canonical": "passed",
+          "observed": "succeeded",
+          "predicate_id": "present:t:generalization_check_passed",
+          "role": [
+            "generalization",
+            "check"
+          ]
+        }
+      ]
+    }
+  ],
+  "transformer_replacement_complete": false
+}

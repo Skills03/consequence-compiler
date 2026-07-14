@@ -1,0 +1,60 @@
+{
+  "experiment": "positive-action-tensor-raw-text-validation-v1",
+  "config": {
+    "seed": 31415,
+    "training_steps": 300,
+    "training_batch_size": 32,
+    "sequence_length": 64,
+    "first_rank": 5,
+    "second_rank": 21,
+    "first_nmf_iterations": 800,
+    "second_nmf_iterations": 1000,
+    "nmf_tolerance": 1e-05,
+    "refinement_steps": 500,
+    "refinement_learning_rate": 0.03,
+    "gauge_interval": 100,
+    "validation_windows": 1024,
+    "evaluation_batch_size": 16,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fit": {
+    "method": "two_kl_nmf_then_conditional_kl_refinement",
+    "first_nmf_iterations_completed": 230,
+    "second_nmf_iterations_completed": 200,
+    "refinement_steps": 500,
+    "final_training_nats_per_prediction": 2.280064821243286,
+    "observed_contexts": 2171,
+    "observed_triples": 604800,
+    "gradient_refinement_of_factors": true,
+    "seconds": 32.74030129995663
+  },
+  "model": {
+    "stored_scalars": 33536,
+    "persistent_context_bytes": 2,
+    "checkpoint": "data\\positive_action_tensor_development.pt",
+    "certificate": {
+      "first_distribution_residual": 1.1920928955078125e-07,
+      "later_distribution_residual": 2.384185791015625e-07,
+      "minimum_factor": 3.4320383771128385e-15,
+      "valid": true
+    }
+  },
+  "validation_bits_per_byte": {
+    "positive_action_tensor": 3.309659145930674,
+    "gru": 3.3582364840822976,
+    "transformer": 3.5599981942904355
+  },
+  "validation_gate": {
+    "beats_gru": true,
+    "beats_transformer": true,
+    "beats_both_by_one_percent": true,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

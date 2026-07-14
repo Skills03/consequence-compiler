@@ -1,0 +1,43 @@
+{
+  "model": "fisher_geometric_action_measurement",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "rank": 5,
+  "parameters": 35,
+  "optimization_steps": 9600,
+  "training_seconds": 1170.2337025000015,
+  "best_validation_mean_surprise": 0.5505262613296509,
+  "oracle_probabilities_used_for_training": false,
+  "hidden_state_labels_used": false,
+  "certificate": {
+    "connection_skew_residual": 0.0,
+    "action_orthogonality_residual": 1.3025031364577444e-07,
+    "emission_mass_residual": 0.0,
+    "valid": true
+  },
+  "evaluation": {
+    "test_long": {
+      "count": 256,
+      "correct": 214,
+      "accuracy": 0.8359375,
+      "sampled_negative_log_likelihood": 0.44136796173225973,
+      "oracle_cross_entropy": 0.46991596406278235,
+      "oracle_entropy": 0.44837303092724706,
+      "oracle_kl": 0.02154293313553529,
+      "oracle_brier": 0.014390234439463766,
+      "oracle_expected_accuracy": 0.8133157491542067
+    },
+    "test_composition": {
+      "count": 256,
+      "correct": 146,
+      "accuracy": 0.5703125,
+      "sampled_negative_log_likelihood": 0.7029706780412401,
+      "oracle_cross_entropy": 0.7021873992592702,
+      "oracle_entropy": 0.5124268938436306,
+      "oracle_kl": 0.1897605054156396,
+      "oracle_brier": 0.1611497692807116,
+      "oracle_expected_accuracy": 0.590813907348319
+    }
+  },
+  "general_transformer_replacement_complete": false,
+  "checkpoint": "data\\fisher_geometry_seed1729.pt"
+}

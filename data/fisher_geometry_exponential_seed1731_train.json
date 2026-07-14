@@ -1,0 +1,21 @@
+{
+  "model": "fisher_geometric_action_measurement",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "rank": 5,
+  "chart": "exponential",
+  "parameters": 35,
+  "optimization_steps": 4800,
+  "training_seconds": 255.97036350006238,
+  "best_validation_mean_surprise": 0.561430811882019,
+  "oracle_probabilities_used_for_training": false,
+  "hidden_state_labels_used": false,
+  "certificate": {
+    "connection_skew_residual": 0.0,
+    "action_orthogonality_residual": 5.110544520903204e-07,
+    "emission_mass_residual": 0.0,
+    "valid": true
+  },
+  "evaluation": null,
+  "general_transformer_replacement_complete": false,
+  "checkpoint": "data\\fisher_geometry_exponential_seed1731.pt"
+}

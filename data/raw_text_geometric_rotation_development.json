@@ -1,0 +1,75 @@
+{
+  "experiment": "raw-byte-geometric-instrument-development-v2",
+  "config": {
+    "seed": 31415,
+    "steps": 300,
+    "batch_size": 32,
+    "sequence_length": 64,
+    "validation_windows": 128,
+    "evaluation_batch_size": 16,
+    "evaluation_interval": 50,
+    "learning_rate": 0.003,
+    "rank": 64,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "models": {
+    "geometric_instrument": {
+      "parameters": 32896,
+      "best_validation_nll_nats_per_byte": 4.133260905742645,
+      "best_validation_bits_per_byte": 5.96303501141514,
+      "byte_perplexity": 62.38101022501925,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 170.6308691999875,
+      "training_tokens_per_second": 3600.7552612293966,
+      "peak_cuda_bytes": 5212672,
+      "certificate": {
+        "measurement_completeness_residual": 1.1920928955078125e-07,
+        "action_unit_vector_residual": 2.384185791015625e-07,
+        "reference_unit_vector_residual": 1.1920928955078125e-07,
+        "valid": true
+      },
+      "action_geometry": "two_householder_rotation_shared_reference",
+      "persistent_state_bytes_per_stream": 256,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\raw_text_geometric_instrument_development.pt"
+    },
+    "gru": {
+      "parameters": 34512,
+      "best_validation_nll_nats_per_byte": 2.318862646818161,
+      "best_validation_bits_per_byte": 3.345411641067217,
+      "byte_perplexity": 10.164107549514522,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 2.9037469000322744,
+      "training_tokens_per_second": 211588.6890807085,
+      "peak_cuda_bytes": 39410176,
+      "persistent_state_bytes_per_stream": 224,
+      "constant_state_with_context_length": true,
+      "checkpoint": "data\\raw_text_gru_development.pt"
+    },
+    "transformer": {
+      "parameters": 33612,
+      "best_validation_nll_nats_per_byte": 2.4605154991149902,
+      "best_validation_bits_per_byte": 3.549773508603629,
+      "byte_perplexity": 11.710846915452546,
+      "training_prediction_tokens": 614400,
+      "training_seconds": 5.015215599909425,
+      "training_tokens_per_second": 122507.19590421917,
+      "peak_cuda_bytes": 31499776,
+      "persistent_state_bytes_per_stream": null,
+      "constant_state_with_context_length": false,
+      "checkpoint": "data\\raw_text_transformer_development.pt"
+    }
+  },
+  "validation_gate": {
+    "geometric_beats_gru": false,
+    "geometric_beats_transformer": false,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

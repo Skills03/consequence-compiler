@@ -1,0 +1,69 @@
+{
+  "model": "equal_mixture_of_geometric_hypotheses",
+  "seed": 1729,
+  "rank_per_hypothesis": 5,
+  "parameters": 70,
+  "mixture_weights": [
+    0.5,
+    0.5
+  ],
+  "evaluation": {
+    "test_long": {
+      "mixture": {
+        "count": 256,
+        "correct": 214,
+        "accuracy": 0.8359375,
+        "sampled_negative_log_likelihood": 0.4485346768440745,
+        "oracle_cross_entropy": 0.4744184100975613,
+        "oracle_entropy": 0.44837303092724706,
+        "oracle_kl": 0.026045379170314242,
+        "oracle_brier": 0.018699301555488722,
+        "oracle_expected_accuracy": 0.8149594891289876
+      },
+      "individual_oracle_kl": [
+        0.042696729102313036,
+        0.021542930659593618
+      ],
+      "jensen_upper_bound": 0.03211982988095333,
+      "jensen_bound_verified": true,
+      "baseline_oracle_kl": {
+        "terminal_transformer": 0.180066940610289,
+        "gru": 0.037343051137764705
+      },
+      "clears_baseline": {
+        "terminal_transformer": true,
+        "gru": true
+      }
+    },
+    "test_composition": {
+      "mixture": {
+        "count": 256,
+        "correct": 177,
+        "accuracy": 0.69140625,
+        "sampled_negative_log_likelihood": 0.597575204314397,
+        "oracle_cross_entropy": 0.5815346987130997,
+        "oracle_entropy": 0.5124268938436306,
+        "oracle_kl": 0.0691078048694691,
+        "oracle_brier": 0.05993922863134572,
+        "oracle_expected_accuracy": 0.7100960967442609
+      },
+      "individual_oracle_kl": [
+        0.01871853236008525,
+        0.18976050699498825
+      ],
+      "jensen_upper_bound": 0.10423951967753675,
+      "jensen_bound_verified": true,
+      "baseline_oracle_kl": {
+        "terminal_transformer": 0.18616100087107335,
+        "gru": 0.12426761330279545
+      },
+      "clears_baseline": {
+        "terminal_transformer": true,
+        "gru": true
+      }
+    }
+  },
+  "controlled_transformer_and_gru_gate_cleared": true,
+  "general_transformer_replacement_complete": false,
+  "status": "exploratory_post_hoc_mixture_requires_fresh_seed_confirmation"
+}

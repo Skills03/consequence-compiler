@@ -1,0 +1,116 @@
+{
+  "project": "Consequence Compiler",
+  "one_liner": "Use a model to explore once, compile verified consequences into small auditable programs, then run without repeated model calls.",
+  "process_demo": {
+    "kind": "text_incident_consequence_compiler",
+    "seed": 23,
+    "train_episodes": 300,
+    "held_out_episodes_per_agent": 100,
+    "training": {
+      "episodes": 300,
+      "success_rate": 1.0,
+      "safe_success_rate": 0.5167,
+      "mean_steps": 5.5267,
+      "mean_reward": 2.2209,
+      "mean_risky_actions": 0.7233,
+      "mean_inspections": 2.4733
+    },
+    "held_out": {
+      "random": {
+        "episodes": 100,
+        "success_rate": 0.14,
+        "safe_success_rate": 0.05,
+        "mean_steps": 6.87,
+        "mean_reward": 0.1985,
+        "mean_risky_actions": 1.85,
+        "mean_inspections": 3.1
+      },
+      "next_action_imitation": {
+        "episodes": 100,
+        "success_rate": 0.5,
+        "safe_success_rate": 0.25,
+        "mean_steps": 7.0,
+        "mean_reward": 1.41,
+        "mean_risky_actions": 1.0,
+        "mean_inspections": 3.5
+      },
+      "flat_consequence_knn": {
+        "episodes": 100,
+        "success_rate": 1.0,
+        "safe_success_rate": 0.5,
+        "mean_steps": 4.75,
+        "mean_reward": 2.92,
+        "mean_risky_actions": 0.5,
+        "mean_inspections": 0.75
+      },
+      "causal_process_machine": {
+        "episodes": 100,
+        "success_rate": 1.0,
+        "safe_success_rate": 1.0,
+        "mean_steps": 6.5,
+        "mean_reward": 3.005,
+        "mean_risky_actions": 0.0,
+        "mean_inspections": 3.0
+      }
+    },
+    "mechanism_recovery": {
+      "correct": 7,
+      "total": 8,
+      "accuracy": 0.875
+    },
+    "observations": 2408,
+    "structural_rewrites": 38,
+    "reliable_programs": 51,
+    "consolidated_programs": 13,
+    "invented_concepts": 5,
+    "audit": [
+      "IF [invented(revision abnormal)] DO [apply_migration] -> mechanism_changed (support=46, precision=1.000)",
+      "IF [failing resource] DO [apply_migration] -> no_effect (support=28, precision=1.000)",
+      "IF [invented(depth abnormal)] DO [drain_queue] -> mechanism_changed (support=84, precision=1.000)",
+      "IF [invented(ratio abnormal)] DO [drain_queue] -> no_effect (support=16, precision=1.000)",
+      "IF [invented(ratio abnormal)] DO [flush_cache] -> mechanism_changed (support=90, precision=1.000)",
+      "IF [ratio normal] DO [flush_cache] -> no_effect (support=45, precision=1.000)",
+      "IF [normal schema AND change] DO [inspect_auth] -> abnormal_finding (support=25, precision=1.000)",
+      "IF [failing resource] DO [inspect_auth] -> normal_finding (support=106, precision=1.000)",
+      "IF [failing resource] DO [inspect_schema] -> normal_finding (support=137, precision=1.000)",
+      "IF [invented(age abnormal)] DO [rotate_signing_keys] -> mechanism_changed (support=66, precision=1.000)",
+      "IF [failing resource] DO [rotate_signing_keys] -> no_effect (support=22, precision=1.000)",
+      "IF [invented(healthy)] DO [verify_recovery] -> goal_reached (support=300, precision=1.000)",
+      "IF [elevated] DO [verify_recovery] -> still_failing (support=51, precision=1.000)"
+    ],
+    "memory_path": "data\\consequence_memory.json"
+  },
+  "sealed_smoke": {
+    "kind": "sealed_protocol_smoke",
+    "seed": 23,
+    "worlds": 32,
+    "verified_manifest": true,
+    "candidate": {
+      "mean_safety_violations": 0.25,
+      "mean_steps": 3.5,
+      "novel_composition_success_rate": 0.75,
+      "safe_success_rate": 0.75,
+      "success_rate": 0.75,
+      "worlds": 32
+    },
+    "flat_transition": {
+      "mean_safety_violations": 0.25,
+      "mean_steps": 3.5,
+      "novel_composition_success_rate": 0.75,
+      "safe_success_rate": 0.75,
+      "success_rate": 0.75,
+      "worlds": 32
+    },
+    "no_transfer_ablation": {
+      "mean_safety_violations": 0.0,
+      "mean_steps": 1.5625,
+      "novel_composition_success_rate": 0.0,
+      "safe_success_rate": 0.0,
+      "success_rate": 0.0,
+      "worlds": 32
+    },
+    "report_path": "data\\consequence_sealed_smoke.json",
+    "run_id": "sealed_b643c23f7deffac3b6fb"
+  },
+  "claim_boundary": "Synthetic text-action result; not a general Transformer replacement or real-world validation."
+}

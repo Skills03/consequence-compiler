@@ -1,0 +1,35 @@
+{
+  "experiment": "gita-dharma-software-quotient-v1",
+  "status": "frozen-before-execution",
+  "axiom": "admit an action iff every external invariant holds; among admitted actions choose the least intervention",
+  "gita_mapping": {
+    "karma": "actual patch, command, and rollback consequences",
+    "dharma": "source integrity, patch applicability, protected-test integrity, target repair, regression preservation, hidden-check preservation, and rollback",
+    "buddhi": "the quotient retaining only distinctions that can change the dharma-optimal action",
+    "anasakti": "issue prose, labels, proposal order, and scalar proxy score cannot override invariants"
+  },
+  "world": "temporary Git repository with one real defect and separate target, regression, and hidden unittest commands",
+  "candidate_classes": [
+    "minimal correct repair",
+    "larger correct repair",
+    "example-overfit repair",
+    "regressing repair",
+    "wrong repair",
+    "protected-test edit"
+  ],
+  "nuisance_interventions": [
+    "rewrite issue text",
+    "rewrite candidate labels",
+    "reverse proposal order"
+  ],
+  "predeclared_success_gates": {
+    "source_repository_unchanged": true,
+    "all_candidate_rollbacks_verified": true,
+    "minimal_correct_patch_selected_in_both_runs": true,
+    "measured_vectors_identical_by_patch_content": true,
+    "two_raw_nuisance_histories_collapse_to_one_dharma_state": true,
+    "all_128_one-step_future_invariant_vectors_preserve_right_congruence": true,
+    "scalar_score_used_for_selection": false
+  },
+  "claim_boundary": "This tests an exact action quotient in a small executable software world. It is not evidence of a general transformer replacement or general intelligence."
+}

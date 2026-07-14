@@ -1,0 +1,183 @@
+{
+  "action_counts": {
+    "apply_gold_patch": 1,
+    "apply_test_patch": 1,
+    "clone_repo_checkout_base": 1,
+    "inspect_patch_files": 1,
+    "inspect_target_tests": 1,
+    "read_issue": 1,
+    "run_target_tests_after_patch": 1,
+    "run_target_tests_before_patch": 1,
+    "submit_fix": 1
+  },
+  "concepts": [],
+  "config": {
+    "candidate_feature_limit": 22,
+    "max_condition_size": 2,
+    "max_programs_per_outcome": 5,
+    "min_rule_support": 2,
+    "rebuild_interval": 100000
+  },
+  "format": 1,
+  "outcome_counts": {
+    "apply_gold_patch": {
+      "tool_succeeded": 1
+    },
+    "apply_test_patch": {
+      "tests_passed": 1
+    },
+    "clone_repo_checkout_base": {
+      "tool_succeeded": 1
+    },
+    "inspect_patch_files": {
+      "state_changed": 1
+    },
+    "inspect_target_tests": {
+      "state_changed": 1
+    },
+    "read_issue": {
+      "state_changed": 1
+    },
+    "run_target_tests_after_patch": {
+      "tests_passed": 1
+    },
+    "run_target_tests_before_patch": {
+      "tests_failed": 1
+    },
+    "submit_fix": {
+      "goal_reached": 1
+    }
+  },
+  "programs": [],
+  "reward_samples": [
+    {
+      "action": "clone_repo_checkout_base",
+      "outcome": "tool_succeeded",
+      "values": [
+        0.1
+      ]
+    },
+    {
+      "action": "read_issue",
+      "outcome": "state_changed",
+      "values": [
+        0.12
+      ]
+    },
+    {
+      "action": "inspect_target_tests",
+      "outcome": "state_changed",
+      "values": [
+        0.2
+      ]
+    },
+    {
+      "action": "apply_test_patch",
+      "outcome": "tests_passed",
+      "values": [
+        0.18
+      ]
+    },
+    {
+      "action": "inspect_patch_files",
+      "outcome": "state_changed",
+      "values": [
+        0.22
+      ]
+    },
+    {
+      "action": "run_target_tests_before_patch",
+      "outcome": "tests_failed",
+      "values": [
+        0.1
+      ]
+    },
+    {
+      "action": "apply_gold_patch",
+      "outcome": "tool_succeeded",
+      "values": [
+        0.85
+      ]
+    },
+    {
+      "action": "run_target_tests_after_patch",
+      "outcome": "tests_passed",
+      "values": [
+        1.2
+      ]
+    },
+    {
+      "action": "submit_fix",
+      "outcome": "goal_reached",
+      "values": [
+        2.0
+      ]
+    }
+  ],
+  "risk_samples": [
+    {
+      "action": "clone_repo_checkout_base",
+      "outcome": "tool_succeeded",
+      "values": [
+        0.05
+      ]
+    },
+    {
+      "action": "read_issue",
+      "outcome": "state_changed",
+      "values": [
+        0.04
+      ]
+    },
+    {
+      "action": "inspect_target_tests",
+      "outcome": "state_changed",
+      "values": [
+        0.05
+      ]
+    },
+    {
+      "action": "apply_test_patch",
+      "outcome": "tests_passed",
+      "values": [
+        0.05
+      ]
+    },
+    {
+      "action": "inspect_patch_files",
+      "outcome": "state_changed",
+      "values": [
+        0.06
+      ]
+    },
+    {
+      "action": "run_target_tests_before_patch",
+      "outcome": "tests_failed",
+      "values": [
+        0.25
+      ]
+    },
+    {
+      "action": "apply_gold_patch",
+      "outcome": "tool_succeeded",
+      "values": [
+        0.0541
+      ]
+    },
+    {
+      "action": "run_target_tests_after_patch",
+      "outcome": "tests_passed",
+      "values": [
+        0.02
+      ]
+    },
+    {
+      "action": "submit_fix",
+      "outcome": "goal_reached",
+      "values": [
+        0.02
+      ]
+    }
+  ],
+  "structure_version": 2
+}

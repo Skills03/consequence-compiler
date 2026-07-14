@@ -1,0 +1,56 @@
+{
+  "experiment": "mixed-instrument-raw-text-development-v1",
+  "hypothesis": "mixed predictive geometry removes the pure-state rank penalty",
+  "config": {
+    "seed": 31415,
+    "steps": 300,
+    "batch_size": 32,
+    "sequence_length": 64,
+    "checkpoint_validation_windows": 128,
+    "formal_validation_windows": 1024,
+    "evaluation_batch_size": 16,
+    "evaluation_interval": 50,
+    "learning_rate": 0.003,
+    "dimension": 8,
+    "channels": 2,
+    "dataset": "wikitext-2-raw-v1"
+  },
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dataset_hashes": {
+    "train": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "validation": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"
+  },
+  "fit": {
+    "parameters": 32768,
+    "best_validation_nll_nats_per_byte": 2.510696768760681,
+    "best_validation_bits_per_byte": 3.622169777466979,
+    "byte_perplexity": 12.313506739012778,
+    "training_prediction_tokens": 614400,
+    "training_seconds": 38.0023609000491,
+    "training_tokens_per_second": 16167.416588036409,
+    "peak_cuda_bytes": 22637568,
+    "persistent_state_bytes_per_stream": 256,
+    "constant_state_with_context_length": true,
+    "checkpoint": "data\\raw_text_mixed_instrument_development.pt",
+    "certificate": {
+      "operator_completeness_residual": 2.384185791015625e-07,
+      "initial_trace_residual": 0.0,
+      "initial_minimum_eigenvalue": 0.125,
+      "valid": true
+    },
+    "state_geometry": "positive_density_matrix",
+    "action_geometry": "two_kraus_complete_stiefel_instrument"
+  },
+  "formal_validation_bits_per_byte": {
+    "mixed_instrument": 3.633363365038626,
+    "gru": 3.3582364840822976,
+    "transformer": 3.5599981942904355
+  },
+  "validation_gate": {
+    "beats_gru": false,
+    "beats_transformer": false,
+    "sealed_test_earned": false
+  },
+  "test_split_loaded_or_evaluated": false,
+  "general_transformer_replacement_complete": false
+}

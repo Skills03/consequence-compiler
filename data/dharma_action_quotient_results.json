@@ -1,0 +1,52 @@
+{
+  "experiment": "dharma-constrained-text-action-quotient-v1",
+  "axiom": "retain a distinction iff some future event word changes right action",
+  "source": {
+    "predictive_states": 1906,
+    "distinct_greedy_actions": 64,
+    "minimum_action_margin": 1.3020748562686535e-07,
+    "median_action_margin": 0.49097631793555324,
+    "context_tree_stored_words": 33305,
+    "checkpoint": "data\\causal_context_confirmation.pt"
+  },
+  "buddhi_quotient": {
+    "action_states": 1151,
+    "state_compression_ratio": 1.6559513466550826,
+    "state_reduction_fraction": 0.3961175236096538,
+    "refinement_state_counts": [
+      64,
+      1133,
+      1151,
+      1151
+    ],
+    "dense_transition_words": 294656,
+    "packed_sparse_words": 201387,
+    "nondefault_transitions": 98967,
+    "certificate": {
+      "action_mismatches": 0,
+      "transition_mismatches": 0,
+      "right_congruent": true,
+      "action_preserving": true,
+      "distinct_final_signatures": 1151,
+      "quotient_states": 1151,
+      "fixed_point_minimal": true,
+      "valid": true
+    }
+  },
+  "minimal_action_cut": {
+    "decision_rules": 1291,
+    "packed_words": 3872,
+    "runtime_context_bytes": 7,
+    "description_reduction_vs_probability_tree": 0.8837411800030026,
+    "checkpoint": "data\\dharma_action_cut.pt",
+    "certificate": {
+      "source_state_action_mismatches": 0,
+      "action_preserving_for_every_context_class": true,
+      "future_action_preserving_under_shift": true,
+      "valid": true
+    }
+  },
+  "probability_law_preserved": false,
+  "greedy_action_for_every_possible_future_event_word_preserved": true,
+  "general_intelligence_complete": false
+}

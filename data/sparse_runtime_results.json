@@ -1,0 +1,12 @@
+{
+  "mechanisms": 1000,
+  "changed_variables": 1,
+  "dense_operations": 3000,
+  "sparse_operations": 30,
+  "operation_reduction_ratio": 100.0,
+  "dense_mechanism_evaluations": 1000,
+  "sparse_mechanism_evaluations": 10,
+  "outputs_equivalent": true,
+  "scope": "synthetic_local_update_only",
+  "end_to_end_compute_claim": false
+}

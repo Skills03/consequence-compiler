@@ -1,0 +1,95 @@
+{
+  "experiment": "semantic-controlled-quotient-phase-1",
+  "seed": 271828,
+  "device": "cuda",
+  "vocabulary": 74,
+  "entity_parts": 32,
+  "input": "raw tokenized prose; punctuation only; no operation, span, address, hop, or query labels in the loss",
+  "oracle": "alias -> latest ownership -> latest pointing relation, with deletion tombstones",
+  "results": [
+    {
+      "model": "quotient",
+      "parameters": 50119,
+      "steps": 10,
+      "fit_seconds": 1.2666902000783011,
+      "train_facts": [
+        3,
+        16
+      ],
+      "scores": {
+        "familiar_16": {
+          "accuracy": 0.375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16,
+          "soft_accuracy": 0.375,
+          "compiler": {
+            "operation": 0.0703125,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0
+          }
+        },
+        "paraphrase_16": {
+          "accuracy": 0.375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16,
+          "soft_accuracy": 0.375,
+          "compiler": {
+            "operation": 0.3046875,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0
+          }
+        },
+        "familiar_64": {
+          "accuracy": 0.4375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16,
+          "soft_accuracy": 0.4375,
+          "compiler": {
+            "operation": 0.1435546875,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0
+          }
+        },
+        "paraphrase_64": {
+          "accuracy": 0.375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16,
+          "soft_accuracy": 0.375,
+          "compiler": {
+            "operation": 0.3447265625,
+            "subject_pointer": 1.0,
+            "object_pointer": 1.0,
+            "query_pointer": 1.0
+          }
+        },
+        "renaming": {
+          "equivariance": 1.0,
+          "role_accuracy": 0.375,
+          "samples": 16
+        },
+        "memory_reset_64": {
+          "accuracy": 0.4375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16
+        },
+        "address_shuffle_64": {
+          "accuracy": 0.4375,
+          "present_accuracy": 0.0,
+          "absent_accuracy": 1.0,
+          "samples": 16
+        }
+      },
+      "passed": false,
+      "checkpoint": "checkpoints_smoke\\semantic_quotient_seed271828.pt"
+    }
+  ],
+  "claim": "Phase 1 only; hard relation traversal is an architectural prior, not a general language model."
+}

@@ -1,0 +1,17 @@
+{
+  "protocol": "predictive-cut-octonion-necessary-conditions-v1",
+  "frozen_before_run": true,
+  "seed": 31415,
+  "training_steps": 300,
+  "training_batch_size": 32,
+  "sequence_length": 64,
+  "horizon": 2,
+  "maximum_rank": 64,
+  "null_replicates": 8,
+  "candidate_dimensions": [25, 26, 27],
+  "rejection_ratio": 1.5,
+  "support_ratio": 1.25,
+  "minimum_spectral_gap": 1.5,
+  "dataset": "wikitext-2-raw-v1",
+  "rule": "A dimension d is rejected only when singular direction d+1 exceeds the maximum shuffled-null value by 1.5x in the full sample and both disjoint window halves. It is supported only when direction d+1 is at most 1.25x null and the gap sigma_d/sigma_(d+1) is at least 1.5 in all three samples. Otherwise it is unresolved."
+}
